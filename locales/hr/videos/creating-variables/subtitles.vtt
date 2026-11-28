@@ -1,0 +1,396 @@
+WEBVTT
+
+NOTE en_md5 9ba87f0c52699c431570792318049b06
+
+00:00:00.220 --> 00:00:04.109
+Evo nas opet. Nadam se da sada već koristiš funkcije
+
+00:00:04.280 --> 00:00:07.870
+i petlje repeat prilično sigurno. U ovoj
+
+00:00:07.900 --> 00:00:10.080
+lekciji prelazimo na još jednu iznimno
+
+00:00:10.100 --> 00:00:12.610
+važnu temu koju ćeš koristiti
+
+00:00:12.640 --> 00:00:14.880
+vjerojatno u svakom programu koji ikad napišeš, a ta
+
+00:00:14.940 --> 00:00:19.220
+tema su varijable. Varijable su ono što nam omogućuje
+
+00:00:19.460 --> 00:00:22.700
+pohranu informacija. Dok programiramo, često moramo
+
+00:00:22.760 --> 00:00:25.420
+pohraniti neki broj ili neki string da bismo ga
+
+00:00:25.500 --> 00:00:27.780
+kasnije upotrijebili, a varijable su način na koji
+
+00:00:27.800 --> 00:00:30.480
+to radimo. Zato se malo odmaknimo u
+
+00:00:30.580 --> 00:00:32.880
+Jikijevu skladištu i vidjet ćeš da on ima
+
+00:00:32.940 --> 00:00:35.780
+još jedan niz polica. Već nam je poznat
+
+00:00:35.800 --> 00:00:37.160
+prvi niz polica, onaj na kojem
+
+00:00:37.180 --> 00:00:39.680
+su funkcije, oni mali strojevi kao što su move
+
+00:00:39.700 --> 00:00:42.140
+i rectangle. Ali na ovom drugom nizu
+
+00:00:42.160 --> 00:00:44.710
+polica, umjesto strojeva, vidiš mnoštvo
+
+00:00:44.760 --> 00:00:47.860
+kutija, i te kutije zovemo
+
+00:00:47.900 --> 00:00:50.080
+varijablama. Jikiju možeš reći da u te kutije
+
+00:00:50.140 --> 00:00:52.460
+pohrani bilo što, a kasnije ga
+
+00:00:52.580 --> 00:00:54.940
+možeš zamoliti da to opet izvadi. Svaka
+
+00:00:54.980 --> 00:00:57.480
+kutija ima naziv, baš kao što ga
+
+00:00:57.520 --> 00:01:00.020
+imaju i funkcije, a u svakoj je kutiji
+
+00:01:00.140 --> 00:01:03.000
+samo jedna stvar. Za sada ili broj
+
+00:01:03.380 --> 00:01:05.320
+ili string. Ali složenije stvari u njima
+
+00:01:05.340 --> 00:01:07.480
+pogledat ćemo kasnije u
+
+00:01:07.540 --> 00:01:10.800
+tečaju. Pa kako Jikiju kažemo da
+
+00:01:10.860 --> 00:01:12.500
+napravi kutiju i stavi nešto u nju?
+
+00:01:13.240 --> 00:01:16.920
+Koristimo ključnu riječ let. Ključna riječ let
+
+00:01:17.000 --> 00:01:19.200
+kaže Jikiju da treba napraviti
+
+00:01:19.300 --> 00:01:21.860
+novu kutiju. Možeš zamisliti kako raspakira
+
+00:01:21.900 --> 00:01:23.760
+kartonsku kutiju i sastavi
+
+00:01:23.800 --> 00:01:26.320
+je, a zatim pogleda što dolazi
+
+00:01:26.440 --> 00:01:28.840
+nakon riječi let: to je naljepnica
+
+00:01:28.880 --> 00:01:30.620
+koju stavi na kutiju, u ovom
+
+00:01:30.720 --> 00:01:32.940
+slučaju name. Zato vadi olovku
+
+00:01:33.220 --> 00:01:36.260
+i na naljepnicu napiše name. Onda
+
+00:01:36.320 --> 00:01:38.360
+pogleda što dolazi nakon znaka
+
+00:01:38.440 --> 00:01:41.020
+jednakosti. U ovom slučaju to je moje ime, Jeremy,
+
+00:01:41.740 --> 00:01:43.960
+i budući da je Jeremy string, string,
+
+00:01:44.340 --> 00:01:45.640
+uzme papirić i
+
+00:01:45.660 --> 00:01:48.830
+na njega napiše Jeremy. To je samo string,
+
+00:01:48.900 --> 00:01:50.460
+baš kao boje s kojima
+
+00:01:50.520 --> 00:01:52.660
+smo dosad radili, i onda taj papirić
+
+00:01:52.700 --> 00:01:56.410
+stavi u kutiju. Dakle,
+
+00:01:56.460 --> 00:01:58.260
+rekli smo mu da napravi kutiju, stavi
+
+00:01:58.300 --> 00:02:00.120
+naljepnicu na nju i stavi nešto u nju,
+
+00:02:00.640 --> 00:02:02.300
+a on sad odnese kutiju i stavi je
+
+00:02:02.380 --> 00:02:05.140
+na policu. A u bilo kojem drugom
+
+00:02:05.220 --> 00:02:07.980
+trenutku u programu Jiki može
+
+00:02:08.020 --> 00:02:09.840
+uzeti tu kutiju s police, pogledati
+
+00:02:09.979 --> 00:02:11.900
+što je u njoj, a do toga ćemo
+
+00:02:11.940 --> 00:02:14.580
+doći za trenutak. Ali za sada stvarno
+
+00:02:14.660 --> 00:02:16.540
+želim da počneš graditi taj mentalni
+
+00:02:16.580 --> 00:02:19.120
+model. Programiram već sto godina, a i dalje
+
+00:02:19.180 --> 00:02:21.790
+zamišljam, kad pišem kôd, da nešto
+
+00:02:21.820 --> 00:02:23.680
+stavljam u kutiju i da ću to
+
+00:02:23.720 --> 00:02:26.340
+kasnije izvaditi. Kad vidiš tu
+
+00:02:26.400 --> 00:02:28.570
+ključnu riječ let, stvarno pomisli:
+
+00:02:28.690 --> 00:02:31.460
+„Dobro, to znači da pravim novu kutiju.”
+
+00:02:33.520 --> 00:02:34.530
+Želim na trenutak porazgovarati
+
+00:02:34.580 --> 00:02:37.210
+o nazivima varijabli, o naljepnicama na
+
+00:02:37.260 --> 00:02:40.140
+tim kutijama. O njima imamo nekoliko pravila.
+
+00:02:40.180 --> 00:02:44.740
+Prvo, nazivi varijabli ne smiju sadržavati razmake.
+
+00:02:44.780 --> 00:02:47.580
+Ako za naljepnicu kutije želiš upotrijebiti
+
+00:02:47.700 --> 00:02:49.859
+više riječi, te riječi spojimo
+
+00:02:49.920 --> 00:02:51.900
+jednu uz drugu i
+
+00:02:51.980 --> 00:02:55.180
+prvo slovo svake riječi pretvorimo
+
+00:02:55.220 --> 00:02:57.520
+u veliko slovo. To zovemo camel
+
+00:02:57.680 --> 00:03:00.660
+case (devina grba). Zamisli grbe deve kako podižu
+
+00:03:00.740 --> 00:03:02.540
+prvo slovo svake nove riječi
+
+00:03:02.580 --> 00:03:05.260
+i pretvaraju ga u veliko slovo. Pa ako
+
+00:03:05.340 --> 00:03:08.290
+želiš naljepnicu koja znači moje ime, umjesto
+
+00:03:08.320 --> 00:03:10.920
+dviju riječi s razmakom napišemo
+
+00:03:10.960 --> 00:03:13.400
+to kao jednu riječ s velikim N.
+
+00:03:15.200 --> 00:03:17.960
+Također, svaki naziv varijable mora biti jedinstven. Ne
+
+00:03:18.020 --> 00:03:20.180
+možemo imati dvije kutije s istom naljepnicom,
+
+00:03:20.860 --> 00:03:23.180
+a ni varijable ne mogu imati isti naziv
+
+00:03:23.240 --> 00:03:26.140
+kao funkcije. Ako to zaboraviš, Jiki će se
+
+00:03:26.180 --> 00:03:28.040
+zbuniti i prikazat će ti poruku o pogrešci.
+
+00:03:29.660 --> 00:03:31.210
+Dobro, pogledajmo sada gdje bismo
+
+00:03:31.280 --> 00:03:34.160
+htjeli upotrijebiti varijablu. Recimo da
+
+00:03:34.200 --> 00:03:36.920
+crtamo sunce na nebu. Znamo
+
+00:03:36.980 --> 00:03:39.490
+da možemo upotrijebiti funkciju circle i
+
+00:03:39.580 --> 00:03:43.480
+dati joj četiri ulaza. Njezin left, top, radius
+
+00:03:43.680 --> 00:03:47.000
+i color. No kad crtamo mnogo
+
+00:03:47.040 --> 00:03:49.160
+toga i svi ti brojevi budu razbacani
+
+00:03:49.180 --> 00:03:51.740
+po kôdu, teško ih je
+
+00:03:51.780 --> 00:03:55.020
+pratiti i čitati. Zato umjesto toga
+
+00:03:55.280 --> 00:03:57.500
+možemo stvoriti po jednu varijablu za
+
+00:03:57.600 --> 00:04:00.760
+left, top, radius i color, a zatim se
+
+00:04:00.860 --> 00:04:04.560
+kasnije pozivati na te varijable. Cilj nam je, dakle,
+
+00:04:04.620 --> 00:04:06.380
+moći upotrijebiti
+
+00:04:06.420 --> 00:04:11.200
+funkciju circle i navesti lijepe, čitljive nazive
+
+00:04:11.220 --> 00:04:14.590
+kutija, a kad Jiki vidi te nazive,
+
+00:04:14.620 --> 00:04:16.480
+znat će da kutije treba uzeti s polica
+
+00:04:16.560 --> 00:04:20.459
+i upotrijebiti ono što je u njima. Stvorimo
+
+00:04:20.519 --> 00:04:22.550
+za to nekoliko varijabli. Počinjemo s
+
+00:04:22.550 --> 00:04:25.050
+lijevom pozicijom sunca. Stvaramo,
+
+00:04:25.580 --> 00:04:27.350
+ovaj, ključnom riječi let
+
+00:04:27.350 --> 00:04:29.700
+kažemo Jikiju da stvori novu kutiju koja se zove
+
+00:04:29.740 --> 00:04:32.310
+leftPosition. Primijeti camel case
+
+00:04:32.500 --> 00:04:35.180
+s velikim P. I kažemo
+
+00:04:35.260 --> 00:04:38.560
+Jikiju koji broj ide u kutiju. On
+
+00:04:38.580 --> 00:04:40.340
+to stavi na policu, a zatim isto
+
+00:04:40.420 --> 00:04:43.020
+napravi za topPosition, radius
+
+00:04:43.180 --> 00:04:46.540
+i color. U bilo kojem trenutku u
+
+00:04:46.620 --> 00:04:48.870
+kôdu možemo se pozvati na te varijable,
+
+00:04:49.000 --> 00:04:51.400
+a Jiki će izvaditi vrijednosti i
+
+00:04:51.440 --> 00:04:53.530
+staviti ih u stroj. Još je jedna sjajna
+
+00:04:53.640 --> 00:04:56.120
+stvar kod varijabli to što, kad god
+
+00:04:56.160 --> 00:04:58.960
+želimo nacrtati nešto na istoj poziciji
+
+00:04:59.000 --> 00:05:01.620
+kao sunce, možemo ponovno upotrijebiti iste
+
+00:05:01.680 --> 00:05:04.980
+varijable leftPosition i topPosition. Uzmimo
+
+00:05:05.000 --> 00:05:07.660
+drugi primjer. Zamisli da gradiš zid koji
+
+00:05:07.700 --> 00:05:10.200
+ima 30 cigli i želiš da sve
+
+00:05:10.220 --> 00:05:11.840
+cigle budu iste širine i
+
+00:05:11.880 --> 00:05:14.270
+iste visine. Mnogo je bolje
+
+00:05:14.360 --> 00:05:17.100
+stvoriti varijable za širinu i visinu
+
+00:05:17.280 --> 00:05:19.580
+na početku kôda i onda
+
+00:05:19.660 --> 00:05:21.590
+se na njih pozivati kroz ostatak
+
+00:05:21.640 --> 00:05:23.900
+kôda. Jer ako poslije poželiš
+
+00:05:23.980 --> 00:05:25.960
+promijeniti širinu ili visinu, dovoljno je
+
+00:05:26.020 --> 00:05:28.260
+promijeniti je na jednom mjestu i sve
+
+00:05:28.380 --> 00:05:33.100
+ostalo će se ažurirati. U sljedećih nekoliko vježbi
+
+00:05:33.260 --> 00:05:35.980
+koristit ćeš varijable za pisanje
+
+00:05:36.060 --> 00:05:38.840
+urednijeg i čitljivijeg kôda. A kad
+
+00:05:38.880 --> 00:05:41.910
+se navikneš na stvaranje i korištenje varijabli,
+
+00:05:41.960 --> 00:05:44.280
+pogledat ćemo kako se varijable mogu pozivati na druge
+
+00:05:44.320 --> 00:05:46.920
+varijable, i tada stvari postaju stvarno moćne.
+
+00:05:47.620 --> 00:05:50.110
+Ali za sada isprobaj ove vježbe,
+
+00:05:50.520 --> 00:05:51.880
+pa se vidimo uskoro ovdje.

@@ -1,0 +1,195 @@
+WEBVTT
+
+NOTE en_md5 e47167fc1482d0b37cf8c1318d2bbbbb
+
+00:00:00.100 --> 00:00:04.260
+Evo nas opet. Do sada, kad smo koristili petlju repeat
+
+00:00:04.300 --> 00:00:06.910
+za crtanje, svaka nova stvar koju smo
+
+00:00:06.920 --> 00:00:10.310
+nacrtali dodala je nešto na sliku. Ako
+
+00:00:10.340 --> 00:00:12.360
+smo nacrtali novu ciglu u zidu,
+
+00:00:12.520 --> 00:00:15.840
+ona je popunila prazninu. Ako smo nacrtali 10
+
+00:00:15.900 --> 00:00:18.500
+krugova, na ekranu vidimo 10 krugova.
+
+00:00:19.300 --> 00:00:22.220
+To je kao slika na zidu. Kad jednom staviš boju
+
+00:00:22.240 --> 00:00:24.580
+na zid, ona ne nestane kad
+
+00:00:24.640 --> 00:00:26.440
+pokraj nje naslikaš nešto novo. Ostane
+
+00:00:26.480 --> 00:00:30.320
+tamo. Ali što ako želimo da nešto
+
+00:00:30.380 --> 00:00:33.980
+izgleda kao da se kreće? Znaš li
+
+00:00:34.000 --> 00:00:36.150
+one male knjižice koje listaš palcem? Bile su jako popularne
+
+00:00:36.160 --> 00:00:38.339
+u moje vrijeme, a danas su rjeđe.
+
+00:00:38.380 --> 00:00:40.640
+To je mala knjižica u kojoj svaka
+
+00:00:40.680 --> 00:00:44.440
+stranica ima malo drugačiji crtež. Kad
+
+00:00:44.540 --> 00:00:47.640
+brzo listaš stranice, oči vide
+
+00:00:47.720 --> 00:00:51.170
+da se crteži mijenjaju, a mozak pomisli da se nešto
+
+00:00:51.340 --> 00:00:54.020
+kreće. A ono se zapravo ne kreće. To je samo mnoštvo
+
+00:00:54.060 --> 00:00:58.530
+malo različitih crteža, jedan za drugim. I
+
+00:00:58.560 --> 00:01:02.400
+upravo tako radi animacija u kôdu.
+
+00:01:02.589 --> 00:01:05.500
+Trik je isti. Prije nego nacrtamo
+
+00:01:05.560 --> 00:01:08.920
+novu scenu, prebojimo cijelo
+
+00:01:08.960 --> 00:01:11.920
+platno bojom pozadine, slično kao kad
+
+00:01:11.960 --> 00:01:14.400
+u knjižici s listanjem krenemo od čiste stranice,
+
+00:01:15.320 --> 00:01:18.140
+a zatim malo promijenimo
+
+00:01:18.180 --> 00:01:21.740
+scenu da izgleda kao da se kreće. Zato
+
+00:01:21.780 --> 00:01:24.040
+uzmimo poznati blok kôda u kojem
+
+00:01:24.080 --> 00:01:27.520
+crtamo krugove po ekranu:
+
+00:01:27.560 --> 00:01:29.820
+postavimo varijablu position i imamo
+
+00:01:29.840 --> 00:01:31.900
+blok repeat u kojem nacrtamo krug, a
+
+00:01:31.940 --> 00:01:33.640
+zatim pomaknemo position za jedan udesno.
+
+00:01:34.680 --> 00:01:37.110
+Ako taj blok repeat izvršimo 100 puta,
+
+00:01:37.500 --> 00:01:39.940
+vidjet ćemo 100 krugova po
+
+00:01:39.960 --> 00:01:43.320
+ekranu. A sad pogledaj što se dogodi ako
+
+00:01:43.340 --> 00:01:47.440
+prije svakog crtanja kruga dodamo
+
+00:01:47.500 --> 00:01:51.260
+jedan obični pravokutnik. Umjesto traga
+
+00:01:51.300 --> 00:01:54.210
+krugova, oči su nam sada prevarene pa vide
+
+00:01:54.380 --> 00:01:57.440
+jedan krug koji kao da klizi po
+
+00:01:57.520 --> 00:02:01.000
+ekranu. Svaki put kad prođemo kroz petlju,
+
+00:02:01.020 --> 00:02:04.060
+naslikamo cijelu novu pozadinu, prekrijemo
+
+00:02:04.260 --> 00:02:06.860
+sve što je prije bilo tu i zatim nacrtamo
+
+00:02:06.960 --> 00:02:11.120
+krug na novom mjestu. Svaki
+
+00:02:11.200 --> 00:02:14.540
+prolaz kroz petlju je kao nova
+
+00:02:14.600 --> 00:02:17.720
+stranica u knjižici s listanjem. I
+
+00:02:17.740 --> 00:02:19.570
+najvažnije je shvatiti ovo: mi ne
+
+00:02:19.640 --> 00:02:22.390
+pomičemo krug. Krug nije objekt
+
+00:02:22.400 --> 00:02:25.250
+koji klizi po ekranu. To je samo crtež. Svaki
+
+00:02:25.340 --> 00:02:27.220
+put kad prođemo kroz petlju, prebojimo
+
+00:02:27.280 --> 00:02:29.350
+stari crtež i napravimo potpuno novi,
+
+00:02:29.980 --> 00:02:32.120
+malo udesno. Oko sve to
+
+00:02:32.180 --> 00:02:35.280
+spoji i vidi kretanje, ali u stvarnosti je to
+
+00:02:35.360 --> 00:02:38.390
+samo mnoštvo odvojenih crteža, jedan za drugim.
+
+00:02:40.080 --> 00:02:42.160
+U sljedećoj vježbi iskoristit ćeš
+
+00:02:42.200 --> 00:02:45.420
+tu ideju za zalazak sunca. Pomaknut ćeš
+
+00:02:45.460 --> 00:02:47.829
+sunce, promijeniti mu veličinu, promijeniti
+
+00:02:47.880 --> 00:02:50.100
+boju. Tehnika je uvijek ista. Postavi neke
+
+00:02:50.220 --> 00:02:53.900
+varijable, naslikaj svježu pozadinu i nacrtaj sve.
+
+00:02:53.940 --> 00:02:57.190
+Promijeni vrijednosti varijabli i zatim ponovi. A
+
+00:02:57.240 --> 00:02:59.170
+ako imaš Premium, kad dovršiš
+
+00:02:59.170 --> 00:03:01.750
+zalazak sunca, otključat ćeš i jedan
+
+00:03:01.800 --> 00:03:05.860
+složeniji projekt, „Cvijet koji niče”, u kojem
+
+00:03:05.940 --> 00:03:08.180
+se možeš pravo okušati tako da sve
+
+00:03:08.220 --> 00:03:11.360
+to spojiš. Taj je baš zabavan. Sretno
+
+00:03:11.400 --> 00:03:13.240
+i vidimo se uskoro.

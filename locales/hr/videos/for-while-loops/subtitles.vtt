@@ -1,0 +1,339 @@
+WEBVTT
+
+NOTE en_md5 d4b8c72f7a92dfb1d6fb4eb412fdc752
+
+00:00:00.400 --> 00:00:03.469
+Evo nas opet. Dosad smo upoznali dvije petlje,
+
+00:00:03.780 --> 00:00:06.580
+petlju repeat i for-of petlju.
+
+00:00:06.620 --> 00:00:08.109
+U ovoj lekciji upoznat ćemo
+
+00:00:08.200 --> 00:00:10.940
+još dvije petlje i dvije korisne tehnike
+
+00:00:11.000 --> 00:00:14.140
+za rad s petljama. Možda se sjećaš da sam
+
+00:00:14.200 --> 00:00:15.980
+na samom početku spomenuo da petlja repeat
+
+00:00:16.020 --> 00:00:18.690
+zapravo ne postoji u JavaScriptu. To je samo
+
+00:00:18.860 --> 00:00:20.340
+dodatak koji ti malo
+
+00:00:20.380 --> 00:00:23.190
+olakšava život dok krećemo. Pa što
+
+00:00:23.200 --> 00:00:25.580
+koristimo umjesto nje? Koristimo
+
+00:00:25.660 --> 00:00:28.150
+običnu for-petlju, a ona izgleda ovako.
+
+00:00:29.380 --> 00:00:30.920
+Vidiš zašto je to
+
+00:00:30.940 --> 00:00:32.940
+prvog dana moglo djelovati pomalo
+
+00:00:32.960 --> 00:00:35.120
+zastrašujuće. Ali sada imaš sve
+
+00:00:35.140 --> 00:00:37.280
+znanje potrebno za ovo.
+
+00:00:37.360 --> 00:00:40.340
+Razložimo to na dijelove. For-petlja
+
+00:00:40.360 --> 00:00:44.620
+ima tri dijela: inicijalizaciju, uvjet i
+
+00:00:44.640 --> 00:00:49.769
+uvećavanje. Inicijalizacija, ovaj dio
+
+00:00:49.840 --> 00:00:52.220
+let i = 0, izvrši se na početku
+
+00:00:52.260 --> 00:00:54.920
+cijele petlje. Izvrši se samo jednom, a
+
+00:00:54.980 --> 00:00:58.240
+ovdje stvara kutiju po imenu i,
+
+00:00:58.340 --> 00:01:02.520
+postavljenu na nulu. Sljedeći dio, uvjet,
+
+00:01:03.240 --> 00:01:08.600
+provjerava se prije svake iteracije petlje. Ako
+
+00:01:08.640 --> 00:01:11.100
+je uvjet točan, petlju izvršavamo
+
+00:01:11.110 --> 00:01:15.580
+još jednom. Ako nije, ne izvršavamo je. I
+
+00:01:15.660 --> 00:01:18.580
+na kraju je uvećavanje, i++.
+
+00:01:19.400 --> 00:01:21.420
+i++ znači isto
+
+00:01:21.460 --> 00:01:24.420
+kao i = i + 1. To je samo
+
+00:01:24.460 --> 00:01:26.880
+pokrata, način da se i uveća za
+
+00:01:26.940 --> 00:01:31.200
+jedan svaki put. Dakle, u ovom primjeru
+
+00:01:31.280 --> 00:01:34.200
+postavit ćemo i na nulu. Provjeravamo je li i
+
+00:01:34.240 --> 00:01:36.300
+manji od dva, i jest, pa
+
+00:01:36.380 --> 00:01:38.360
+izvršavamo petlju. I onda na
+
+00:01:38.400 --> 00:01:41.640
+kraju uvećamo i za jedan, pa
+
+00:01:42.060 --> 00:01:44.380
+i postaje jedan. Nula plus jedan je jedan.
+
+00:01:45.500 --> 00:01:47.400
+I onda idemo ponovno. Provjeravamo je li
+
+00:01:47.580 --> 00:01:50.780
+jedan manji od dva. Jest, pa
+
+00:01:50.800 --> 00:01:52.580
+izvršavamo petlju. I onda na
+
+00:01:52.620 --> 00:01:55.140
+kraju ponovno uvećamo i. Sada je
+
+00:01:55.240 --> 00:01:58.300
+dva, jedan plus jedan jednako je dva. I onda
+
+00:01:58.340 --> 00:02:00.440
+idemo treći put. Ovaj put
+
+00:02:00.480 --> 00:02:02.970
+provjeravamo je li dva manje od dva, i
+
+00:02:02.980 --> 00:02:05.680
+nije, pa ne izvršavamo petlju
+
+00:02:05.780 --> 00:02:07.140
+i time je petlja gotova.
+
+00:02:07.540 --> 00:02:10.539
+Jednostavno nastavljamo s kôdom ispod.
+
+00:02:10.640 --> 00:02:13.360
+Dakle, petlja se izvršila dvaput, a
+
+00:02:13.400 --> 00:02:16.100
+to je korisno znati. Ako
+
+00:02:16.140 --> 00:02:18.320
+krenemo od nule i imamo
+
+00:02:18.360 --> 00:02:21.460
+uvjet „manje od”, broj koji tu
+
+00:02:21.520 --> 00:02:23.780
+napišemo, ovdje dva, govori koliko
+
+00:02:23.840 --> 00:02:26.530
+će se puta petlja izvršiti. Dakle, ovo
+
+00:02:26.580 --> 00:02:28.900
+je isto što i repeat 2.
+
+00:02:30.440 --> 00:02:33.020
+Nije teško, ali je mnogo
+
+00:02:33.060 --> 00:02:38.120
+zamršenije od običnog repeat 2. Sljedeća
+
+00:02:38.180 --> 00:02:40.380
+petlja koju trebaš upoznati je petlja while.
+
+00:02:41.420 --> 00:02:45.800
+Ona kaže: „Dok vrijedi neki uvjet, izvršavaj petlju.”
+
+00:02:45.840 --> 00:02:47.190
+Recimo da imamo pravilo koje kaže
+
+00:02:47.190 --> 00:02:49.710
+da možeš pucati samo pet puta u igri Space
+
+00:02:49.740 --> 00:02:52.130
+Invaders. Onda bismo ovdje imali petlju koja
+
+00:02:52.160 --> 00:02:54.170
+glasi: dok je broj hitaca manji
+
+00:02:54.200 --> 00:02:56.940
+od pet, izvršavaj petlju koja igraču
+
+00:02:56.960 --> 00:03:00.340
+omogućuje igranje. Svaki put kad netko opuca,
+
+00:03:00.680 --> 00:03:04.000
+numShots se poveća za jedan. Na kraju
+
+00:03:04.480 --> 00:03:06.040
+dođemo do pet i petlja završava.
+
+00:03:07.100 --> 00:03:08.880
+E sad, problem s petljama while je što
+
+00:03:08.920 --> 00:03:11.440
+je vrlo lako dobiti bug zbog kojeg
+
+00:03:11.480 --> 00:03:14.040
+se petlja nikad ne zaustavlja. Takve se petlje zovu
+
+00:03:14.120 --> 00:03:15.890
+beskonačne petlje i među najčešćim
+
+00:03:15.940 --> 00:03:20.010
+su bugovima u programima. Kad se računalo
+
+00:03:20.020 --> 00:03:23.020
+uspori, ventilatori se zavrte i sve postane glasno,
+
+00:03:23.060 --> 00:03:25.860
+to je često zato što je u kôdu ostala beskonačna petlja
+
+00:03:25.880 --> 00:03:29.380
+koja se nikad ne zaustavlja. Dobro, još dvije
+
+00:03:29.460 --> 00:03:32.280
+ključne riječi u ovom brzom videu. Prva
+
+00:03:32.320 --> 00:03:35.300
+je ključna riječ break. Može se upotrijebiti
+
+00:03:35.320 --> 00:03:37.680
+bilo gdje u tijelu bilo koje petlje.
+
+00:03:38.760 --> 00:03:40.720
+Dio između vitičastih zagrada je
+
+00:03:40.780 --> 00:03:43.840
+tijelo. A kad Jiki vidi break, odmah izlazi
+
+00:03:43.880 --> 00:03:46.100
+iz petlje i prelazi
+
+00:03:46.160 --> 00:03:48.780
+na kôd koji je ispod petlje. Ako, dakle,
+
+00:03:48.880 --> 00:03:50.600
+imamo ograničenje koje kaže da se
+
+00:03:50.660 --> 00:03:53.280
+petlja izvršava 50 puta, ali želimo stati
+
+00:03:53.420 --> 00:03:55.960
+ako korisnik puca pet puta, mogli bismo
+
+00:03:56.000 --> 00:03:58.140
+na vrhu imati for-petlju koja
+
+00:03:58.200 --> 00:04:00.940
+broji od i = 0 do manje od
+
+00:04:01.120 --> 00:04:03.300
+50. A onda bismo mogli imati uvjet
+
+00:04:03.340 --> 00:04:04.720
+nasred petlje koji kaže:
+
+00:04:04.880 --> 00:04:07.720
+ako je numShots veći od ili jednak
+
+00:04:07.780 --> 00:04:12.520
+pet, onda break, zaustavi petlju. Ima
+
+00:04:12.560 --> 00:04:14.880
+situacija kad želimo preskočiti
+
+00:04:14.890 --> 00:04:18.600
+pojedinu iteraciju petlje. Zamisli da
+
+00:04:18.680 --> 00:04:20.780
+nešto želimo raditi samo za neparne brojeve.
+
+00:04:21.600 --> 00:04:22.930
+Želimo moći reći: ako je
+
+00:04:23.020 --> 00:04:25.780
+i neparan, ovaj put ne izvršavaj
+
+00:04:25.840 --> 00:04:28.380
+petlju. Ali ne želimo potpuno izaći
+
+00:04:28.420 --> 00:04:30.280
+iz petlje. Želimo samo preskočiti
+
+00:04:30.320 --> 00:04:32.670
+tu jednu iteraciju i pogledati
+
+00:04:32.720 --> 00:04:35.600
+sljedeću. A za to imamo još jednu
+
+00:04:35.640 --> 00:04:40.380
+ključnu riječ koja se zove continue. Kad Jiki vidi continue,
+
+00:04:40.420 --> 00:04:42.180
+jednostavno skoči natrag na početak
+
+00:04:42.220 --> 00:04:44.820
+petlje i krene u sljedeću iteraciju. Tako u
+
+00:04:44.860 --> 00:04:47.200
+for-of petlji, kad vidi continue,
+
+00:04:47.260 --> 00:04:48.580
+prelazi na sljedeći element
+
+00:04:48.640 --> 00:04:51.780
+u polju. U for-petlji skoči na
+
+00:04:51.840 --> 00:04:54.400
+uvećavanje i++ i zatim
+
+00:04:54.480 --> 00:04:57.980
+započne sljedeću iteraciju. Dakle, imamo
+
+00:04:58.060 --> 00:05:00.800
+for-petlje, petlje while, break i continue. U ovom videu
+
+00:05:00.840 --> 00:05:02.440
+ima puno informacija, ali se možeš
+
+00:05:02.500 --> 00:05:04.550
+vratiti i pogledati ga kad god želiš, a
+
+00:05:04.580 --> 00:05:07.080
+za svaku temu postoji i stranica pojma.
+
+00:05:07.800 --> 00:05:09.800
+Pokušaj sve te ideje primijeniti u
+
+00:05:09.820 --> 00:05:12.220
+sljedećih nekoliko vježbi. Sretno, zabavi se,
+
+00:05:12.680 --> 00:05:14.060
+i vidimo se uskoro ovdje.

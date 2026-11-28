@@ -1,0 +1,273 @@
+WEBVTT
+
+NOTE en_md5 51f04781025bf1dbba2ded55c062926f
+
+00:00:00.140 --> 00:00:03.580
+Evo nas ponovno. Do sada smo pri stvaranju varijabli
+
+00:00:03.740 --> 00:00:06.560
+koristili samo jednostavne vrijednosti: broj poput
+
+00:00:06.840 --> 00:00:10.620
+50 ili string poput yellow. Varijable
+
+00:00:10.660 --> 00:00:13.340
+postaju mnogo moćnije kad ih možemo
+
+00:00:13.440 --> 00:00:16.460
+koristiti u kombinaciji jedne s drugima. Kad
+
+00:00:16.540 --> 00:00:19.000
+možemo reći da lijevi rub
+
+00:00:19.040 --> 00:00:22.030
+pravokutnika treba biti na određenoj udaljenosti od
+
+00:00:22.080 --> 00:00:25.660
+ruba platna. U programiranju
+
+00:00:25.720 --> 00:00:28.810
+možemo koristiti običnu, osnovnu matematiku, poput zbrajanja,
+
+00:00:28.940 --> 00:00:32.340
+oduzimanja, množenja i dijeljenja, a pritom možemo koristiti
+
+00:00:32.380 --> 00:00:35.140
+i varijable koje smo već postavili.
+
+00:00:35.200 --> 00:00:39.020
+Krenimo, ovaj, od toga da
+
+00:00:39.060 --> 00:00:41.300
+na platnu želimo nacrtati pravokutnik
+
+00:00:41.960 --> 00:00:43.800
+koji počinje 10
+
+00:00:44.480 --> 00:00:46.980
+od lijevog i od desnog ruba te
+
+00:00:47.200 --> 00:00:48.960
+20 od gornjeg i donjeg ruba.
+
+00:00:49.900 --> 00:00:51.580
+Dakle, nalazit će se u sredini
+
+00:00:51.620 --> 00:00:53.900
+platna, malo širi nego što je
+
+00:00:53.960 --> 00:00:57.740
+visok. Sjetit ćeš se da kad crtamo
+
+00:00:57.760 --> 00:01:00.430
+pravokutnik, moramo znati left (lijevi rub), top (gornji rub),
+
+00:01:00.600 --> 00:01:02.510
+width (širina) i height (visina), kao i boju.
+
+00:01:03.360 --> 00:01:04.820
+Pa možemo početi tako da to
+
+00:01:04.920 --> 00:01:08.320
+zapišemo. A sada moramo stvarno izračunati
+
+00:01:08.420 --> 00:01:10.220
+koliki bi trebali biti left, top, width i height.
+
+00:01:10.240 --> 00:01:13.100
+Postavimo ih. left je
+
+00:01:13.260 --> 00:01:15.660
+20. Ups, oprosti, left je 10. top je
+
+00:01:15.940 --> 00:01:18.920
+20. width, pa, width je
+
+00:01:19.020 --> 00:01:22.020
+veličina platna, a to je 100, minus
+
+00:01:22.080 --> 00:01:23.340
+10 s lijeve i 10
+
+00:01:23.360 --> 00:01:26.100
+s desne strane, dakle 80. A
+
+00:01:26.180 --> 00:01:29.040
+height je visina platna, koja je
+
+00:01:29.080 --> 00:01:31.580
+također 100, minus 20
+
+00:01:31.640 --> 00:01:33.660
+na vrhu i 20 na dnu, dakle
+
+00:01:33.960 --> 00:01:37.860
+60. Dakle, možemo postaviti te varijable. left
+
+00:01:37.920 --> 00:01:42.840
+10, top 20, width 80, height 60.
+
+00:01:42.860 --> 00:01:44.880
+Ovo ti je vjerojatno prilično poznato. To je
+
+00:01:44.920 --> 00:01:46.700
+ono što dosad radiš u
+
+00:01:46.740 --> 00:01:50.940
+vježbama. No što se dogodi ako sad želimo
+
+00:01:50.960 --> 00:01:54.140
+pravokutnik malo uvući,
+
+00:01:54.160 --> 00:01:55.400
+malo ga smanjiti? Ako ga želimo
+
+00:01:55.460 --> 00:01:57.040
+pomaknuti 20 od lijevog i
+
+00:01:57.100 --> 00:01:59.040
+desnog ruba te 30 od gornjeg i
+
+00:01:59.060 --> 00:02:02.620
+donjeg ruba? Moramo sve
+
+00:02:02.720 --> 00:02:06.320
+iznova izračunati. width je sada 100 minus
+
+00:02:06.560 --> 00:02:10.280
+20 minus 20, a height je 100
+
+00:02:10.360 --> 00:02:14.320
+minus 30 minus 30, i to je definitivno
+
+00:02:14.420 --> 00:02:17.280
+više posla i više matematike nego što
+
+00:02:17.320 --> 00:02:20.400
+želim raditi. Zato možemo reći
+
+00:02:20.420 --> 00:02:24.000
+računalu da to napravi umjesto nas. Možemo
+
+00:02:24.060 --> 00:02:27.680
+postaviti da width bude 100 minus
+
+00:02:27.840 --> 00:02:31.620
+left minus left, a height
+
+00:02:31.700 --> 00:02:34.720
+100 minus top minus top,
+
+00:02:34.960 --> 00:02:37.580
+jer je gornji i donji razmak isti. Ili
+
+00:02:37.600 --> 00:02:40.980
+to možemo zapisati kao 100 minus
+
+00:02:41.240 --> 00:02:44.820
+left puta dva, odnosno 100 minus
+
+00:02:44.940 --> 00:02:48.620
+top puta dva. I sad, ako promijenimo
+
+00:02:48.660 --> 00:02:52.040
+left ili top, promijenit će se
+
+00:02:52.080 --> 00:02:54.860
+i width i height. Stvari se
+
+00:02:54.900 --> 00:02:57.430
+počinju odnositi jedna na drugu. A što
+
+00:02:57.440 --> 00:03:00.960
+s platnom? Ono je sada 100. No što
+
+00:03:01.020 --> 00:03:03.700
+ako se naše platno promijeni i bude 200 široko
+
+00:03:03.740 --> 00:03:06.540
+i visoko? Pa, vjerojatno bismo trebali postaviti
+
+00:03:06.620 --> 00:03:09.560
+varijablu canvasSize (veličina platna) i postaviti je
+
+00:03:09.580 --> 00:03:13.230
+na 100. I sad je naš left, oprosti,
+
+00:03:13.260 --> 00:03:17.740
+naš width je canvasSize minus left puta dva,
+
+00:03:18.200 --> 00:03:22.160
+a naš height canvasSize minus top puta
+
+00:03:22.200 --> 00:03:26.120
+dva. Razmislimo što Jiki radi
+
+00:03:26.480 --> 00:03:30.580
+kad napišemo let height jednako canvasSize minus
+
+00:03:30.700 --> 00:03:33.310
+top puta dva. Pa, počinje tako da
+
+00:03:33.310 --> 00:03:35.220
+s police uzme kutiju top i
+
+00:03:35.260 --> 00:03:37.660
+u njoj nađe 20, izvadi
+
+00:03:37.680 --> 00:03:40.160
+svoj džepni kalkulator i izračuna 20 puta dva
+
+00:03:40.580 --> 00:03:42.740
+te zapamti 40.
+
+00:03:43.720 --> 00:03:45.860
+Zatim s police uzme
+
+00:03:45.900 --> 00:03:49.540
+kutiju canvasSize, u njoj nađe 100 i
+
+00:03:49.600 --> 00:03:52.780
+izračuna da je 100 minus 40 jednako 60.
+
+00:03:53.840 --> 00:03:56.350
+I sad zna da ono što zapravo kažemo
+
+00:03:56.400 --> 00:04:00.000
+znači let height jednako 60. Zato posluša
+
+00:04:00.040 --> 00:04:02.320
+let, uzme novu kutiju i napiše
+
+00:04:02.360 --> 00:04:04.440
+na nju height, a zatim stavi 60
+
+00:04:04.580 --> 00:04:06.900
+u nju. A kad kasnije upotrijebi height,
+
+00:04:07.040 --> 00:04:09.600
+jednostavno opet izvadi
+
+00:04:09.640 --> 00:04:13.720
+60. Pokušaj sve ovo primijeniti u
+
+00:04:13.820 --> 00:04:16.180
+sljedećih nekoliko vježbi i postat će ti
+
+00:04:16.240 --> 00:04:18.649
+sve jasnije. I još nešto: kad ti
+
+00:04:18.700 --> 00:04:22.070
+sve proradi, poigraj se promjenom vrijednosti
+
+00:04:22.100 --> 00:04:25.200
+varijabli i vidi što se događa. Promatraj kako
+
+00:04:25.220 --> 00:04:28.420
+rastu i kako se smanjuju. Uzmi si
+
+00:04:28.480 --> 00:04:31.480
+vremena, razmisli o odnosima među stvarima i
+
+00:04:31.500 --> 00:04:32.670
+vidimo se uskoro ovdje.

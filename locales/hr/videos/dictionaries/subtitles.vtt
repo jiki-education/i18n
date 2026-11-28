@@ -1,0 +1,270 @@
+WEBVTT
+
+NOTE en_md5 c5187b46923e87c2aac86912c90dfb53
+
+00:00:00.100 --> 00:00:03.140
+Evo nas opet. Nadam se da ti je s
+
+00:00:03.180 --> 00:00:06.810
+poljima sada lakše. Polja su naš prvi izbor kad
+
+00:00:06.840 --> 00:00:09.740
+imamo popis bilo čega: popis
+
+00:00:09.760 --> 00:00:11.560
+mentora, popis rezultata, popis
+
+00:00:11.600 --> 00:00:14.420
+sastojaka. Za bilo kakav popis posegni
+
+00:00:14.440 --> 00:00:17.630
+za poljem. Ali postoji još jedna struktura podataka koja je
+
+00:00:17.720 --> 00:00:20.060
+također vrlo česta kad želiš nešto
+
+00:00:20.070 --> 00:00:23.380
+malo složenije od popisa. Zamisli
+
+00:00:23.420 --> 00:00:24.780
+da želimo pohraniti nekoliko podataka o meni:
+
+00:00:25.500 --> 00:00:27.580
+ime, dob i mjesto rođenja.
+
+00:00:28.280 --> 00:00:30.140
+Možeš za to upotrijebiti polje,
+
+00:00:30.150 --> 00:00:32.200
+ali nije baš jasno što se
+
+00:00:32.240 --> 00:00:34.850
+u njemu nalazi. Je li Engleska mjesto gdje sam
+
+00:00:34.880 --> 00:00:37.210
+rođen ili gdje živim? Je li 42 moja
+
+00:00:37.300 --> 00:00:40.120
+dob ili nešto drugo? I ako to želim
+
+00:00:40.160 --> 00:00:42.050
+upotrijebiti, moram zapamtiti da je
+
+00:00:42.080 --> 00:00:44.740
+prva pozicija za ime, druga
+
+00:00:44.780 --> 00:00:47.900
+za dob, a treća za mjesto rođenja.
+
+00:00:47.920 --> 00:00:49.840
+Sve je to malo neuredno, a neuredno je
+
+00:00:49.880 --> 00:00:52.420
+zato što ovo i nije popis stvari.
+
+00:00:52.480 --> 00:00:55.769
+Složenije je od toga. I tu
+
+00:00:55.800 --> 00:00:58.500
+na scenu stupaju rječnici. Rječnik je
+
+00:00:58.560 --> 00:01:00.340
+nova vrsta strukture podataka. To ti je peta
+
+00:01:00.420 --> 00:01:03.830
+vrsta. Imaš stringove, brojeve, Boolean, polja, a
+
+00:01:03.880 --> 00:01:06.200
+sada i rječnike. A rječnik
+
+00:01:06.260 --> 00:01:08.620
+zamisli kao stranicu
+
+00:01:08.800 --> 00:01:12.180
+bilježnice na spiralu. S lijeve strane imaš
+
+00:01:12.220 --> 00:01:15.460
+naslove, riječi name, age, birthplace, a
+
+00:01:15.500 --> 00:01:18.400
+za njih kažemo da su ključevi. A s desne
+
+00:01:18.480 --> 00:01:20.240
+strane, uz svaki naslov, imaš
+
+00:01:20.300 --> 00:01:24.520
+stvarne podatke: Jeremy, 42, England, a za njih
+
+00:01:24.600 --> 00:01:28.300
+kažemo da su vrijednosti. Kao i polje,
+
+00:01:28.340 --> 00:01:31.180
+rječnik je jedna stvar. To je jedna stranica
+
+00:01:31.190 --> 00:01:33.830
+iz bilježnice. I kao i polje, Jiki ga može
+
+00:01:33.840 --> 00:01:35.250
+staviti u varijablu, u kutiju,
+
+00:01:35.720 --> 00:01:37.930
+ili na ulaz funkcije, ili
+
+00:01:37.980 --> 00:01:39.540
+ga može izvući iz
+
+00:01:39.560 --> 00:01:42.200
+izlaznog otvora. A evo kako rječnik izgleda
+
+00:01:42.260 --> 00:01:45.080
+u kôdu. Vitičastim zagradama
+
+00:01:45.120 --> 00:01:47.490
+označavamo početak i kraj, a
+
+00:01:47.520 --> 00:01:49.420
+unutra imaš parove: ključ s
+
+00:01:49.480 --> 00:01:51.700
+lijeve strane, dvotočku i vrijednost
+
+00:01:51.740 --> 00:01:53.860
+s desne. Između svakog para
+
+00:01:53.900 --> 00:01:56.260
+ide zarez. Jiki to vidi i
+
+00:01:56.280 --> 00:01:58.600
+izvadi svoju bilježnicu na spiralu. Zapiše name,
+
+00:01:58.960 --> 00:02:02.100
+Jeremy, age, 42 i tako dalje za svaki
+
+00:02:02.140 --> 00:02:04.440
+par. A kad završi, otkine
+
+00:02:04.480 --> 00:02:06.320
+stranicu i stavi je u kutiju
+
+00:02:06.420 --> 00:02:09.360
+s naljepnicom person. Treba znati nekoliko
+
+00:02:09.420 --> 00:02:12.060
+pravila. Ključevi su uvijek stringovi. Moraju biti
+
+00:02:12.140 --> 00:02:14.620
+u navodnicima, a svaki ključ mora biti
+
+00:02:14.680 --> 00:02:18.170
+jedinstven. Ne možeš imati dva ključa
+
+00:02:18.260 --> 00:02:21.420
+name u istom rječniku. Vrijednosti
+
+00:02:21.480 --> 00:02:23.150
+mogu biti iste ako želiš,
+
+00:02:23.280 --> 00:02:25.810
+ali ključevi moraju biti različiti,
+
+00:02:25.820 --> 00:02:27.600
+a vrijednosti mogu biti bilo što:
+
+00:02:27.680 --> 00:02:31.000
+stringovi, brojevi, Boolean, polja ili čak drugi rječnici.
+
+00:02:32.140 --> 00:02:34.540
+Možeš imati i prazan rječnik, baš
+
+00:02:34.600 --> 00:02:37.220
+kao što smo imali prazno polje,
+
+00:02:37.280 --> 00:02:38.800
+pa možemo krenuti od njega i kasnije
+
+00:02:38.820 --> 00:02:42.210
+ga nadograditi. Dobro, rječnik
+
+00:02:42.260 --> 00:02:44.160
+dakle imaš, ali kako iz njega
+
+00:02:44.220 --> 00:02:46.900
+nešto izvući? Koristimo istu sintaksu s uglatim
+
+00:02:46.920 --> 00:02:48.960
+zagradama kao kod polja i
+
+00:02:49.020 --> 00:02:52.980
+stringova, ali umjesto broja pozicije
+
+00:02:53.020 --> 00:02:55.040
+upisujemo ključ. Pa ako želimo
+
+00:02:55.100 --> 00:02:57.390
+iz rječnika izvući nečije ime,
+
+00:02:57.940 --> 00:03:01.620
+napišemo varijablu person, uglate zagrade, a
+
+00:03:01.640 --> 00:03:03.580
+unutra ključ, u ovom slučaju name, u
+
+00:03:03.660 --> 00:03:07.260
+navodnicima. To Jikiju kaže da pogleda
+
+00:03:07.300 --> 00:03:09.970
+u rječnik person, pronađe ključ
+
+00:03:10.080 --> 00:03:12.900
+name i izvadi njegovu vrijednost. Jiki
+
+00:03:13.040 --> 00:03:15.000
+odlazi do kutije person, vadi
+
+00:03:15.040 --> 00:03:17.340
+stranicu iz bilježnice, pregledava sve
+
+00:03:17.400 --> 00:03:19.760
+ključeve dok ne pronađe name, zatim pročita
+
+00:03:19.800 --> 00:03:21.900
+vrijednost Jeremy i stavi je u
+
+00:03:21.910 --> 00:03:27.540
+novu kutiju nazvanu name. Uglate zagrade uvijek
+
+00:03:27.580 --> 00:03:29.980
+znače isto: posegneš u nešto
+
+00:03:29.990 --> 00:03:32.370
+i izvadiš ono što ti treba. Kod polja i stringova
+
+00:03:32.960 --> 00:03:34.720
+koristiš broj da kažeš s koje pozicije
+
+00:03:34.760 --> 00:03:37.580
+želiš nešto dobiti. Kod rječnika
+
+00:03:37.700 --> 00:03:40.140
+kao ključ koristiš string. Ista
+
+00:03:40.180 --> 00:03:43.340
+ideja, samo malo drukčija sintaksa. Dobro,
+
+00:03:43.380 --> 00:03:45.390
+čeka te nekoliko vježbi u kojima ćeš uvježbati
+
+00:03:45.500 --> 00:03:47.640
+stvaranje rječnika i čitanje vrijednosti iz njih.
+
+00:03:48.260 --> 00:03:50.160
+Sve što ti treba upravo smo prošli:
+
+00:03:50.580 --> 00:03:52.660
+vitičaste zagrade za stvaranje, uglate
+
+00:03:52.680 --> 00:03:55.200
+za pristup. Ne žuri s njima. Sretno,
+
+00:03:55.240 --> 00:03:56.820
+a vidimo se uskoro ovdje.

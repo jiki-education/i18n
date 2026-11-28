@@ -1,0 +1,207 @@
+WEBVTT
+
+NOTE en_md5 d39fabecd86df2df0d2b749f6d2241ba
+
+00:00:00.260 --> 00:00:02.070
+Evo nas opet. Nadam se da su ti
+
+00:00:02.120 --> 00:00:04.900
+sve one vježbe bile zabavne. Fantastično
+
+00:00:04.940 --> 00:00:07.970
+napreduješ. Bravo! Ovaj će video
+
+00:00:08.000 --> 00:00:10.740
+biti kratak. Već znaš što su stringovi.
+
+00:00:10.940 --> 00:00:12.800
+To su papirići na kojima
+
+00:00:12.840 --> 00:00:15.440
+piše tekst. Koristiš ih kroz cijeli tečaj.
+
+00:00:15.520 --> 00:00:18.960
+Ali do sada svaki string koji koristiš
+
+00:00:19.100 --> 00:00:22.000
+upisuješ izravno. Što se
+
+00:00:22.040 --> 00:00:24.620
+dogodi ako želiš sastaviti string
+
+00:00:24.660 --> 00:00:28.500
+na temelju varijabli ili uvjeta? Kako
+
+00:00:28.560 --> 00:00:31.200
+to postižemo? Pokazat ću ti
+
+00:00:31.300 --> 00:00:34.520
+dva načina. Prvi se
+
+00:00:34.640 --> 00:00:38.370
+zove nadovezivanje stringova, što je otmjen i
+
+00:00:38.460 --> 00:00:41.600
+pomalo zbunjujuć način da se kaže da se dva stringa
+
+00:00:41.640 --> 00:00:46.120
+nadovežu jedan na drugi. Zamisli da imaš dvije riječi, hello i
+
+00:00:46.160 --> 00:00:48.420
+world, i da želiš stvoriti string
+
+00:00:48.440 --> 00:00:51.730
+koji sadrži hello world. Možeš jednostavno napisati
+
+00:00:51.940 --> 00:00:54.460
+hello world kao jedan string, ali možeš
+
+00:00:54.540 --> 00:00:59.570
+napisati i hello plus razmak world, i to
+
+00:00:59.600 --> 00:01:03.260
+će ti dati isti string. Naravno,
+
+00:01:03.340 --> 00:01:05.340
+u ovom scenariju to i nije baš korisno.
+
+00:01:05.940 --> 00:01:08.180
+Ali što ako imamo varijablu
+
+00:01:08.240 --> 00:01:10.420
+s nečijim imenom i želimo
+
+00:01:10.460 --> 00:01:12.780
+tu osobu pozdraviti? Zamisli da imamo
+
+00:01:12.820 --> 00:01:16.020
+varijablu koja se zove name, a u njoj je ponekad Jeremy,
+
+00:01:16.060 --> 00:01:18.860
+a ponekad Jiki. Pomoću te varijable
+
+00:01:18.920 --> 00:01:22.280
+želimo reći hello Jeremy ili hello Jiki.
+
+00:01:23.380 --> 00:01:25.860
+Pa, to možemo postići nadovezivanjem
+
+00:01:25.920 --> 00:01:30.600
+tako da napišemo hello plus name, i to
+
+00:01:30.620 --> 00:01:33.480
+će nam dati hello Jeremy ili hello
+
+00:01:33.620 --> 00:01:37.320
+Jiki, ili pozdrav bilo kome drugome, ovisno o tome
+
+00:01:37.360 --> 00:01:41.000
+što je u kutiji name. Možemo
+
+00:01:41.040 --> 00:01:44.220
+upotrijebiti i nešto što se zove predlošci stringova
+
+00:01:44.280 --> 00:01:48.790
+da postignemo isto. To je još jedna bespotrebno otmjena, zbunjujuća riječ
+
+00:01:48.840 --> 00:01:53.920
+koja znači ubacivanje stringova u druge stringove. Dakle,
+
+00:01:53.960 --> 00:01:56.950
+umjesto da stringove nadovezujemo, možemo imati
+
+00:01:57.120 --> 00:02:00.830
+string ili predložak koji u sebi ima mjesta
+
+00:02:00.900 --> 00:02:04.020
+za druge stringove. Za to
+
+00:02:04.040 --> 00:02:09.800
+umjesto navodnika koristimo obrnute kvačice. Obrnute kvačice su
+
+00:02:09.880 --> 00:02:12.420
+kvačice okrenute unatrag, kao što im i ime kaže, ali
+
+00:02:12.460 --> 00:02:15.080
+možda ti dosad nisu trebale, pa
+
+00:02:15.120 --> 00:02:17.100
+moraš pronaći pravu tipku
+
+00:02:17.140 --> 00:02:20.730
+na tipkovnici. Njima stvaramo
+
+00:02:20.800 --> 00:02:24.150
+predložak koji može sadržavati druge stringove. A
+
+00:02:24.220 --> 00:02:27.220
+da u predložak ubacimo string,
+
+00:02:27.300 --> 00:02:30.540
+koristimo još jednu neobičnu sintaksu, s dolarom i vitičastim zagradama.
+
+00:02:30.580 --> 00:02:33.160
+Primjerice, da dobijemo isto što i
+
+00:02:33.180 --> 00:02:36.200
+hello plus name koje smo upravo vidjeli,
+
+00:02:36.420 --> 00:02:40.700
+možemo... možemo napisati obrnutu kvačicu, hello, znak dolara,
+
+00:02:40.860 --> 00:02:45.180
+vitičasta zagrada, name, vitičasta zagrada, obrnuta kvačica. To izgleda
+
+00:02:45.220 --> 00:02:46.560
+puno bolje nego što zvuči kad to izgovorim.
+
+00:02:47.800 --> 00:02:50.520
+I to radi točno isto
+
+00:02:50.580 --> 00:02:53.320
+što i nadovezivanje stringova. Ali kad imaš
+
+00:02:53.390 --> 00:02:56.120
+više stringova koje treba sastaviti na jedno
+
+00:02:56.160 --> 00:02:58.320
+mjesto, ovako je mnogo praktičnije.
+
+00:02:59.160 --> 00:03:00.049
+Trebat će ti malo
+
+00:03:00.100 --> 00:03:02.380
+vremena da se navikneš na tu sintaksu,
+
+00:03:02.900 --> 00:03:05.420
+ali u njoj nema ničeg osobito složenog.
+
+00:03:07.000 --> 00:03:09.140
+Pripremio sam ti dvije vježbe da to
+
+00:03:09.180 --> 00:03:11.780
+uvježbaš. Prva koristi isti
+
+00:03:11.840 --> 00:03:14.420
+obrazac hello name koji smo upravo vidjeli. Možeš
+
+00:03:14.460 --> 00:03:17.060
+je riješiti nadovezivanjem stringova ili ovim predlošcima,
+
+00:03:18.100 --> 00:03:20.640
+a oboje ću ti staviti u upute
+
+00:03:20.680 --> 00:03:23.880
+kao podsjetnik. Druga vježba je klasično
+
+00:03:24.100 --> 00:03:27.120
+pitanje s razgovora za posao. Kad to naučiš,
+
+00:03:27.200 --> 00:03:29.760
+dobro će ti doći na budućim razgovorima za posao.
+
+00:03:30.620 --> 00:03:31.980
+Sretno, i vidimo se
+
+00:03:32.040 --> 00:03:32.380
+uskoro.

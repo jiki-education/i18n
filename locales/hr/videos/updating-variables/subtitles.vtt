@@ -1,0 +1,297 @@
+WEBVTT
+
+NOTE en_md5 e356df7bcabc2d9e377cede51ea7aaa5
+
+00:00:00.220 --> 00:00:04.200
+Evo nas opet. Do sada smo, kad smo stvarali varijable,
+
+00:00:04.520 --> 00:00:07.100
+stavljali vrijednosti u kutije i poslije
+
+00:00:07.140 --> 00:00:10.059
+ih vadili. To nam je bilo jako korisno
+
+00:00:10.130 --> 00:00:13.080
+jer je kôd jasniji i jer smo
+
+00:00:13.140 --> 00:00:15.520
+manje morali računati u glavi
+
+00:00:15.560 --> 00:00:18.720
+nego inače. Ali prava korist
+
+00:00:18.780 --> 00:00:21.940
+od varijabli je mogućnost da mijenjamo
+
+00:00:22.020 --> 00:00:24.760
+ono što je u kutiji, ono što je u varijabli,
+
+00:00:24.800 --> 00:00:27.710
+tijekom programa. Pa iako možemo
+
+00:00:27.740 --> 00:00:30.120
+izvršiti isti dio kôda više puta,
+
+00:00:30.660 --> 00:00:33.900
+ono što radi može se promijeniti ovisno o tome što je
+
+00:00:33.940 --> 00:00:38.540
+u kutijama. Recimo da želimo posaditi
+
+00:00:38.580 --> 00:00:41.020
+cvijet u vrtu. Imamo
+
+00:00:41.030 --> 00:00:44.340
+zgodnu funkciju plant koja ima jedan ulaz:
+
+00:00:44.380 --> 00:00:46.060
+poziciju na koju želimo staviti
+
+00:00:46.100 --> 00:00:48.380
+cvijet. Pa ako želimo staviti
+
+00:00:48.400 --> 00:00:52.010
+cvijet 10 od ruba, napišemo plant(10).
+
+00:00:52.010 --> 00:00:55.880
+Lijepo i jednostavno. Što ako
+
+00:00:55.960 --> 00:00:59.340
+želimo posaditi osam cvjetova? Pa, mogli bismo
+
+00:00:59.360 --> 00:01:02.210
+napisati plant 10, plant 20, plant 30 i
+
+00:01:02.260 --> 00:01:06.780
+tako dalje, ali to je prilično naporno. A već smo
+
+00:01:06.820 --> 00:01:10.350
+učili o nečemu što nam pomaže zamijeniti
+
+00:01:10.380 --> 00:01:13.120
+ovakav naporan kôd. Nadam se da ti se mozak
+
+00:01:13.160 --> 00:01:15.640
+vrti i viče: „Upotrijebi petlju! Upotrijebi
+
+00:01:15.680 --> 00:01:19.440
+blok repeat!” I to je točno tako. Zato
+
+00:01:19.480 --> 00:01:22.120
+postavimo poziciju na 10, a
+
+00:01:22.180 --> 00:01:25.200
+zatim napravimo blok repeat u kojem pozivamo
+
+00:01:25.240 --> 00:01:27.350
+plant, koristimo funkciju plant, osam puta.
+
+00:01:28.900 --> 00:01:32.160
+Što misliš da će se dogoditi? Pa,
+
+00:01:32.180 --> 00:01:35.180
+posadit će osam cvjetova, ali će ih posaditi
+
+00:01:35.200 --> 00:01:38.000
+svaki put na isto mjesto, što
+
+00:01:38.060 --> 00:01:41.140
+baš i nije ono što želimo. Zastanimo
+
+00:01:41.280 --> 00:01:42.960
+na trenutak i razmislimo što Jiki
+
+00:01:43.000 --> 00:01:45.420
+ovdje radi. Izrađuje kutiju s
+
+00:01:45.460 --> 00:01:47.600
+naljepnicom position. U nju stavlja 10.
+
+00:01:48.180 --> 00:01:50.330
+Zatim osam puta pokrene stroj plant.
+
+00:01:51.420 --> 00:01:54.380
+Svaki put izvadi vrijednost iz
+
+00:01:54.400 --> 00:01:57.730
+kutije position. Ona je uvijek 10 i
+
+00:01:57.760 --> 00:02:01.340
+svaki put ubaci isti broj 10. Dakle,
+
+00:02:01.360 --> 00:02:03.400
+trebamo način da se
+
+00:02:03.460 --> 00:02:06.490
+svaki put malo pomaknemo. Nakon što
+
+00:02:06.540 --> 00:02:08.820
+posadimo cvijet, želimo reći Jikiju
+
+00:02:08.960 --> 00:02:12.200
+da poziciju pomakne za 10 i tako bude spreman
+
+00:02:12.300 --> 00:02:16.410
+posaditi sljedeći cvijet. Zaboravimo
+
+00:02:16.500 --> 00:02:18.800
+na trenutak kôd: kako to
+
+00:02:18.900 --> 00:02:22.360
+izgleda logički? Ako ti kažem:
+
+00:02:22.440 --> 00:02:24.460
+„Posadi prvi cvijet na 10,
+
+00:02:24.620 --> 00:02:26.320
+sljedeći na 20, pa sljedeći
+
+00:02:26.360 --> 00:02:29.140
+na 30”, kako tvoj mozak zna da
+
+00:02:29.180 --> 00:02:31.549
+sljedeći treba posaditi na 40,
+
+00:02:32.320 --> 00:02:33.940
+a onaj nakon njega
+
+00:02:33.960 --> 00:02:38.280
+na 50? Tvoj mozak
+
+00:02:38.340 --> 00:02:41.680
+prati trenutni broj i dodaje mu
+
+00:02:41.740 --> 00:02:44.380
+10, a zatim taj broj ažurira
+
+00:02:44.440 --> 00:02:47.510
+u tvojoj glavi. I u kôdu možemo
+
+00:02:47.520 --> 00:02:50.950
+napraviti potpuno istu stvar. Da to napravimo,
+
+00:02:51.160 --> 00:02:54.380
+kažemo: „Ažuriraj kutiju position tako da
+
+00:02:54.440 --> 00:03:00.500
+u njoj bude trenutna vrijednost pozicije plus 10.” Kad
+
+00:03:00.560 --> 00:03:03.040
+Jiki to vidi, izvadit će trenutni broj
+
+00:03:03.120 --> 00:03:05.460
+iz kutije position, dodati mu 10,
+
+00:03:05.540 --> 00:03:08.570
+obaviti to računanje, zbrojiti ih i
+
+00:03:08.580 --> 00:03:10.720
+zatim rezultat vratiti u kutiju
+
+00:03:10.800 --> 00:03:14.000
+za sljedeći put. Pa ako to dodamo
+
+00:03:14.060 --> 00:03:15.960
+u svoj program, tako da sada kažemo:
+
+00:03:16.220 --> 00:03:18.680
+„Postavi početnu vrijednost pozicije
+
+00:03:18.700 --> 00:03:21.490
+na 10”, zatim osam puta posadi cvijet
+
+00:03:22.040 --> 00:03:24.860
+na tu poziciju i onda promijeni poziciju
+
+00:03:24.920 --> 00:03:28.360
+tako da bude 10 veća nego prije, naš kôd
+
+00:03:28.420 --> 00:03:30.640
+radi i dobivamo osam cvjetova na razmaku.
+
+00:03:32.440 --> 00:03:35.400
+Primijeti da nema let kad ažuriramo
+
+00:03:35.410 --> 00:03:38.980
+varijablu. To je jako važno. Kad Jiki vidi
+
+00:03:39.140 --> 00:03:42.400
+let, on stvara novu kutiju. Ali ovdje
+
+00:03:42.420 --> 00:03:44.560
+ne želimo stvoriti novu kutiju.
+
+00:03:44.600 --> 00:03:46.480
+Želimo promijeniti ono što je u kutiji
+
+00:03:46.540 --> 00:03:50.920
+koju već imamo. Također primijeti da
+
+00:03:51.020 --> 00:03:54.320
+kutiju stvaramo samo jednom, izvan
+
+00:03:54.380 --> 00:03:57.500
+petlje. To je važno zapamtiti. Stvori kutiju
+
+00:03:57.620 --> 00:03:59.720
+jednom na početku, a zatim je ažuriraj
+
+00:03:59.760 --> 00:04:03.500
+svaki put kad se petlja izvrši. Dobro. U ovom smo
+
+00:04:03.560 --> 00:04:05.850
+videu prešli dosta toga. Možemo
+
+00:04:05.900 --> 00:04:08.020
+ažurirati ono što je u kutijama i
+
+00:04:08.080 --> 00:04:10.880
+tu moć iskoristiti za praćenje nečega što se mijenja
+
+00:04:10.940 --> 00:04:14.320
+tijekom vremena. Taj ćeš obrazac koristiti stalno:
+
+00:04:14.420 --> 00:04:17.300
+praćenje pozicije, brojanje koliko se puta nešto
+
+00:04:17.340 --> 00:04:21.240
+dogodilo, vođenje rezultata. Kad god trebaš zapamtiti
+
+00:04:21.260 --> 00:04:24.780
+nešto što se mijenja dok program radi,
+
+00:04:24.820 --> 00:04:27.520
+ovako to radiš. Sad slijedi
+
+00:04:27.620 --> 00:04:29.460
+nekoliko vježbi na kojima ćeš
+
+00:04:29.500 --> 00:04:32.060
+ovo moći uvježbati. Slobodno se
+
+00:04:32.100 --> 00:04:33.760
+vrati na ovaj video ako zapneš.
+
+00:04:33.800 --> 00:04:36.420
+To nije varanje. Ova tema može djelovati prilično
+
+00:04:36.460 --> 00:04:38.830
+složeno. Sve će se razjasniti, ali na
+
+00:04:38.840 --> 00:04:40.510
+početku zna biti previše. I
+
+00:04:40.540 --> 00:04:41.930
+nadam se da će ti, kad se vidimo za
+
+00:04:41.930 --> 00:04:44.510
+nekoliko vježbi, ovaj obrazac
+
+00:04:44.540 --> 00:04:46.090
+već biti malo poznatiji
+
+00:04:46.120 --> 00:04:48.600
+i da će ti samopouzdanje rasti.
+
+00:04:48.640 --> 00:04:48.800
+Sretno.

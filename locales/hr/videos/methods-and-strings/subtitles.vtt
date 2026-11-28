@@ -1,0 +1,222 @@
+WEBVTT
+
+NOTE en_md5 6ff1da8907b7499eb2c565476fd62b73
+
+00:00:00.160 --> 00:00:02.940
+Evo nas ponovno. Do sada smo o
+
+00:00:03.180 --> 00:00:05.540
+stringovima i brojevima razmišljali kao o
+
+00:00:05.600 --> 00:00:10.140
+prilično statičnim stvarima. I dok to doista jesu,
+
+00:00:10.180 --> 00:00:13.260
+u njih je ugrađeno i mnogo funkcionalnosti
+
+00:00:13.540 --> 00:00:16.240
+koje Jiki može iskoristiti. Kako budemo
+
+00:00:16.320 --> 00:00:18.790
+napredovali, učit ćemo o tim funkcionalnostima,
+
+00:00:18.840 --> 00:00:20.940
+o tim sposobnostima koje imaju
+
+00:00:20.980 --> 00:00:23.690
+i koje ti znatno olakšavaju život.
+
+00:00:23.700 --> 00:00:26.100
+Postoje dvije vrste sposobnosti koje ćemo
+
+00:00:26.160 --> 00:00:30.220
+pogledati: svojstva i metode. Krenimo
+
+00:00:30.240 --> 00:00:34.750
+od svojstava. Svojstva su činjenice o nečemu
+
+00:00:34.800 --> 00:00:37.370
+što možemo pitati Jikija da nam kaže.
+
+00:00:37.400 --> 00:00:40.800
+Tako na primjer stringovi imaju svojstvo
+
+00:00:40.840 --> 00:00:43.500
+koje se zove length, pomoću kojeg nam Jiki
+
+00:00:43.540 --> 00:00:46.020
+može reći koliko je string dugačak. Dakle,
+
+00:00:46.060 --> 00:00:48.100
+umjesto da petljom prolazimo kroz sva slova
+
+00:00:48.140 --> 00:00:50.380
+i računamo koliki je string,
+
+00:00:50.400 --> 00:00:52.300
+možemo jednostavno pitati Jikija da nam kaže.
+
+00:00:53.700 --> 00:00:55.620
+A za to koristimo novi
+
+00:00:55.700 --> 00:00:59.080
+oblik sintakse: točku. Na primjer, ako
+
+00:00:59.100 --> 00:01:01.460
+imamo string Jeremy i želimo
+
+00:01:01.500 --> 00:01:05.540
+doznati njegovu duljinu, možemo napisati Jeremy.length,
+
+00:01:07.240 --> 00:01:10.200
+i to je sve. Kad Jiki stvori string,
+
+00:01:10.400 --> 00:01:12.500
+prebroji slova i nekako
+
+00:01:12.540 --> 00:01:14.240
+u kut zapiše broj koji govori
+
+00:01:14.260 --> 00:01:16.580
+koliko ih je. A zatim, kad upotrijebimo
+
+00:01:16.620 --> 00:01:19.960
+svojstvo length, Jiki jednostavno provjeri
+
+00:01:20.040 --> 00:01:23.130
+o kojem se broju radilo. Tako u našem primjeru Jeremy.length,
+
+00:01:23.220 --> 00:01:27.480
+kad Jiki stvori string Jeremy,
+
+00:01:27.560 --> 00:01:29.510
+prebroji slova, u kut zapiše broj šest,
+
+00:01:29.540 --> 00:01:32.580
+a onda kad napišemo Jeremy.length,
+
+00:01:33.060 --> 00:01:35.060
+on to provjeri. Dakle, o svojstvima
+
+00:01:35.080 --> 00:01:37.980
+možeš razmišljati kao o činjenicama
+
+00:01:38.020 --> 00:01:41.160
+o toj stvari. Rekao sam da imamo svojstva
+
+00:01:41.220 --> 00:01:44.880
+i metode, pa što su onda metode? Metode su
+
+00:01:44.920 --> 00:01:49.590
+funkcije koje pripadaju stringu. Dakle,
+
+00:01:49.600 --> 00:01:52.120
+umjesto da pišemo funkciju kojoj
+
+00:01:52.180 --> 00:01:54.960
+string predajemo kao ulaz,
+
+00:01:55.060 --> 00:01:59.020
+metodu možemo koristiti izravno na stringu.
+
+00:01:59.080 --> 00:02:01.700
+Na primjer, sjećaš li se funkcije koja
+
+00:02:01.760 --> 00:02:04.700
+provjerava sadrži li string
+
+00:02:04.760 --> 00:02:07.580
+neko određeno slovo? Pa, stringovi zapravo
+
+00:02:07.720 --> 00:02:11.320
+imaju metodu koja se zove includes i to radi,
+
+00:02:11.360 --> 00:02:13.440
+a možemo je koristiti s istim točkastim zapisom
+
+00:02:13.480 --> 00:02:16.530
+kao kod svojstava. Razlika je u tome
+
+00:02:16.540 --> 00:02:18.280
+što ih pišemo kao
+
+00:02:18.360 --> 00:02:21.989
+funkcije, sa zagradama i ulazima. Pa možemo
+
+00:02:22.000 --> 00:02:26.520
+napisati ovo i dobit ćemo natrag true, jer Jeremy
+
+00:02:26.560 --> 00:02:28.840
+sadrži slovo e. Metode se
+
+00:02:28.880 --> 00:02:31.840
+razlikuju od svojstava jer nisu statične činjenice.
+
+00:02:32.500 --> 00:02:34.680
+One su zapravo funkcije. Možeš ih zamisliti
+
+00:02:34.720 --> 00:02:37.260
+kao funkcije koje imaju ugrađenu kutiju
+
+00:02:37.300 --> 00:02:40.850
+sa stringom unutra. Kako
+
+00:02:40.880 --> 00:02:43.150
+rade, zasad nije toliko važno. Nećeš
+
+00:02:43.160 --> 00:02:45.200
+ih još neko vrijeme izrađivati. Dovoljno
+
+00:02:45.240 --> 00:02:47.720
+je znati da metodu koristiš
+
+00:02:47.780 --> 00:02:50.200
+tako da napišeš točku i zatim
+
+00:02:50.240 --> 00:02:53.070
+uobičajenu sintaksu funkcije. Jedna stvar koju treba znati
+
+00:02:53.100 --> 00:02:55.160
+o stringovima je da metode ne mijenjaju
+
+00:02:55.200 --> 00:02:58.400
+ništa unutar stringa. Na primjer, postoji
+
+00:02:58.480 --> 00:03:01.560
+metoda toUpperCase koja vraća string
+
+00:03:01.660 --> 00:03:04.010
+sa svim slovima velikim. Ali to ne
+
+00:03:04.060 --> 00:03:06.960
+mijenja izvorni string. On i dalje sadrži Jeremy,
+
+00:03:07.120 --> 00:03:10.100
+sa samo jednim velikim slovom J. Umjesto toga Jiki
+
+00:03:10.140 --> 00:03:13.120
+stvara novi string koji je sav velikim slovima.
+
+00:03:14.480 --> 00:03:16.040
+Kako budemo napredovali, upoznat ću te
+
+00:03:16.120 --> 00:03:18.100
+s mnogim različitim svojstvima i metodama
+
+00:03:18.140 --> 00:03:20.810
+koje možeš koristiti. Pažljivo čitaj upute
+
+00:03:20.840 --> 00:03:23.410
+u vježbama da saznaš sve o
+
+00:03:23.440 --> 00:03:26.380
+tim različitim stvarima. Ali najprije ćemo se vratiti
+
+00:03:26.420 --> 00:03:29.380
+vježbi s pangramom od ranije, samo ovaj put
+
+00:03:29.420 --> 00:03:32.600
+malo složenijoj. Zabavi se! Vidimo
+
+00:03:32.640 --> 00:03:33.470
+se uskoro ovdje.

@@ -1,0 +1,273 @@
+WEBVTT
+
+NOTE en_md5 2a23c8bcc4af2ee7d5bd8d5613681427
+
+00:00:00.200 --> 00:00:03.800
+Evo nas opet. Nadam se da ti korištenje strojeva
+
+00:00:03.860 --> 00:00:07.160
+sad već ide prilično lako. Do sada su svi
+
+00:00:07.180 --> 00:00:09.140
+različiti strojevi koje poznaješ,
+
+00:00:09.380 --> 00:00:12.160
+move, turnLeft, shoot, svaki put radili
+
+00:00:12.240 --> 00:00:15.260
+jedno te isto. Svaki put kad
+
+00:00:15.340 --> 00:00:18.520
+pozoveš move, lik se pomakne. Svaki put kad
+
+00:00:18.560 --> 00:00:22.010
+pozoveš shoot, lik puca. Ali jedna od
+
+00:00:22.080 --> 00:00:25.560
+moćnijih stvari kod strojeva, kod funkcija, jest
+
+00:00:25.580 --> 00:00:27.520
+to što mnogi od njih dopuštaju da u njih
+
+00:00:27.560 --> 00:00:30.810
+staviš neku informaciju, a ona, kad ih pokreneš,
+
+00:00:31.000 --> 00:00:34.380
+mijenja ono što rade. Pogledajmo
+
+00:00:34.420 --> 00:00:38.420
+primjer. Do sada smo vidjeli strojeve koji
+
+00:00:38.460 --> 00:00:40.480
+pomalo, baš pomalo nalikuju kutijama, poput
+
+00:00:40.490 --> 00:00:43.360
+ovog stroja move. Ali neki strojevi imaju
+
+00:00:43.540 --> 00:00:47.200
+proreze, poput ovog stroja walk. Stroj walk
+
+00:00:47.240 --> 00:00:49.260
+je baš kao stroj move. Pomiče
+
+00:00:49.280 --> 00:00:52.780
+lik naprijed, osim što Jiki može pomoću
+
+00:00:52.860 --> 00:00:56.320
+proreza odrediti koliko koraka lik
+
+00:00:56.340 --> 00:00:59.340
+treba preći naprijed. Umjesto da
+
+00:00:59.440 --> 00:01:02.120
+tri puta zaredom koristiš
+
+00:01:02.160 --> 00:01:05.920
+funkciju move: move, move, move, sada možeš
+
+00:01:05.960 --> 00:01:08.620
+jednostavno upotrijebiti funkciju walk i reći Jikiju
+
+00:01:08.640 --> 00:01:11.200
+da u stroj stavi broj tri.
+
+00:01:12.960 --> 00:01:15.320
+Da bismo to napravili u kôdu, i dalje
+
+00:01:15.380 --> 00:01:17.260
+pišemo naziv funkcije, u ovom
+
+00:01:17.320 --> 00:01:19.920
+slučaju walk, i i dalje otvaramo
+
+00:01:19.940 --> 00:01:23.740
+zagradu. Ali prije nego što je zatvorimo,
+
+00:01:23.780 --> 00:01:25.920
+napišemo što želimo staviti na ulaz.
+
+00:01:25.960 --> 00:01:27.690
+U ovom slučaju želimo da na ulazu
+
+00:01:27.720 --> 00:01:30.920
+bude broj tri, odnosno da walk prošeće
+
+00:01:30.960 --> 00:01:34.240
+tri koraka naprijed. Kad Jiki to vidi, uzet će
+
+00:01:34.260 --> 00:01:35.930
+broj tri. O tom broju možeš
+
+00:01:35.960 --> 00:01:38.310
+razmišljati kao o malom novčiću. Jiki će ga
+
+00:01:38.340 --> 00:01:40.300
+staviti u prorez za ulaz
+
+00:01:40.320 --> 00:01:43.200
+stroja, a zatim okrenuti ručicu da ga
+
+00:01:43.220 --> 00:01:46.660
+uključi. Uskoro ćeš
+
+00:01:46.700 --> 00:01:49.660
+raditi vježbe u kojima crtaš pravokutnike i
+
+00:01:49.700 --> 00:01:53.000
+krugove. Za te funkcije trebaš reći
+
+00:01:53.080 --> 00:01:57.110
+Jikiju da ubaci više različitih brojeva, recimo
+
+00:01:57.180 --> 00:01:59.380
+koliko daleko od lijevog ruba
+
+00:01:59.420 --> 00:02:00.840
+treba biti, koliko od gornjeg ruba,
+
+00:02:00.920 --> 00:02:03.160
+ovaj, kolika je širina pravokutnika,
+
+00:02:03.240 --> 00:02:07.140
+kolika visina. U Jikijevu svijetu to su
+
+00:02:07.160 --> 00:02:10.120
+jednostavno različiti prorezi, po jedan za svaki od
+
+00:02:10.160 --> 00:02:12.880
+tih brojeva. U kôdu jednostavno
+
+00:02:12.900 --> 00:02:15.120
+napišemo svaki broj i između njih
+
+00:02:15.200 --> 00:02:18.460
+stavimo zarez. Naziv funkcije,
+
+00:02:18.540 --> 00:02:20.980
+zagrada, broj za svaki ulaz,
+
+00:02:21.300 --> 00:02:24.180
+sve odvojeno zarezima, i na kraju zatvorimo
+
+00:02:24.260 --> 00:02:27.380
+zagrade. Ako pokušaš upotrijebiti
+
+00:02:27.420 --> 00:02:29.810
+funkciju s pogrešnim brojem ulaza,
+
+00:02:29.840 --> 00:02:31.620
+dobit ćeš pogrešku. Na primjer, ako
+
+00:02:31.660 --> 00:02:33.660
+pokušaš staviti jedan ulaz u
+
+00:02:33.680 --> 00:02:36.080
+stroj koji nema prorez, Jiki će
+
+00:02:36.140 --> 00:02:38.060
+ti reći da to ne možeš. A ako
+
+00:02:38.120 --> 00:02:39.640
+pokušaš upotrijebiti stroj koji ima
+
+00:02:39.680 --> 00:02:41.840
+prorez za ulaz, ali ne kažeš Jikiju što
+
+00:02:41.880 --> 00:02:43.920
+da stavi u njega, i on će se zaustaviti i
+
+00:02:44.000 --> 00:02:46.960
+požaliti se. Isprobaj ako se osjećaš malo
+
+00:02:47.020 --> 00:02:50.380
+buntovno pa vidi što se dogodi. Radit ćeš
+
+00:02:50.440 --> 00:02:52.370
+mnogo takvih pogrešaka kako stvari
+
+00:02:52.400 --> 00:02:54.940
+budu postajale složenije. Pokušaj se zbog toga
+
+00:02:54.980 --> 00:02:57.170
+ne uzrujavati. Svi učimo iz
+
+00:02:57.200 --> 00:03:00.080
+pogrešaka. To je doslovno najbrži način da
+
+00:03:00.100 --> 00:03:03.600
+naš mozak nešto stvarno usvoji. I takve
+
+00:03:03.660 --> 00:03:06.320
+pogreške rade svi. Svi počinjemo od nule,
+
+00:03:06.600 --> 00:03:10.340
+zato se ne uzrujavaj. Prije nego što kreneš,
+
+00:03:10.860 --> 00:03:12.910
+želim spomenuti još jednu stvar.
+
+00:03:13.780 --> 00:03:16.400
+Ponekad ćeš u ovim vježbama vidjeti
+
+00:03:16.500 --> 00:03:19.660
+retke koji počinju s dvije kose crte. Oni
+
+00:03:19.700 --> 00:03:23.040
+se zovu komentari. To su privatne bilješke samo za
+
+00:03:23.140 --> 00:03:26.420
+tebe koje će Jiki potpuno ignorirati. Ako
+
+00:03:26.480 --> 00:03:28.500
+Jiki vidi redak koji počinje tim
+
+00:03:28.540 --> 00:03:31.130
+dvjema kosim crtama, jednostavno će ga preskočiti i
+
+00:03:31.140 --> 00:03:32.670
+prijeći na redak koji
+
+00:03:32.700 --> 00:03:36.320
+slijedi. Pomoću tih komentara možeš
+
+00:03:36.340 --> 00:03:38.650
+pisati vlastite bilješke. Stvarno su
+
+00:03:38.700 --> 00:03:40.800
+korisni kao podsjetnik na to kako stvari funkcioniraju.
+
+00:03:41.580 --> 00:03:43.430
+Često i ja pišem komentare za tebe,
+
+00:03:43.560 --> 00:03:45.630
+pa ti na početku vježbe
+
+00:03:45.660 --> 00:03:48.120
+mogu sugerirati gdje treba napisati kôd
+
+00:03:48.160 --> 00:03:50.109
+ili kako nešto riješiti. Ali
+
+00:03:50.160 --> 00:03:51.880
+slobodno i ti
+
+00:03:51.980 --> 00:03:55.480
+dodaj svoje komentare. Kako
+
+00:03:55.520 --> 00:03:58.310
+napreduješ, pogledaj dno uputa
+
+00:03:58.380 --> 00:04:00.980
+i vidjet ćeš informacije o funkcijama koje
+
+00:04:01.020 --> 00:04:03.280
+možeš koristiti i to točno koji su ulazi
+
+00:04:03.320 --> 00:04:05.520
+koje trebaš staviti. Zabavi se
+
+00:04:05.600 --> 00:04:07.020
+isprobavajući te ulaze, a vidimo se
+
+00:04:07.060 --> 00:04:07.740
+uskoro ponovno ovdje.

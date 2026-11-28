@@ -1,0 +1,252 @@
+WEBVTT
+
+NOTE en_md5 488ab8c8dd77c6bec365ce44675868b7
+
+00:00:00.280 --> 00:00:02.640
+Evo nas opet. U prošloj lekciji
+
+00:00:02.680 --> 00:00:04.680
+naučili smo kako dohvatiti pojedino slovo
+
+00:00:04.700 --> 00:00:08.300
+stringa pomoću uglatih zagrada. U ovoj lekciji
+
+00:00:08.420 --> 00:00:10.120
+pogledat ćemo kako petljom
+
+00:00:10.160 --> 00:00:13.160
+proći kroz string i izvući svako slovo,
+
+00:00:13.200 --> 00:00:15.660
+jedno po jedno. A za to nam
+
+00:00:15.720 --> 00:00:18.300
+treba nova vrsta petlje. Do sada
+
+00:00:18.360 --> 00:00:20.170
+smo koristili repeat-petlju, a sada ćemo
+
+00:00:20.200 --> 00:00:22.720
+upotrijebiti nešto što se zove petlja for of.
+
+00:00:22.760 --> 00:00:26.880
+To su dvije nove ključne riječi, for i of.
+
+00:00:27.000 --> 00:00:28.740
+Ključna riječ for pojavljivat će se
+
+00:00:28.760 --> 00:00:30.360
+na dosta mjesta kako budemo napredovali.
+
+00:00:30.790 --> 00:00:32.580
+Može stajati sama, a može
+
+00:00:32.619 --> 00:00:35.380
+i u paru s in ili of. Za
+
+00:00:35.440 --> 00:00:37.160
+sada ćemo se usredotočiti na ovu posljednju,
+
+00:00:37.220 --> 00:00:40.120
+of. Pogledajmo sada
+
+00:00:40.160 --> 00:00:43.280
+malo kôda. Počet ćemo tako da stvorimo
+
+00:00:43.340 --> 00:00:47.310
+varijablu name koja sadrži string Jeremy. Ovdje
+
+00:00:47.380 --> 00:00:50.460
+nema ničega novog. Zatim imamo ovaj redak, for
+
+00:00:50.540 --> 00:00:53.620
+let letter of name, a u njemu se događa
+
+00:00:53.640 --> 00:00:55.480
+puno toga, pa prođimo kroz njega
+
+00:00:55.520 --> 00:00:59.240
+polako. Prvo, tu je ključna riječ for. Ona
+
+00:00:59.320 --> 00:01:00.980
+Jikiju govori da želimo nešto
+
+00:01:01.060 --> 00:01:04.340
+ponavljati. Zato pogleda naprijed, vidi of
+
+00:01:04.879 --> 00:01:06.320
+i zna da želimo
+
+00:01:06.580 --> 00:01:09.600
+petlju „for of”. To znači da umjesto
+
+00:01:09.720 --> 00:01:11.940
+repeat-petlje, u kojoj kažemo „prođimo
+
+00:01:12.020 --> 00:01:15.180
+10 puta”, ovdje kažemo „prođimo
+
+00:01:15.260 --> 00:01:17.380
+kroz sva slova u stringu”.
+
+00:01:17.440 --> 00:01:20.990
+To je značenje izraza „for of”. Zatim imamo
+
+00:01:21.060 --> 00:01:24.080
+ovaj dio s let letter. To je potpuno isto
+
+00:01:24.140 --> 00:01:25.860
+kao i let
+
+00:01:26.020 --> 00:01:29.320
+name iznad. Samo stvaramo varijablu koja se zove letter.
+
+00:01:30.240 --> 00:01:33.240
+Razlika je u tome što ovdje ne kažemo izričito
+
+00:01:33.280 --> 00:01:35.280
+što ide u nju, nego govorimo Jikiju
+
+00:01:35.320 --> 00:01:37.850
+da u nju stavi svako slovo iz stringa,
+
+00:01:37.900 --> 00:01:41.780
+jedno po jedno. Dakle Jiki vidi
+
+00:01:41.880 --> 00:01:44.460
+for, provjeri ima li of i onda kreće.
+
+00:01:44.480 --> 00:01:46.140
+Pogleda prvo slovo u stringu,
+
+00:01:46.480 --> 00:01:48.380
+u ovom slučaju J, i stavi ga u
+
+00:01:48.440 --> 00:01:50.840
+novu kutiju koja se zove letter. Usput, mogli bismo
+
+00:01:50.880 --> 00:01:52.240
+je nazvati bilo kako. Ne mora
+
+00:01:52.260 --> 00:01:53.920
+biti letter. Ovdje smo jednostavno odlučili
+
+00:01:53.960 --> 00:01:57.020
+da će se zvati letter. Zatim izvrši kôd
+
+00:01:57.080 --> 00:01:58.960
+unutar vitičastih zagrada, a tu vrijedi sve
+
+00:01:59.000 --> 00:02:01.060
+što vrijedi i bilo gdje drugdje u kôdu.
+
+00:02:01.540 --> 00:02:03.560
+Jedina je razlika u tome što će se ovaj blok
+
+00:02:03.640 --> 00:02:06.320
+naredbi izvršiti jednom za svako slovo
+
+00:02:06.380 --> 00:02:07.900
+u stringu i imat će tu
+
+00:02:07.960 --> 00:02:11.940
+varijablu na raspolaganju. Svaki put kada Jiki stigne do
+
+00:02:12.040 --> 00:02:15.000
+zatvarajuće vitičaste zagrade, baci kutiju letter
+
+00:02:15.020 --> 00:02:16.740
+i stvori novu, s idućim
+
+00:02:16.860 --> 00:02:19.220
+slovom u njoj. Tako prvi put
+
+00:02:19.340 --> 00:02:20.800
+baci J i u kutiju umjesto njega
+
+00:02:20.920 --> 00:02:23.000
+stavi E. Zatim isto napravi
+
+00:02:23.020 --> 00:02:25.740
+za R, pa za E, pa za M,
+
+00:02:26.080 --> 00:02:28.790
+pa za Y. Šest slova, šest prolazaka
+
+00:02:28.840 --> 00:02:31.300
+kroz petlju. Nadam se da je to jasno. Treba
+
+00:02:31.340 --> 00:02:32.560
+malo vremena da se navikneš
+
+00:02:32.600 --> 00:02:34.900
+na sintaksu, ali to baš i nije
+
+00:02:34.920 --> 00:02:37.730
+težak pojam. Sljedeće te čeka
+
+00:02:37.760 --> 00:02:40.250
+nekoliko vježbi u kojima prolaziš kroz
+
+00:02:40.250 --> 00:02:42.660
+stringove. U njima ćeš sa slovima raditi
+
+00:02:42.680 --> 00:02:44.980
+nešto drugačije, možda prebrojavati koliko slova
+
+00:02:45.000 --> 00:02:46.760
+ima ili tražiti poziciju
+
+00:02:46.800 --> 00:02:49.260
+određenog slova. Trebaš iskoristiti različite
+
+00:02:49.320 --> 00:02:51.640
+tehnike koje već znaš i povezati ih
+
+00:02:51.700 --> 00:02:57.060
+s ovim petljama. Ove su vježbe sad već
+
+00:02:57.100 --> 00:03:00.000
+zahtjevnije. Kombiniraš mnogo različitih stvari
+
+00:03:00.020 --> 00:03:02.420
+koje znaš. Zato odvoji vremena za njih.
+
+00:03:02.500 --> 00:03:03.920
+Možda će ti za svaku
+
+00:03:03.960 --> 00:03:06.160
+trebati neko vrijeme. Pokušaj ne žuriti i
+
+00:03:06.200 --> 00:03:08.840
+ne uzrujavati se ako ne uspiješ doći do rješenja.
+
+00:03:08.900 --> 00:03:10.920
+Gledaj na to kao na slagalicu. Ako
+
+00:03:10.940 --> 00:03:12.640
+zapneš, možeš napraviti pauzu, otići
+
+00:03:12.650 --> 00:03:15.160
+u šetnju i vratiti se poslije. Imaš sve
+
+00:03:15.200 --> 00:03:16.790
+znanje koje ti za to treba i
+
+00:03:16.820 --> 00:03:18.870
+vještine da to izvedeš, ali trebat
+
+00:03:18.940 --> 00:03:21.520
+će ti strpljenja. I uvijek imaj na umu:
+
+00:03:21.580 --> 00:03:23.320
+savjete možeš koristiti ako treba,
+
+00:03:23.900 --> 00:03:25.150
+ali neka ti budu tek
+
+00:03:25.200 --> 00:03:27.540
+krajnja mjera. Sretno, a vidimo se
+
+00:03:27.560 --> 00:03:28.060
+uskoro ovdje.

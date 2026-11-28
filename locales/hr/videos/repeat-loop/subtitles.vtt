@@ -1,0 +1,264 @@
+WEBVTT
+
+NOTE en_md5 d53eb0ea7bb0ec1daa64bb73829462f2
+
+00:00:00.240 --> 00:00:03.700
+Evo nas opet. Do sada je sve što smo radili
+
+00:00:03.720 --> 00:00:06.880
+bilo napisano linearno: Jiki
+
+00:00:06.920 --> 00:00:10.660
+slijedi svaku uputu po redu, od vrha
+
+00:00:10.670 --> 00:00:14.220
+prema dnu. Sada ćemo pogledati
+
+00:00:14.260 --> 00:00:16.330
+kako Jiki može prekinuti taj
+
+00:00:16.460 --> 00:00:19.690
+strogi slijed odozgo prema dolje. Posebno ćemo vidjeti
+
+00:00:19.720 --> 00:00:21.800
+kako mu reći da isti
+
+00:00:21.880 --> 00:00:24.320
+dio kôda izvrši mnogo puta
+
+00:00:24.360 --> 00:00:28.680
+uzastopce. Zamisli, na primjer, da si u
+
+00:00:28.760 --> 00:00:31.180
+labirintu i želiš se pomaknuti 10 koraka
+
+00:00:31.240 --> 00:00:34.240
+naprijed. Ranije sam ti dao funkciju walk
+
+00:00:34.280 --> 00:00:36.690
+da ti pomogne u tome, ali što ako
+
+00:00:36.740 --> 00:00:39.670
+ona ne postoji? Što ako imaš samo
+
+00:00:39.920 --> 00:00:44.700
+funkciju move? Umjesto da 10 puta
+
+00:00:44.760 --> 00:00:48.000
+uzastopce napišemo move, što je krajnje zamorno,
+
+00:00:48.740 --> 00:00:50.420
+trebamo moći
+
+00:00:50.500 --> 00:00:54.000
+reći: „Hej, Jiki, ponovi 10 puta
+
+00:00:54.120 --> 00:00:59.840
+ono što ću sad reći. Move.” Da bismo to
+
+00:00:59.900 --> 00:01:02.320
+napravili u kôdu, trebamo
+
+00:01:02.480 --> 00:01:07.300
+upotrijebiti prvu ključnu riječ. Ključne riječi su upute
+
+00:01:07.340 --> 00:01:10.180
+koje Jiki razumije. Izgledaju pomalo
+
+00:01:10.220 --> 00:01:13.980
+kao strojevi, ali nisu. Kad Jiki vidi
+
+00:01:14.020 --> 00:01:16.460
+ključnu riječ, ne traži stroj
+
+00:01:16.500 --> 00:01:18.920
+na polici, nego jednostavno zna
+
+00:01:18.960 --> 00:01:23.300
+što treba napraviti. To mu je ugrađeno u glavu. A
+
+00:01:23.320 --> 00:01:25.700
+tijekom tečaja naučit ćemo
+
+00:01:25.740 --> 00:01:28.480
+dvadesetak različitih ključnih riječi, a
+
+00:01:28.520 --> 00:01:32.560
+prva od njih je ključna riječ repeat.
+
+00:01:32.580 --> 00:01:35.540
+Ključna riječ repeat radi upravo ono što smo opisali.
+
+00:01:36.100 --> 00:01:40.580
+Kaže Jikiju: „Ponovi ovoliko puta
+
+00:01:40.700 --> 00:01:42.990
+sve što sad slijedi.” Pogledaj ovaj
+
+00:01:43.080 --> 00:01:45.960
+kôd. Najprije ključnom riječi
+
+00:01:46.000 --> 00:01:48.440
+repeat kažemo Jikiju da će
+
+00:01:48.480 --> 00:01:51.580
+nešto raditi više puta. Zatim u oblim
+
+00:01:51.680 --> 00:01:53.940
+zagradama napišemo koliko puta želimo
+
+00:01:53.980 --> 00:01:57.070
+da Jiki to ponovi, a onda
+
+00:01:57.100 --> 00:02:00.030
+dolaze vitičaste zagrade, i
+
+00:02:00.040 --> 00:02:02.850
+sve što je unutar njih
+
+00:02:02.860 --> 00:02:06.020
+Jiki ponavlja. Taj je obrazac
+
+00:02:06.100 --> 00:02:09.320
+u programiranju nevjerojatno čest. Navedemo
+
+00:02:09.380 --> 00:02:12.400
+ključnu riječ, obično s nekom informacijom,
+
+00:02:12.440 --> 00:02:14.549
+kao što je ovdje broj ponavljanja,
+
+00:02:14.580 --> 00:02:17.620
+a zatim blok naredbi u vitičastim
+
+00:02:17.680 --> 00:02:20.880
+zagradama. Vratimo se u svijet labirinta:
+
+00:02:21.520 --> 00:02:25.220
+umjesto da napišemo move, move, move, move,
+
+00:02:25.260 --> 00:02:30.580
+možemo napisati da se move ponovi četiri puta. Jiki će
+
+00:02:30.590 --> 00:02:32.860
+vidjeti taj kôd i četiri puta
+
+00:02:32.940 --> 00:02:36.870
+uzastopce upotrijebiti stroj move. I
+
+00:02:36.900 --> 00:02:38.960
+nismo ograničeni na samo jednu stvar
+
+00:02:39.000 --> 00:02:41.800
+u vitičastim zagradama. Jiki može
+
+00:02:41.900 --> 00:02:45.320
+ponavljati više različitih stvari. Možemo Jikiju reći
+
+00:02:45.460 --> 00:02:48.080
+da napravi move, zatim turnLeft, i da
+
+00:02:48.120 --> 00:02:51.540
+cijeli taj slijed ponovi četiri puta. Kad Jiki
+
+00:02:51.560 --> 00:02:54.000
+to vidi, upotrijebit će stroj move, pa
+
+00:02:54.060 --> 00:02:56.880
+stroj turnLeft, pa opet stroj move, pa
+
+00:02:56.920 --> 00:02:59.340
+stroj turnLeft, pa stroj move
+
+00:02:59.430 --> 00:03:01.720
+i tako dalje, sve dok oboje
+
+00:03:01.800 --> 00:03:07.160
+ne napravi četiri puta. Takve upute za ponavljanje zovemo petlje,
+
+00:03:07.840 --> 00:03:09.540
+a postoji mnogo različitih petlji
+
+00:03:09.580 --> 00:03:11.980
+i svaka radi malo drugačije.
+
+00:03:12.000 --> 00:03:15.210
+Sve ćemo ih upoznati u ovom tečaju. Ostaje
+
+00:03:15.220 --> 00:03:17.710
+još jedna stvar koju treba znati:
+
+00:03:17.760 --> 00:03:20.300
+uredan kôd postaje prijeko potreban
+
+00:03:20.480 --> 00:03:24.240
+kad radiš s petljama. Kad
+
+00:03:24.280 --> 00:03:26.800
+kôd ima dobru vizualnu strukturu,
+
+00:03:26.860 --> 00:03:28.940
+lako je vidjeti što se događa.
+
+00:03:29.660 --> 00:03:31.740
+Ali ako je neuredan, ako zaboraviš
+
+00:03:31.780 --> 00:03:34.400
+lijepo uvući retke ili pomiješaš
+
+00:03:34.460 --> 00:03:38.630
+uvlake, stvari se vrlo brzo zamrse. Zato
+
+00:03:38.660 --> 00:03:41.500
+u ovom tečaju uvijek vrijedi isto pravilo.
+
+00:03:41.600 --> 00:03:45.049
+Početnu vitičastu zagradu uvijek staviš
+
+00:03:45.080 --> 00:03:48.430
+u isti redak kao naredbu repeat.
+
+00:03:48.430 --> 00:03:50.860
+Završnu vitičastu zagradu uvijek staviš
+
+00:03:50.940 --> 00:03:54.080
+u vlastiti redak, nakon naredbe, a kôd
+
+00:03:54.120 --> 00:03:56.399
+između njih uvijek uvučeš za dva
+
+00:03:56.480 --> 00:04:00.120
+razmaka. Tako sve ostaje zaista uredno,
+
+00:04:01.020 --> 00:04:02.560
+a ako zaboraviš ili pokušaš slijediti
+
+00:04:02.620 --> 00:04:04.360
+drugačiji obrazac, dobit ćeš pogrešku.
+
+00:04:06.100 --> 00:04:08.080
+U sljedećih nekoliko vježbi cilj ti je
+
+00:04:08.120 --> 00:04:11.060
+riješiti neke zadatke sa
+
+00:04:11.100 --> 00:04:13.720
+što manje redaka kôda,
+
+00:04:13.780 --> 00:04:15.320
+a u tome ti mogu pomoći
+
+00:04:15.380 --> 00:04:18.060
+petlje repeat. Zatim ćemo vidjeti kako
+
+00:04:18.070 --> 00:04:19.990
+petlju repeat koristiti uz neke druge
+
+00:04:20.019 --> 00:04:23.270
+pojmove i tako otkriti puno moćnije
+
+00:04:23.320 --> 00:04:25.540
+tehnike. Zabavi se i vidimo se
+
+00:04:25.580 --> 00:04:26.039
+uskoro.

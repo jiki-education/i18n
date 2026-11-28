@@ -1,0 +1,405 @@
+WEBVTT
+
+NOTE en_md5 f8c737461bf364654b8a618e515caeb8
+
+00:00:00.140 --> 00:00:02.210
+Evo nas opet. Dobro, sad ćemo napraviti
+
+00:00:02.400 --> 00:00:04.400
+mali izlet ustranu, malu zaobilaznicu,
+
+00:00:04.460 --> 00:00:06.480
+i pogledati nešto što ćeš trebati
+
+00:00:06.540 --> 00:00:08.850
+znati ako ikad s kôdom radiš
+
+00:00:08.880 --> 00:00:10.860
+nešto vizualno. A čak i ako se želiš
+
+00:00:10.900 --> 00:00:12.460
+baviti podacima i misliš da je sve to
+
+00:00:12.560 --> 00:00:16.180
+crtanje pomalo dosadno, prikazivanje podataka
+
+00:00:16.219 --> 00:00:19.180
+vizualnim putem ključna je vještina, pa se
+
+00:00:19.220 --> 00:00:21.790
+stvarno isplati naučiti. U ovom videu
+
+00:00:21.840 --> 00:00:24.220
+pogledat ćemo dva različita načina
+
+00:00:24.260 --> 00:00:28.670
+izražavanja boja. Boje već zadaješ
+
+00:00:28.680 --> 00:00:31.640
+njihovim imenima na engleskom, poput red ili yellow,
+
+00:00:31.700 --> 00:00:33.800
+kao posljednji ulaz u funkcije za crtanje.
+
+00:00:35.400 --> 00:00:37.300
+To je bio zgodan način da
+
+00:00:37.360 --> 00:00:40.320
+brzo upotrijebiš boju, ali je prilično ograničen.
+
+00:00:40.330 --> 00:00:42.350
+Postoji samo nekoliko imenovanih boja
+
+00:00:42.380 --> 00:00:44.370
+koje možemo koristiti. Zato ćemo sad pogledati
+
+00:00:44.400 --> 00:00:46.880
+dva načina da izraziš bilo koju boju
+
+00:00:46.960 --> 00:00:49.960
+koju želiš, a zovu se RGB i
+
+00:00:50.180 --> 00:00:54.920
+HSL. RGB nam dopušta da o bojama razmišljamo
+
+00:00:54.980 --> 00:00:57.100
+kao o mješavini crvene, zelene i plave.
+
+00:00:57.300 --> 00:01:00.210
+RGB znači red, green, blue: crvena, zelena, plava.
+
+00:01:01.280 --> 00:01:04.040
+Ako se sjećaš iz škole kako se miješala boja,
+
+00:01:04.099 --> 00:01:06.730
+ideja je slična, samo što umjesto boje
+
+00:01:06.760 --> 00:01:11.580
+miješamo svjetlo. U mnogim vježbama nakon ove
+
+00:01:11.640 --> 00:01:14.440
+imat ćeš funkciju koja se zove rgb.
+
+00:01:15.280 --> 00:01:16.960
+Prima tri broja
+
+00:01:17.000 --> 00:01:20.040
+kao ulaz: jedan za crvenu, jedan za zelenu
+
+00:01:20.080 --> 00:01:22.240
+i jedan za plavu, a vraća
+
+00:01:22.320 --> 00:01:26.900
+boju. Brojevi koje možeš zadati kao ulaz
+
+00:01:26.980 --> 00:01:32.940
+idu od nule do 255. Nula znači
+
+00:01:33.040 --> 00:01:35.440
+da te boje ne želimo ni malo,
+
+00:01:35.620 --> 00:01:38.420
+a 255 da je pomiješamo
+
+00:01:38.460 --> 00:01:41.460
+najviše što ide. Ako dakle
+
+00:01:41.540 --> 00:01:45.550
+rgb pozovemo s 255, nula i nula,
+
+00:01:45.600 --> 00:01:48.190
+kažemo da želimo
+
+00:01:48.240 --> 00:01:50.440
+svu crvenu. Sjeti se da je 255
+
+00:01:50.460 --> 00:01:52.880
+najveći broj koji ondje možeš staviti.
+
+00:01:52.900 --> 00:01:54.800
+Ali ne želimo nimalo zelene
+
+00:01:54.820 --> 00:01:57.420
+ni plave, pa su oba nula. Na izlazu
+
+00:01:57.460 --> 00:02:00.880
+dobijemo crvenu, a možemo je spremiti
+
+00:02:00.900 --> 00:02:03.360
+u varijablu i onda upotrijebiti
+
+00:02:03.380 --> 00:02:05.340
+u funkciji circle, baš kao što smo
+
+00:02:05.400 --> 00:02:08.840
+već radili s imenovanim stringovima.
+
+00:02:08.880 --> 00:02:10.759
+A što ako rgb pozovemo
+
+00:02:10.900 --> 00:02:15.340
+s nula, 255, nula? Sad kažemo: bez crvene,
+
+00:02:15.880 --> 00:02:18.310
+sva zelena, bez plave. Dobijemo
+
+00:02:18.320 --> 00:02:21.440
+zeleni krug. A što ako želimo
+
+00:02:21.640 --> 00:02:25.320
+žutu? Žuta je mješavina crvene
+
+00:02:25.620 --> 00:02:27.940
+i zelene. Kažemo dakle: daj mi
+
+00:02:28.020 --> 00:02:29.840
+svu crvenu, svu zelenu
+
+00:02:30.180 --> 00:02:32.120
+i ništa plave, i to će nam dati
+
+00:02:32.200 --> 00:02:35.200
+žutu. Možemo koristiti i manje
+
+00:02:35.240 --> 00:02:37.730
+brojeve. Ako želimo malo crvene,
+
+00:02:38.300 --> 00:02:41.150
+ništa zelene i puno plave, dobit ćemo
+
+00:02:41.200 --> 00:02:45.080
+ljubičastu. Puno crvene, malo zelene
+
+00:02:45.380 --> 00:02:47.000
+i još malo više plave daje
+
+00:02:47.040 --> 00:02:51.360
+ružičastu. To je dakle RGB: miješamo crvenu, zelenu
+
+00:02:51.500 --> 00:02:56.060
+i plavu i dobivamo različite kombinacije.
+
+00:02:56.100 --> 00:02:58.960
+Pogledajmo sad HSL, koji nam daje posve
+
+00:02:58.980 --> 00:03:03.060
+drugačiji način razmišljanja o bojama.
+
+00:03:03.100 --> 00:03:08.200
+HSL znači hue, saturation, lightness: nijansa, zasićenje, osvijetljenost.
+
+00:03:08.280 --> 00:03:11.900
+Slično kao kod RGB-a, imaš funkciju hsl
+
+00:03:11.920 --> 00:03:14.590
+koja prima tri broja: jedan za nijansu,
+
+00:03:14.640 --> 00:03:17.100
+jedan za zasićenje i jedan za osvijetljenost,
+
+00:03:17.120 --> 00:03:20.420
+a vraća boju. Pogledajmo pobliže
+
+00:03:20.480 --> 00:03:25.160
+što znače te tri riječi. Nijansa je
+
+00:03:25.200 --> 00:03:28.080
+ton boje koji želiš,
+
+00:03:28.120 --> 00:03:32.300
+i kreće se od nule do 360.
+
+00:03:32.320 --> 00:03:34.200
+Možda zamisli dugu. Ja o tome
+
+00:03:34.260 --> 00:03:36.200
+razmišljam ovako. Lijevo imamo crvenu,
+
+00:03:36.700 --> 00:03:39.220
+pa narančastu, žutu, zelenu, plavu,
+
+00:03:39.400 --> 00:03:41.320
+ljubičastu, i zapravo se vraćamo
+
+00:03:41.340 --> 00:03:44.760
+sve do crvene. Ako kažeš nula,
+
+00:03:45.140 --> 00:03:47.100
+počinješ lijevo, i to je
+
+00:03:47.180 --> 00:03:50.700
+crvena. Ako kažeš 120, tražiš
+
+00:03:50.740 --> 00:03:54.580
+zelenu. 230 je plava. O tome možeš
+
+00:03:54.620 --> 00:03:57.470
+razmišljati i kao o krugu boja, a to je
+
+00:03:57.500 --> 00:03:59.500
+ono što 360 zapravo jest: broj
+
+00:03:59.540 --> 00:04:02.440
+stupnjeva u krugu. Ja uvijek
+
+00:04:02.480 --> 00:04:04.360
+samo pogledam brojeve koji mi trebaju,
+
+00:04:04.440 --> 00:04:07.000
+pa ne brini previše oko toga da ih zapamtiš,
+
+00:04:07.060 --> 00:04:09.340
+ali lijepo je znati
+
+00:04:09.380 --> 00:04:11.720
+što se događa. To je dakle nijansa,
+
+00:04:11.780 --> 00:04:16.019
+odnosno ton. Sljedeće je zasićenje, koje govori
+
+00:04:16.060 --> 00:04:18.920
+koliko je boja živa. Ide od nule
+
+00:04:19.019 --> 00:04:22.060
+do 100. Na nuli dobiješ samo sivu.
+
+00:04:22.400 --> 00:04:24.440
+U njoj nema nikakve boje,
+
+00:04:24.500 --> 00:04:28.160
+nikakvog tona. Na 100 dobiješ punu, živu,
+
+00:04:28.360 --> 00:04:32.660
+jarku boju. A onda imamo osvijetljenost.
+
+00:04:32.700 --> 00:04:34.860
+Osvijetljenost govori koliko svjetla ima u boji,
+
+00:04:34.960 --> 00:04:37.600
+a ide također od nule do 100.
+
+00:04:37.740 --> 00:04:40.200
+Na nuli dobiješ crnu. Koju god nijansu
+
+00:04:40.260 --> 00:04:43.460
+odabereš, dobiješ crnu. U njoj nema
+
+00:04:43.480 --> 00:04:46.500
+svjetla. A na 100 dobiješ bijelu.
+
+00:04:46.980 --> 00:04:49.000
+Bez obzira na sve ostalo, puna je
+
+00:04:49.060 --> 00:04:52.420
+svjetla, pa je bijela. 50 je točno
+
+00:04:52.460 --> 00:04:55.490
+u sredini, normalna boja.
+
+00:04:55.520 --> 00:04:57.550
+Možeš o tome razmišljati kao o klizaču
+
+00:04:57.580 --> 00:05:01.260
+kojim boju činiš svjetlijom ili tamnijom.
+
+00:05:01.320 --> 00:05:03.840
+Ako dakle želimo običan crveni krug, koji bismo
+
+00:05:03.860 --> 00:05:07.680
+s RGB-om zapisali kao 255, nula, nula:
+
+00:05:07.720 --> 00:05:10.640
+sva crvena, ništa zelene, ništa plave,
+
+00:05:10.680 --> 00:05:15.560
+ovdje ćemo upotrijebiti nula, 100, 50.
+
+00:05:15.600 --> 00:05:19.290
+Nula za crvenu nijansu, 100 za zasićenje, puna boja,
+
+00:05:19.800 --> 00:05:22.060
+i 50 za osvijetljenost, što je uobičajena
+
+00:05:22.080 --> 00:05:25.240
+razina svjetline. Ako od toga
+
+00:05:25.250 --> 00:05:27.800
+želimo zeleni krug, dovoljno je promijeniti
+
+00:05:27.880 --> 00:05:30.700
+nijansu na 120. Ako želimo
+
+00:05:30.740 --> 00:05:33.260
+tamniju zelenu, smanjit ćemo
+
+00:05:33.270 --> 00:05:37.340
+osvijetljenost na 25. Ako želimo
+
+00:05:37.380 --> 00:05:39.360
+mutniju zelenu, možemo
+
+00:05:39.440 --> 00:05:40.780
+iz nje izvući malo boje,
+
+00:05:40.920 --> 00:05:43.860
+malo zasićenja, recimo spustiti ga na 30.
+
+00:05:46.500 --> 00:05:48.800
+Ako želiš jarku, vatrenu ružičastu,
+
+00:05:48.860 --> 00:05:52.080
+nijansa oko 300 je ružičasta,
+
+00:05:52.120 --> 00:05:55.680
+pa zasićenje podignemo na 100
+
+00:05:55.720 --> 00:05:57.560
+da bude stvarno živa, a pojačamo
+
+00:05:57.620 --> 00:06:01.290
+i osvijetljenost, na oko 60. Tako imamo
+
+00:06:01.340 --> 00:06:03.660
+dva različita načina da izrazimo boju,
+
+00:06:03.760 --> 00:06:07.830
+i korisna su u različitim situacijama.
+
+00:06:07.900 --> 00:06:12.160
+RGB je odličan kad želiš podesiti jednu konkretnu komponentu:
+
+00:06:12.500 --> 00:06:14.380
+koliko crvene, koliko zelene,
+
+00:06:14.400 --> 00:06:17.540
+koliko plave. HSL je odličan kad želiš
+
+00:06:17.600 --> 00:06:20.060
+proći kroz niz boja. Ako želiš dugu,
+
+00:06:20.100 --> 00:06:23.440
+samo stalno povećavaj nijansu.
+
+00:06:23.460 --> 00:06:25.360
+U sljedećih nekoliko vježbi koristit ćeš
+
+00:06:25.400 --> 00:06:27.500
+oba načina, uz nekoliko petlji
+
+00:06:27.960 --> 00:06:31.020
+i ažuriranje varijabli, da napraviš dugu
+
+00:06:31.080 --> 00:06:33.280
+i zalazak sunca. Na sve pojedinosti
+
+00:06:33.320 --> 00:06:36.400
+podsjetit ću te u uputama vježbe, pa ne brini
+
+00:06:36.460 --> 00:06:40.140
+ako ti sve ovo još nije u glavi.
+
+00:06:40.180 --> 00:06:41.640
+Sretno, zabavi se i vidimo se
+
+00:06:41.660 --> 00:06:42.060
+uskoro opet ovdje.

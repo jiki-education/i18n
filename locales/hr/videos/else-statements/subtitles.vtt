@@ -1,0 +1,246 @@
+WEBVTT
+
+NOTE en_md5 8f7393dfe843d0e2ba5227cef441168a
+
+00:00:00.140 --> 00:00:02.860
+Dobro, evo nas opet. Naredbe if već znaš
+
+00:00:03.240 --> 00:00:05.920
+koristiti za provjeru uvjeta i izvršavanje kôda
+
+00:00:05.960 --> 00:00:08.800
+samo kad je nešto točno. A sad upoznajmo
+
+00:00:09.080 --> 00:00:13.500
+partnera u zločinu naredbe if, else. Kad naiđe na
+
+00:00:13.560 --> 00:00:16.100
+naredbu if, Jiki izvršava blok naredbi kad
+
+00:00:16.140 --> 00:00:19.310
+je uvjet točan, a preskače taj
+
+00:00:19.340 --> 00:00:22.210
+blok kad je netočan. No što
+
+00:00:22.240 --> 00:00:24.060
+ako želiš da Jiki učini jedno
+
+00:00:24.100 --> 00:00:26.740
+kad je uvjet točan, a nešto sasvim
+
+00:00:26.750 --> 00:00:30.300
+drugo kad je netočan? Za to služi
+
+00:00:30.340 --> 00:00:33.180
+else. Granu else možemo staviti
+
+00:00:33.200 --> 00:00:36.440
+nakon završne vitičaste zagrade naredbe if, i Jiki
+
+00:00:36.480 --> 00:00:39.230
+će je izvršiti ako je uvjet naredbe if netočan.
+
+00:00:40.060 --> 00:00:42.370
+Vratimo se primjeru s izbacivačem u klubu:
+
+00:00:42.930 --> 00:00:44.840
+sad imamo opciju
+
+00:00:44.860 --> 00:00:48.670
+otvoriti vrata ili nekoga odbiti, što je
+
+00:00:48.680 --> 00:00:51.440
+vjerojatno bolje nego da ga posve ignoriramo
+
+00:00:51.480 --> 00:00:54.560
+kao prije. Zamisli to kao
+
+00:00:54.580 --> 00:00:56.780
+račvanje ceste. Jiki dolazi do račvanja,
+
+00:00:57.000 --> 00:00:58.820
+provjeri uvjet i onda može
+
+00:00:58.860 --> 00:01:01.020
+krenuti jednim putem ako je točan,
+
+00:01:01.060 --> 00:01:03.000
+ili drugim ako je netočan.
+
+00:01:03.760 --> 00:01:07.050
+Ali nikad ne ide obama putovima. No što
+
+00:01:07.100 --> 00:01:10.730
+ako imaš više od dvije mogućnosti? Zamisli
+
+00:01:10.780 --> 00:01:14.340
+da naš izbacivač prodaje ulaznice. Mlađi od trinaest
+
+00:01:14.360 --> 00:01:17.460
+dobivaju dječju ulaznicu. Između trinaest i dvadeset,
+
+00:01:17.520 --> 00:01:19.820
+tinejdžersku. Dvadeset i više,
+
+00:01:19.860 --> 00:01:21.920
+odraslu. Sad imaš tri različita
+
+00:01:22.000 --> 00:01:25.700
+ishoda. Za to možemo dodati još jednu
+
+00:01:25.760 --> 00:01:28.640
+naredbu if nakon else. Pa možemo
+
+00:01:28.680 --> 00:01:32.420
+reći: „Ako je ovo, učini ovo. Ako je
+
+00:01:32.560 --> 00:01:36.160
+ovo drugo, učini ono. Inače, učini ono treće."
+
+00:01:37.040 --> 00:01:39.120
+U ovom primjeru Jiki će vidjeti
+
+00:01:39.280 --> 00:01:43.120
+if i provjeriti prvi uvjet. Je li šesnaest
+
+00:01:43.460 --> 00:01:47.380
+manje od trinaest? Nije. Zato prelazi
+
+00:01:47.420 --> 00:01:51.000
+na else if. Je li šesnaest manje od
+
+00:01:51.040 --> 00:01:55.800
+dvadeset? Jest, to je točno. Zato izvršava taj
+
+00:01:55.820 --> 00:01:58.960
+blok i izdaje tinejdžersku ulaznicu. Ali
+
+00:01:59.000 --> 00:02:02.340
+time je završio. Ne provjerava ništa dalje.
+
+00:02:03.020 --> 00:02:05.000
+Uopće ne gleda
+
+00:02:05.080 --> 00:02:08.600
+završni else. Kad Jiki nađe uvjet koji je točan,
+
+00:02:09.080 --> 00:02:11.480
+izvrši taj blok i preskoči sve
+
+00:02:11.540 --> 00:02:14.980
+ispod njega. To je ključno
+
+00:02:15.000 --> 00:02:18.380
+za razumijevanje. Uvijek se izvršava samo jedan blok. Jiki
+
+00:02:18.390 --> 00:02:20.980
+prolazi kroz ovaj lanac, nađe prvi točan
+
+00:02:21.020 --> 00:02:24.400
+uvjet, izvrši taj blok i ide dalje. Sad,
+
+00:02:24.420 --> 00:02:25.980
+postoji jedna stvar koju stvarno
+
+00:02:26.020 --> 00:02:29.020
+trebaš razumjeti, jer na njoj ljudi često zapnu. Postoji
+
+00:02:29.220 --> 00:02:33.800
+suptilna, ali vrlo važna razlika između
+
+00:02:33.960 --> 00:02:39.120
+dviju zasebnih naredbi if i korištenja else if.
+
+00:02:39.180 --> 00:02:41.390
+Zamisli da pravimo program koji daje
+
+00:02:41.440 --> 00:02:44.989
+osnovnu ili bonus nagradu, ovisno
+
+00:02:45.020 --> 00:02:48.660
+o nečijem rezultatu. Pogledaj ove dvije mogućnosti.
+
+00:02:49.660 --> 00:02:53.360
+Jedna koristi else, a druga... else, oprosti.
+
+00:02:53.460 --> 00:02:55.800
+Jedna koristi else if, a druga
+
+00:02:55.880 --> 00:03:00.240
+dvije naredbe if. Što će se razlikovati? Odvoji
+
+00:03:00.280 --> 00:03:02.140
+trenutak i razmisli o tome. Možda
+
+00:03:02.180 --> 00:03:06.570
+zaustavi video. U prvom slučaju,
+
+00:03:06.600 --> 00:03:10.340
+s else if, provjeravamo je li rezultat visok
+
+00:03:10.400 --> 00:03:12.860
+i dajemo nagradu, a zatim ne
+
+00:03:12.920 --> 00:03:15.720
+izvršavamo else if. Dakle, osoba
+
+00:03:15.760 --> 00:03:18.120
+s rezultatom iznad sto
+
+00:03:18.160 --> 00:03:21.850
+dobije samo bonus nagradu. No u drugom
+
+00:03:21.880 --> 00:03:25.840
+primjeru dvije su naredbe if potpuno neovisne. Obje
+
+00:03:25.920 --> 00:03:29.860
+će se izvršiti i obje će biti točne. Zato
+
+00:03:29.900 --> 00:03:33.280
+osoba ovdje dobije dvije nagrade. U
+
+00:03:33.340 --> 00:03:35.700
+prvom slučaju jednu nagradu. U drugom
+
+00:03:35.840 --> 00:03:38.380
+dvije. Odvoji trenutak i provjeri
+
+00:03:38.440 --> 00:03:42.990
+je li ti to stvarno jasno. Zanimljivo je
+
+00:03:43.040 --> 00:03:45.850
+i to da bi oba pristupa mogla biti točna, ovisno
+
+00:03:45.880 --> 00:03:48.060
+o tome kako je igra osmišljena. Možda
+
+00:03:48.100 --> 00:03:50.600
+natjecatelj dobije redovnu nagradu i još
+
+00:03:50.660 --> 00:03:54.160
+bonus, a možda samo
+
+00:03:54.200 --> 00:03:56.780
+bonus nagradu. Nijedan od tih dijelova kôda
+
+00:03:56.820 --> 00:04:00.060
+nije ni točan ni netočan. Samo su korisni u različitim
+
+00:04:00.120 --> 00:04:03.620
+situacijama. Ali moraš znati, stvarno
+
+00:04:03.640 --> 00:04:05.560
+moraš znati koji
+
+00:04:05.640 --> 00:04:08.960
+namjeravaš koristiti. U sljedećim vježbama
+
+00:04:09.000 --> 00:04:11.320
+koristit ćeš if, else if i else
+
+00:04:11.380 --> 00:04:14.340
+za različite situacije. Sretno! Vidimo se
+
+00:04:14.360 --> 00:04:15.040
+uskoro opet.
