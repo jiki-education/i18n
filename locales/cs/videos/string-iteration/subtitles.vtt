@@ -1,0 +1,252 @@
+WEBVTT
+
+NOTE en_md5 488ab8c8dd77c6bec365ce44675868b7
+
+00:00:00.280 --> 00:00:02.640
+Vítej zpátky. V minulé lekci jsme
+
+00:00:02.680 --> 00:00:04.680
+se naučili, jak se dostat k jednomu písmenu
+
+00:00:04.700 --> 00:00:08.300
+v řetězci přes hranaté závorky. V této lekci
+
+00:00:08.420 --> 00:00:10.120
+se podíváme, jak projít
+
+00:00:10.160 --> 00:00:13.160
+řetězec cyklem a dostat z něj postupně jedno písmeno
+
+00:00:13.200 --> 00:00:15.660
+za druhým. A k tomu
+
+00:00:15.720 --> 00:00:18.300
+potřebujeme nový typ cyklu. Zatím
+
+00:00:18.360 --> 00:00:20.170
+jsme používali cyklus repeat a teď
+
+00:00:20.200 --> 00:00:22.720
+sáhneme po něčem, čemu se říká cyklus for of.
+
+00:00:22.760 --> 00:00:26.880
+Jsou to dvě nová klíčová slova: for a of.
+
+00:00:27.000 --> 00:00:28.740
+Klíčové slovo for uvidíme ještě
+
+00:00:28.760 --> 00:00:30.360
+na pár místech, až půjdeme dál.
+
+00:00:30.790 --> 00:00:32.580
+Může stát samo, nebo se může
+
+00:00:32.619 --> 00:00:35.380
+spojit s in nebo s of. Zatím
+
+00:00:35.440 --> 00:00:37.160
+se soustředíme na to poslední,
+
+00:00:37.220 --> 00:00:40.120
+na of. Podívejme se tedy
+
+00:00:40.160 --> 00:00:43.280
+na nějaký kód. Začneme tím, že vytvoříme
+
+00:00:43.340 --> 00:00:47.310
+proměnnou name (jméno), která obsahuje řetězec Jeremy. Nic
+
+00:00:47.380 --> 00:00:50.460
+nového. Pak je tu tenhle řádek: for
+
+00:00:50.540 --> 00:00:53.620
+let letter of name. Děje se na něm dost věcí,
+
+00:00:53.640 --> 00:00:55.480
+tak si ho projdeme
+
+00:00:55.520 --> 00:00:59.240
+pomalu. Nejdřív je tu klíčové slovo for. To
+
+00:00:59.320 --> 00:01:00.980
+Jikimu říká, že chceme opakovat
+
+00:01:01.060 --> 00:01:04.340
+kus kódu. Podívá se tedy dopředu, uvidí of
+
+00:01:04.879 --> 00:01:06.320
+a je mu jasné, že chceme opakovat
+
+00:01:06.580 --> 00:01:09.600
+stylem „for of“. A to znamená, že místo
+
+00:01:09.720 --> 00:01:11.940
+cyklu repeat, kde říkáme „zopakuj
+
+00:01:12.020 --> 00:01:15.180
+tohle desetkrát“, teď říkáme „projdi
+
+00:01:15.260 --> 00:01:17.380
+všechna písmena v řetězci“.
+
+00:01:17.440 --> 00:01:20.990
+Přesně to „for of“ znamená. Pak je tu
+
+00:01:21.060 --> 00:01:24.080
+ta část s let letter. Je to přesně to samé,
+
+00:01:24.140 --> 00:01:25.860
+co jsme měli výš s let
+
+00:01:26.020 --> 00:01:29.320
+name. Jen si vytváříme proměnnou letter (písmeno).
+
+00:01:30.240 --> 00:01:33.240
+Rozdíl je v tom, že místo abychom přímo řekli,
+
+00:01:33.280 --> 00:01:35.280
+co v ní má být, říkáme Jikimu,
+
+00:01:35.320 --> 00:01:37.850
+aby do ní dával každé písmeno z řetězce,
+
+00:01:37.900 --> 00:01:41.780
+jedno po druhém. Jiki tedy uvidí
+
+00:01:41.880 --> 00:01:44.460
+for, zkontroluje, jestli tam je of, a jde na věc.
+
+00:01:44.480 --> 00:01:46.140
+Podívá se na první písmeno v řetězci,
+
+00:01:46.480 --> 00:01:48.380
+tady na J, a dá ho do
+
+00:01:48.440 --> 00:01:50.840
+nové krabice s názvem letter. Mimochodem,
+
+00:01:50.880 --> 00:01:52.240
+ta krabice se může jmenovat jakkoli. Nemusí
+
+00:01:52.260 --> 00:01:53.920
+to být zrovna letter. Tady jsme se prostě rozhodli
+
+00:01:53.960 --> 00:01:57.020
+jí tak říkat. Pak provede kód
+
+00:01:57.080 --> 00:01:58.960
+ve složených závorkách. Tady se dá udělat
+
+00:01:59.000 --> 00:02:01.060
+všechno, co jde udělat kdekoli jinde v kódu.
+
+00:02:01.540 --> 00:02:03.560
+Jediný rozdíl je, že tenhle blok
+
+00:02:03.640 --> 00:02:06.320
+kódu se provede jednou pro každé písmeno
+
+00:02:06.380 --> 00:02:07.900
+v řetězci a bude mít tuhle
+
+00:02:07.960 --> 00:02:11.940
+proměnnou k dispozici. Pokaždé, když Jiki dojde na
+
+00:02:12.040 --> 00:02:15.000
+zavírací složenou závorku, krabici letter vyhodí
+
+00:02:15.020 --> 00:02:16.740
+a vytvoří novou, do které vloží
+
+00:02:16.860 --> 00:02:19.220
+další písmeno. Poprvé tedy
+
+00:02:19.340 --> 00:02:20.800
+vyhodí J a do krabice místo něj
+
+00:02:20.920 --> 00:02:23.000
+dá E. Pak to samé udělá
+
+00:02:23.020 --> 00:02:25.740
+s R, potom s E, pak s M
+
+00:02:26.080 --> 00:02:28.790
+a nakonec s Y. Šest písmen, šest průchodů
+
+00:02:28.840 --> 00:02:31.300
+cyklem. Snad to dává smysl. Chvíli
+
+00:02:31.340 --> 00:02:32.560
+trvá, než si zvykneš
+
+00:02:32.600 --> 00:02:34.900
+na tu syntaxi, ale není to
+
+00:02:34.920 --> 00:02:37.730
+nic složitého. Dál tě čeká
+
+00:02:37.760 --> 00:02:40.250
+několik cvičení, ve kterých budeš procházet
+
+00:02:40.250 --> 00:02:42.660
+řetězce. V každém budeš s písmeny dělat
+
+00:02:42.680 --> 00:02:44.980
+něco jiného, třeba počítat, kolik písmen
+
+00:02:45.000 --> 00:02:46.760
+v řetězci je, nebo hledat pozici
+
+00:02:46.800 --> 00:02:49.260
+konkrétního písmene. Musíš použít různé
+
+00:02:49.320 --> 00:02:51.640
+techniky, které už znáš, a zkombinovat je
+
+00:02:51.700 --> 00:02:57.060
+s tímhle cyklem. Ta cvičení jsou teď čím dál
+
+00:02:57.100 --> 00:03:00.000
+náročnější. Kombinuješ spoustu různých věcí,
+
+00:03:00.020 --> 00:03:02.420
+které už znáš. Dej si na ně čas.
+
+00:03:02.500 --> 00:03:03.920
+Každé z nich ti může nějakou chvíli
+
+00:03:03.960 --> 00:03:06.160
+trvat. Nespěchej a nenech se
+
+00:03:06.200 --> 00:03:08.840
+otrávit, když na to hned nepřijdeš. Ber to
+
+00:03:08.900 --> 00:03:10.920
+prostě jako hlavolam. Když se
+
+00:03:10.940 --> 00:03:12.640
+zasekneš, dej si pauzu, jdi se
+
+00:03:12.650 --> 00:03:15.160
+projít a pak se vrať. Máš všechny
+
+00:03:15.200 --> 00:03:16.790
+znalosti, které k tomu potřebuješ,
+
+00:03:16.820 --> 00:03:18.870
+i dovednosti, díky kterým to zvládneš, ale
+
+00:03:18.940 --> 00:03:21.520
+bude to chtít trpělivost. A vždycky pamatuj,
+
+00:03:21.580 --> 00:03:23.320
+že nápovědy můžeš použít, když je potřebuješ,
+
+00:03:23.900 --> 00:03:25.150
+ale zkus si je nechat jako poslední
+
+00:03:25.200 --> 00:03:27.540
+možnost. Hodně štěstí a brzy se
+
+00:03:27.560 --> 00:03:28.060
+tu zase uvidíme.

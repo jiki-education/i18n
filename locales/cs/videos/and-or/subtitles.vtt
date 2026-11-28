@@ -1,0 +1,204 @@
+WEBVTT
+
+NOTE en_md5 54c871cb5fb9450d2d15334c3f48a372
+
+00:00:00.120 --> 00:00:02.700
+Vítej zpátky. Teď už umíš
+
+00:00:02.760 --> 00:00:05.780
+používat příkazy if, else a else if
+
+00:00:05.820 --> 00:00:09.260
+k rozhodování v kódu. Kdyby ti někdo řekl,
+
+00:00:09.340 --> 00:00:11.620
+ať otevřeš dveře jen tehdy, když je
+
+00:00:11.720 --> 00:00:14.420
+dotyčnému víc než dvacet, nejspíš budeš
+
+00:00:14.460 --> 00:00:17.080
+vědět, co udělat. Ale co když
+
+00:00:17.140 --> 00:00:20.250
+potřebuješ zkontrolovat, jestli je dotyčnému víc než dvacet
+
+00:00:20.560 --> 00:00:23.790
+a zároveň má na sobě správné oblečení? Najednou musíš
+
+00:00:23.820 --> 00:00:27.120
+ověřit dvě různé podmínky současně. Jak
+
+00:00:27.160 --> 00:00:30.940
+to uděláš? Zamysli se. Dobře.
+
+00:00:31.100 --> 00:00:33.820
+Možná by šlo napsat vnořený příkaz if,
+
+00:00:33.880 --> 00:00:36.520
+podobně jako dřív u vnořených cyklů.
+
+00:00:36.540 --> 00:00:39.680
+Takže můžeš říct: když je age
+
+00:00:39.720 --> 00:00:43.400
+větší než 20, vstoupíme do tohohle
+
+00:00:43.440 --> 00:00:47.360
+bloku kódu, pak další if, když se outfit rovná
+
+00:00:47.400 --> 00:00:50.660
+disco, a další složená závorka a nový
+
+00:00:50.700 --> 00:00:54.380
+blok kódu. Fungovalo by to, ale je to
+
+00:00:54.400 --> 00:00:57.200
+dost nepřehledné, hlavně když chceš mít
+
+00:00:57.300 --> 00:01:00.350
+podmínek hodně. Naštěstí existuje snazší cesta:
+
+00:01:00.940 --> 00:01:02.760
+podmínky,
+
+00:01:02.820 --> 00:01:06.130
+které mají víc částí. Místo jedné věci
+
+00:01:06.220 --> 00:01:08.020
+jich v podmínce můžeme ověřovat
+
+00:01:08.080 --> 00:01:11.360
+dvě, tři nebo víc. A k tomu
+
+00:01:11.400 --> 00:01:14.000
+potřebujeme klíčové slovo
+
+00:01:14.100 --> 00:01:18.180
+and. Jenže v JavaScriptu klíčové slovo and bohužel
+
+00:01:18.280 --> 00:01:20.880
+vlastně není slovo and, i když
+
+00:01:20.900 --> 00:01:23.480
+v některých jazycích ano. Místo toho musíš
+
+00:01:23.520 --> 00:01:26.800
+vedle sebe napsat dva ampersandy. Prostě
+
+00:01:26.820 --> 00:01:29.180
+si to budeš muset zapamatovat. Je to otravné, ale
+
+00:01:29.220 --> 00:01:30.640
+nedá se nic dělat a časem
+
+00:01:30.700 --> 00:01:33.830
+si zvykneš. Takže to můžeme použít
+
+00:01:33.860 --> 00:01:36.790
+na složitější podmínku. Můžeme
+
+00:01:36.840 --> 00:01:40.080
+říct: když je age větší než 20 a
+
+00:01:40.600 --> 00:01:43.280
+outfit je disco, pokračujeme dál.
+
+00:01:43.980 --> 00:01:46.440
+Když je age menší než 20 nebo
+
+00:01:46.500 --> 00:01:49.360
+outfit není disco, je celý příkaz,
+
+00:01:49.420 --> 00:01:52.360
+celá podmínka nepravda. Jestli už máš
+
+00:01:52.380 --> 00:01:55.080
+nějaké základy logiky, třeba z elektroniky nebo
+
+00:01:55.140 --> 00:01:57.560
+z pokročilejší matematiky, bude ti to
+
+00:01:57.600 --> 00:01:59.920
+připadat úplně přirozené. A jestli ne,
+
+00:01:59.980 --> 00:02:02.620
+rychle to pochopíš. Použít můžeme
+
+00:02:02.680 --> 00:02:06.420
+i or, ale v JavaScriptu zase bohužel
+
+00:02:06.480 --> 00:02:09.479
+žádné pěkné klíčové slovo or neexistuje. Místo toho
+
+00:02:09.520 --> 00:02:11.340
+musíme napsat tyhle dvě svislé čáry hned
+
+00:02:11.380 --> 00:02:14.360
+vedle sebe, a tím říct nebo. Vypadá to divně,
+
+00:02:14.560 --> 00:02:16.310
+ale vůbec divné to není. Zvykneš si,
+
+00:02:16.340 --> 00:02:19.600
+opravdu si zvykneš. Můžeme tedy říct, že
+
+00:02:19.680 --> 00:02:22.740
+když je někomu přes dvacet nebo má na sobě
+
+00:02:22.780 --> 00:02:25.440
+diskotékové oblečení, může dovnitř. Takže
+
+00:02:25.480 --> 00:02:27.820
+nás čeká zábavná párty s dětmi v diskotékovém oblečení
+
+00:02:27.920 --> 00:02:31.060
+a dospělými, kteří se oblékli špatně, což zní rozumně.
+
+00:02:32.240 --> 00:02:34.580
+U and i u or je jedna věc,
+
+00:02:34.640 --> 00:02:37.660
+na které se lidé zaseknou:
+
+00:02:37.760 --> 00:02:41.020
+každá strana and nebo or musí
+
+00:02:41.060 --> 00:02:44.200
+být úplné porovnání. Takže i když
+
+00:02:44.240 --> 00:02:47.500
+na obou stranách porovnáváš stejnou proměnnou,
+
+00:02:47.620 --> 00:02:50.400
+musíš ji zopakovat. Nemůžeš napsat: když
+
+00:02:50.420 --> 00:02:53.560
+je age větší než 13 a menší než
+
+00:02:53.780 --> 00:02:57.310
+20. Musíš napsat: když je age
+
+00:02:57.340 --> 00:03:00.840
+větší než 13 a age je vět… menší
+
+00:03:01.040 --> 00:03:04.200
+než 20. Obě strany musí být
+
+00:03:04.240 --> 00:03:09.040
+úplná porovnání. V dalších cvičeních budeš
+
+00:03:09.080 --> 00:03:12.060
+dál používat and a or ke spojování
+
+00:03:12.100 --> 00:03:14.720
+podmínek. Musíš myslet na to, kdy záleží na obou
+
+00:03:14.740 --> 00:03:17.230
+podmínkách a kdy stačí, aby platila
+
+00:03:17.260 --> 00:03:19.790
+jen jedna z nich. Hodně štěstí a brzy
+
+00:03:19.820 --> 00:03:20.660
+na viděnou tady.

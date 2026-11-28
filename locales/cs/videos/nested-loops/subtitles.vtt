@@ -1,0 +1,267 @@
+WEBVTT
+
+NOTE en_md5 49411a7db976297a17fb5f2e027fcaff
+
+00:00:00.100 --> 00:00:03.060
+Vítej zpátky. Cyklus repeat už nějakou dobu
+
+00:00:03.120 --> 00:00:05.160
+používáš a doufám, že ti s ním
+
+00:00:05.220 --> 00:00:08.640
+jde docela dobře. Teď se podíváme
+
+00:00:08.680 --> 00:00:10.500
+na něco podobného, jen o kousek
+
+00:00:10.520 --> 00:00:13.220
+složitějšího. Řekněme, že chceme řadu
+
+00:00:13.260 --> 00:00:15.740
+květin. Můžeme napsat něco takového.
+
+00:00:16.180 --> 00:00:18.720
+Nastavíme pozici, zasadíme květinu,
+
+00:00:18.760 --> 00:00:21.300
+zvýšíme pozici o 10, zopakujeme to
+
+00:00:22.000 --> 00:00:23.560
+a máme pěknou rovnou řadu
+
+00:00:23.680 --> 00:00:26.640
+květin. Ale co když chceme
+
+00:00:26.720 --> 00:00:30.240
+mřížku květin s řádky a sloupci? Třeba
+
+00:00:30.320 --> 00:00:32.780
+čtyři řádky a v každém pět květin.
+
+00:00:35.000 --> 00:00:36.580
+Na chvilku se zastav, klidně si
+
+00:00:36.620 --> 00:00:38.640
+video pozastav a zamysli se,
+
+00:00:38.700 --> 00:00:42.380
+jak by se to dalo udělat. Máme
+
+00:00:42.440 --> 00:00:44.880
+cyklus, který nakreslí jednu řadu květin.
+
+00:00:45.980 --> 00:00:48.240
+Jak ho použít na čtyři
+
+00:00:48.320 --> 00:00:50.660
+řady? Nebo co bychom mohli udělat, abychom nakreslili
+
+00:00:50.700 --> 00:00:54.420
+čtyři řady? Tak, snad už máš nápad.
+
+00:00:55.440 --> 00:00:57.360
+Jedna možnost je ten cyklus prostě
+
+00:00:57.380 --> 00:01:00.680
+čtyřikrát zkopírovat a v každé kopii změnit
+
+00:01:00.740 --> 00:01:03.260
+horní pozici. Fungovalo
+
+00:01:03.320 --> 00:01:07.970
+by to. Bylo by to v pořádku. Ale je to samé opakování
+
+00:01:07.980 --> 00:01:10.380
+a jde to lépe. Víme, že když se kód
+
+00:01:10.420 --> 00:01:13.420
+opakuje, můžeme si to cyklem
+
+00:01:13.460 --> 00:01:17.920
+zjednodušit. Tady tedy můžeme použít jeden
+
+00:01:18.020 --> 00:01:21.840
+cyklus uvnitř druhého. Jeden cyklus na
+
+00:01:21.860 --> 00:01:24.840
+řádky a jeden na květiny v tom
+
+00:01:24.880 --> 00:01:28.080
+řádku. Začněme tím, že přidáme cyklus repeat
+
+00:01:28.140 --> 00:01:30.360
+kolem našeho stávajícího kódu, ať
+
+00:01:30.380 --> 00:01:32.220
+získáš cit pro to, jak to funguje. A
+
+00:01:32.260 --> 00:01:35.020
+zopakujeme to jen jednou. Říkáme tím Jikimu, aby
+
+00:01:35.060 --> 00:01:38.680
+všechno uvnitř těchto vnějších složených závorek udělal jednou.
+
+00:01:39.800 --> 00:01:41.920
+Má to tedy přesně stejný efekt, jako
+
+00:01:42.000 --> 00:01:44.220
+kdyby tam vnější cyklus vůbec nebyl.
+
+00:01:44.280 --> 00:01:46.870
+Říkáme Jikimu, aby něco zopakoval jednou, což je
+
+00:01:46.940 --> 00:01:48.440
+stejné, jako když mu řekneme, aby to udělal
+
+00:01:48.480 --> 00:01:51.000
+bez cyklu repeat. Ale ukazuju ti
+
+00:01:51.040 --> 00:01:53.000
+to proto, že takhle ten
+
+00:01:53.060 --> 00:01:55.500
+kód funguje. Je to platný, správný kód. Máme
+
+00:01:55.560 --> 00:01:59.900
+jeden cyklus uvnitř druhého. Takže co
+
+00:01:59.940 --> 00:02:02.960
+se stane, když ten vnější cyklus změníme tak,
+
+00:02:03.000 --> 00:02:06.520
+aby se opakoval dvakrát? Teď Jiki dvakrát provede
+
+00:02:06.560 --> 00:02:10.400
+celou tu část, kde se pětkrát zavolá plant (zasadit). Zasadí
+
+00:02:10.440 --> 00:02:14.460
+10 květin. Ale všechny ty květiny budou
+
+00:02:14.500 --> 00:02:17.600
+v jedné řadě. Stejně jako
+
+00:02:17.660 --> 00:02:20.520
+potřebujeme pozici pokaždé
+
+00:02:20.580 --> 00:02:22.180
+trochu posunout zleva doprava,
+
+00:02:23.100 --> 00:02:26.240
+musíme po nakreslení každé celé řady
+
+00:02:26.300 --> 00:02:28.660
+posunout i svislou pozici.
+
+00:02:30.040 --> 00:02:32.540
+Jak na to? Můžeme
+
+00:02:32.580 --> 00:02:35.480
+přidat vnější proměnnou pro horní
+
+00:02:35.560 --> 00:02:39.970
+pozici, použít ji ve funkci plant
+
+00:02:40.000 --> 00:02:42.880
+a po každé řadě ji zvýšit o 10.
+
+00:02:45.200 --> 00:02:46.920
+Zamysli se nad tím, jaká hodnota je
+
+00:02:46.960 --> 00:02:50.480
+v každém okamžiku. Horní pozice začíná na 10.
+
+00:02:50.520 --> 00:02:53.360
+Při prvních pěti zasazeních zůstává
+
+00:02:53.380 --> 00:02:56.720
+stejná. Levá pozice roste. A pak
+
+00:02:56.760 --> 00:02:59.720
+přičteme dalších 10, k té
+
+00:02:59.800 --> 00:03:03.480
+horní pozici, a zasadíme pět dalších květin
+
+00:03:03.980 --> 00:03:07.120
+o kousek níž. Levou pozici
+
+00:03:07.140 --> 00:03:09.150
+zase vrátíme na 10 a pak ji
+
+00:03:09.180 --> 00:03:13.120
+při každém zasazení znovu zvětšujeme. A teď
+
+00:03:13.140 --> 00:03:16.030
+můžeme říct, ať se to zopakuje čtyřikrát, a
+
+00:03:16.060 --> 00:03:20.360
+máme čtyři řady po pěti květinách.
+
+00:03:20.420 --> 00:03:23.070
+To klíčové, co je potřeba pochopit: Jiki nejdřív dokončí
+
+00:03:23.260 --> 00:03:26.160
+všechnu práci ve vnitřním cyklu a teprve
+
+00:03:26.220 --> 00:03:28.440
+pak se vrátí k vnějšímu cyklu. Nepřeskakuje
+
+00:03:28.500 --> 00:03:32.140
+tam a zpátky. Vnitřní cyklus dokončí
+
+00:03:32.200 --> 00:03:34.130
+a pak přejde k dalšímu
+
+00:03:34.260 --> 00:03:37.660
+kroku vnějšího cyklu. V téhle
+
+00:03:37.680 --> 00:03:39.520
+situaci si můžeš
+
+00:03:39.620 --> 00:03:41.880
+vnější cyklus představit jako toho, kdo řídí skupiny neboli
+
+00:03:41.980 --> 00:03:44.720
+řádky, a vnitřní cyklus jako toho, kdo řídí
+
+00:03:44.820 --> 00:03:47.049
+jednotlivé položky ve skupině neboli
+
+00:03:47.080 --> 00:03:50.549
+v řádku. V našem příkladu tedy vnější
+
+00:03:50.600 --> 00:03:54.580
+cyklus vytvoří čtyři řádky a vnitřní cyklus
+
+00:03:54.640 --> 00:03:57.760
+do každé skupiny umístí pět květin, pět položek.
+
+00:03:59.280 --> 00:04:02.100
+V dalších cvičeních budeš cykly v cyklech
+
+00:04:02.180 --> 00:04:05.520
+používat ke stavění různých věcí. Tato nová cvičení
+
+00:04:05.580 --> 00:04:08.160
+ti dají funkce, které nakreslí jednotlivé díly.
+
+00:04:08.540 --> 00:04:10.160
+Tvým úkolem je jen přijít na
+
+00:04:10.220 --> 00:04:11.829
+správnou strukturu cyklů, aby to
+
+00:04:11.860 --> 00:04:16.029
+fungovalo. Všechno v těchto cvičeních pokrývá
+
+00:04:16.060 --> 00:04:17.760
+to, co jsme právě probrali. Takže když
+
+00:04:17.800 --> 00:04:19.860
+se zasekneš, vrať se k tomuhle videu.
+
+00:04:20.660 --> 00:04:22.160
+Hodně štěstí a brzy
+
+00:04:22.180 --> 00:04:22.460
+na viděnou.

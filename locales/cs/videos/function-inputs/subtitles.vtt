@@ -1,0 +1,273 @@
+WEBVTT
+
+NOTE en_md5 2a23c8bcc4af2ee7d5bd8d5613681427
+
+00:00:00.200 --> 00:00:03.800
+Vítej zpátky. Doufám, že používání strojů
+
+00:00:03.860 --> 00:00:07.160
+ti už připadá docela snadné. Všechny
+
+00:00:07.180 --> 00:00:09.140
+druhy strojů, které zatím znáš,
+
+00:00:09.380 --> 00:00:12.160
+move, turnLeft a shoot, dělaly
+
+00:00:12.240 --> 00:00:15.260
+pokaždé totéž. Pokaždé, když
+
+00:00:15.340 --> 00:00:18.520
+zavoláš move, postavička se posune. Pokaždé, když
+
+00:00:18.560 --> 00:00:22.010
+zavoláš shoot, postavička vystřelí. Jenže na
+
+00:00:22.080 --> 00:00:25.560
+strojích, tedy na funkcích, je obzvlášť silná
+
+00:00:25.580 --> 00:00:27.520
+jedna věc: do mnoha z nich můžeš vložit
+
+00:00:27.560 --> 00:00:30.810
+nějakou informaci, a ta pak, když je spustíš,
+
+00:00:31.000 --> 00:00:34.380
+změní, co dělají. Podívejme se na
+
+00:00:34.420 --> 00:00:38.420
+příklad. Zatím jsme viděli stroje, které vypadají
+
+00:00:38.460 --> 00:00:40.480
+trochu, trošičku jako krabice, třeba
+
+00:00:40.490 --> 00:00:43.360
+tenhle stroj move. Některé stroje ale mají
+
+00:00:43.540 --> 00:00:47.200
+štěrbiny, jako tenhle stroj walk. Stroj walk
+
+00:00:47.240 --> 00:00:49.260
+je stejný jako stroj move. Posouvá
+
+00:00:49.280 --> 00:00:52.780
+postavičku dopředu, jenže Jiki může přes
+
+00:00:52.860 --> 00:00:56.320
+štěrbinu určit, kolik kroků má postavička
+
+00:00:56.340 --> 00:00:59.340
+udělat. Takže místo tří volání
+
+00:00:59.440 --> 00:01:02.120
+funkce move za
+
+00:01:02.160 --> 00:01:05.920
+sebou, move, move, move, teď
+
+00:01:05.960 --> 00:01:08.620
+stačí použít funkci walk a říct Jikimu,
+
+00:01:08.640 --> 00:01:11.200
+aby do stroje vložil číslo tři.
+
+00:01:12.960 --> 00:01:15.320
+V kódu na to pořád
+
+00:01:15.380 --> 00:01:17.260
+napíšeme název funkce, v tomhle
+
+00:01:17.320 --> 00:01:19.920
+případě walk, a pořád otevřeme
+
+00:01:19.940 --> 00:01:23.740
+závorku. Jenže pak před zavírací závorku
+
+00:01:23.780 --> 00:01:25.920
+napíšeme, jaký má být vstup.
+
+00:01:25.960 --> 00:01:27.690
+Tady chceme, aby vstupem
+
+00:01:27.720 --> 00:01:30.920
+byla trojka, tedy walk tři kroky
+
+00:01:30.960 --> 00:01:34.240
+dopředu. Když to Jiki uvidí, vezme
+
+00:01:34.260 --> 00:01:35.930
+číslo tři, které si můžeš představit
+
+00:01:35.960 --> 00:01:38.310
+jako malou minci, a vloží
+
+00:01:38.340 --> 00:01:40.300
+ho do vstupní štěrbiny
+
+00:01:40.320 --> 00:01:43.200
+stroje. Teprve pak zatočí klikou
+
+00:01:43.220 --> 00:01:46.660
+a stroj spustí. Za chvilku budeš
+
+00:01:46.700 --> 00:01:49.660
+dělat cvičení, kde budeš kreslit obdélníky a
+
+00:01:49.700 --> 00:01:53.000
+kruhy. U těchto funkcí musíš říct
+
+00:01:53.080 --> 00:01:57.110
+Jikimu, aby vložil několik různých čísel:
+
+00:01:57.180 --> 00:01:59.380
+jak daleko od levého okraje to má
+
+00:01:59.420 --> 00:02:00.840
+být, jak daleko od horního okraje,
+
+00:02:00.920 --> 00:02:03.160
+jak široký má být obdélník
+
+00:02:03.240 --> 00:02:07.140
+a jak vysoký. V Jikiho světě to
+
+00:02:07.160 --> 00:02:10.120
+jsou prostě různé štěrbiny, jedna pro každé
+
+00:02:10.160 --> 00:02:12.880
+z těch čísel. V kódu tedy
+
+00:02:12.900 --> 00:02:15.120
+napíšeme každé číslo a mezi ně
+
+00:02:15.200 --> 00:02:18.460
+čárku. Název funkce,
+
+00:02:18.540 --> 00:02:20.980
+závorka, číslo pro každý vstup,
+
+00:02:21.300 --> 00:02:24.180
+všechno oddělené čárkami, a pak
+
+00:02:24.260 --> 00:02:27.380
+závorku zavřeme. Když použiješ
+
+00:02:27.420 --> 00:02:29.810
+funkci se špatným počtem vstupů,
+
+00:02:29.840 --> 00:02:31.620
+dostaneš chybu. Třeba když
+
+00:02:31.660 --> 00:02:33.660
+se pokusíš vložit jeden vstup do
+
+00:02:33.680 --> 00:02:36.080
+stroje, který štěrbinu nemá, Jiki
+
+00:02:36.140 --> 00:02:38.060
+ti řekne, že to nejde. A když
+
+00:02:38.120 --> 00:02:39.640
+použiješ stroj, který
+
+00:02:39.680 --> 00:02:41.840
+vstupní štěrbinu má, ale neřekneš Jikimu, co
+
+00:02:41.880 --> 00:02:43.920
+do ní má vložit, taky se zastaví
+
+00:02:44.000 --> 00:02:46.960
+a začne si stěžovat. Jestli se v tobě ozve
+
+00:02:47.020 --> 00:02:50.380
+trocha vzdoru, zkus to a uvidíš, co se stane. Takových
+
+00:02:50.440 --> 00:02:52.370
+chyb uděláš ještě hodně, až bude
+
+00:02:52.400 --> 00:02:54.940
+všechno složitější. Zkus se tím nerozčilovat
+
+00:02:54.980 --> 00:02:57.170
+a nebrat si to osobně. Všichni se učíme
+
+00:02:57.200 --> 00:03:00.080
+z chyb. Je to doslova nejrychlejší cesta,
+
+00:03:00.100 --> 00:03:03.600
+jak si mozek věci opravdu zafixuje. A tyhle
+
+00:03:03.660 --> 00:03:06.320
+chyby dělá každý. Všichni jsme začínali na nule,
+
+00:03:06.600 --> 00:03:10.340
+takže žádný stres. Než se do toho pustíš,
+
+00:03:10.860 --> 00:03:12.910
+chci zmínit ještě jednu věc.
+
+00:03:13.780 --> 00:03:16.400
+V těchto cvičeních někdy narazíš
+
+00:03:16.500 --> 00:03:19.660
+na řádky, které začínají dvěma lomítky.
+
+00:03:19.700 --> 00:03:23.040
+Říká se jim komentáře. Jsou to soukromé poznámky jen
+
+00:03:23.140 --> 00:03:26.420
+pro tebe, které Jiki úplně ignoruje. Když tedy
+
+00:03:26.480 --> 00:03:28.500
+Jiki uvidí řádek, který začíná těmito
+
+00:03:28.540 --> 00:03:31.130
+dvěma lomítky, prostě ho přeskočí
+
+00:03:31.140 --> 00:03:32.670
+a půjde na řádek, který
+
+00:03:32.700 --> 00:03:36.320
+následuje. Komentáře jsou způsob, jak
+
+00:03:36.340 --> 00:03:38.650
+si psát vlastní poznámky. Hodí se,
+
+00:03:38.700 --> 00:03:40.800
+když si chceš připomenout, jak co funguje.
+
+00:03:41.580 --> 00:03:43.430
+Často ti komentáře píšu i já,
+
+00:03:43.560 --> 00:03:45.630
+takže když začneš cvičení,
+
+00:03:45.660 --> 00:03:48.120
+můžou ti poradit, kam napsat kód
+
+00:03:48.160 --> 00:03:50.109
+nebo jak něco vyřešit. Ale
+
+00:03:50.160 --> 00:03:51.880
+klidně si přidávej
+
+00:03:51.980 --> 00:03:55.480
+i vlastní komentáře. Až budeš
+
+00:03:55.520 --> 00:03:58.310
+pokračovat dál, podívej se dolů do zadání
+
+00:03:58.380 --> 00:04:00.980
+a najdeš tam informace o funkcích, které
+
+00:04:01.020 --> 00:04:03.280
+můžeš použít, a přesně to, jaké vstupy
+
+00:04:03.320 --> 00:04:05.520
+do nich máš vložit. Užij si
+
+00:04:05.600 --> 00:04:07.020
+zkoušení těch vstupů a brzy
+
+00:04:07.060 --> 00:04:07.740
+na viděnou.

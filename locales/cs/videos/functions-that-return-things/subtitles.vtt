@@ -1,0 +1,189 @@
+WEBVTT
+
+NOTE en_md5 85b5a694c9e806f0735e3ee2c8b94eab
+
+00:00:00.240 --> 00:00:03.080
+Vítej zpátky. Tak, zatím jsme se dívali
+
+00:00:03.120 --> 00:00:06.580
+na funkce, které dělají něco ve světě. Takže
+
+00:00:06.620 --> 00:00:09.800
+funkce circle (kruh) kreslí kruh. Funkce move
+
+00:00:09.900 --> 00:00:13.640
+(posuň se) posouvá postavičku. Jenže některé funkce fungují
+
+00:00:13.840 --> 00:00:17.960
+jinak. Místo aby dělaly něco navenek, dají
+
+00:00:18.000 --> 00:00:20.430
+ti něco zpátky, co můžeš použít
+
+00:00:20.460 --> 00:00:24.700
+ve svém kódu. Když funkce něco vrátí
+
+00:00:24.740 --> 00:00:26.840
+Jikimu, aby to mohl použít v kódu,
+
+00:00:26.880 --> 00:00:29.640
+říkáme, že tato funkce něco vrací. Vrací
+
+00:00:29.650 --> 00:00:34.310
+něco zpátky Jikimu. Můžeš
+
+00:00:34.340 --> 00:00:36.720
+si tyto stroje představit tak, že mají
+
+00:00:36.760 --> 00:00:39.340
+výdejní otvor. Vstupní štěrbiny už známe,
+
+00:00:39.390 --> 00:00:41.620
+do těch věci vkládáme, ale stroj může mít
+
+00:00:41.700 --> 00:00:44.860
+navíc jeden výdejní otvor,
+
+00:00:44.900 --> 00:00:47.560
+kterým zase něco vypadne ven. Když
+
+00:00:47.600 --> 00:00:49.840
+Jiki zmáčkne tlačítko na stroji,
+
+00:00:49.880 --> 00:00:52.600
+stroj se rozbručí a na konci z toho
+
+00:00:52.640 --> 00:00:54.060
+otvoru něco vypadne. Může to
+
+00:00:54.100 --> 00:00:56.760
+být číslo. Může to být řetězec.
+
+00:00:56.780 --> 00:00:59.600
+Je to něco, co Jiki může chytit
+
+00:00:59.780 --> 00:01:05.540
+a použít. Většina funkcí, možná 95 %, něco
+
+00:01:05.600 --> 00:01:08.740
+vrací. Možná za tebe spočítají nějaký příklad
+
+00:01:08.860 --> 00:01:11.460
+a hodnotu vrátí, nebo spojí
+
+00:01:11.540 --> 00:01:13.980
+několik řetězců dohromady a dají ti
+
+00:01:14.020 --> 00:01:16.900
+výsledný řetězec. Nebo ti možná vrátí
+
+00:01:16.940 --> 00:01:19.140
+aktuální čas při každém spuštění
+
+00:01:19.180 --> 00:01:21.690
+stroje. Podívejme se na ten poslední případ.
+
+00:01:21.690 --> 00:01:23.880
+Řekněme, že máme funkci getCurrentTime
+
+00:01:24.000 --> 00:01:27.690
+(získej aktuální čas). Pokaždé, když Jiki stroj spustí,
+
+00:01:27.720 --> 00:01:29.920
+vyjede z výdejního otvoru
+
+00:01:29.980 --> 00:01:32.400
+papírek s napsaným časem, třeba
+
+00:01:32.460 --> 00:01:36.300
+14:35. A takhle vrácenou hodnotu pak můžeme
+
+00:01:36.340 --> 00:01:39.740
+pomocí let uložit do krabice. Když
+
+00:01:39.780 --> 00:01:43.980
+napíšeme let time = getCurrentTime(), Jiki
+
+00:01:44.020 --> 00:01:46.820
+stroj spustí, vytáhne aktuální čas
+
+00:01:46.840 --> 00:01:48.940
+z otvoru a uloží ho do krabice
+
+00:01:49.000 --> 00:01:53.640
+s názvem time. Teď je důležité si uvědomit,
+
+00:01:53.700 --> 00:01:56.080
+že papírek, který Jiki
+
+00:01:56.180 --> 00:01:59.680
+do krabice uloží, zůstane takový, jaký byl v tu chvíli.
+
+00:01:59.740 --> 00:02:01.940
+I když se skutečný čas
+
+00:02:01.980 --> 00:02:04.500
+během běhu programu změní, v krabici pořád zůstává
+
+00:02:04.540 --> 00:02:08.380
+ten papírek s napsaným 14:35.
+
+00:02:08.449 --> 00:02:10.920
+Jakmile je něco v krabici,
+
+00:02:11.000 --> 00:02:15.140
+zůstane to tam takové, jaké to je. Samo od sebe se to nezmění.
+
+00:02:15.200 --> 00:02:16.980
+Jestli chceme někdy později
+
+00:02:17.040 --> 00:02:19.420
+uložit do krabice zase aktuální čas, musíme
+
+00:02:19.500 --> 00:02:22.860
+znovu použít funkci getCurrentTime,
+
+00:02:22.920 --> 00:02:27.100
+abychom ho získali. Většina funkcí, které něco vrací,
+
+00:02:27.420 --> 00:02:29.950
+má taky vstupy. Třeba můžeme mít
+
+00:02:30.060 --> 00:02:33.430
+funkci join (spoj), která bere dva řetězce
+
+00:02:33.480 --> 00:02:36.350
+jako vstupy a vrátí je spojené
+
+00:02:36.420 --> 00:02:39.600
+mezerou. Když tedy stroj join
+
+00:02:39.660 --> 00:02:43.920
+spustíme se vstupy Hello a World,
+
+00:02:44.000 --> 00:02:46.160
+vyjede z výdejního otvoru jediný řetězec
+
+00:02:46.200 --> 00:02:50.710
+s nápisem Hello World. V dalších
+
+00:02:50.760 --> 00:02:55.100
+cvičeních budeš používat funkce, které něco vrací.
+
+00:02:55.160 --> 00:02:57.200
+Hodnoty, které vrátí, si budeš muset
+
+00:02:57.220 --> 00:02:59.400
+uložit a použít na správných místech
+
+00:02:59.480 --> 00:03:02.300
+v kódu. V zadání se dozvíš
+
+00:03:02.360 --> 00:03:04.780
+všechno, co potřebuješ, takže se neboj.
+
+00:03:04.800 --> 00:03:06.540
+Hodně štěstí a brzy se tady
+
+00:03:06.580 --> 00:03:07.200
+uvidíme.

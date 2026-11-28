@@ -1,0 +1,270 @@
+WEBVTT
+
+NOTE en_md5 c5187b46923e87c2aac86912c90dfb53
+
+00:00:00.100 --> 00:00:03.140
+Vítej zpátky. Doufám, že ti teď pole
+
+00:00:03.180 --> 00:00:06.810
+jdou už líp. Pole je naše první volba, kdykoli
+
+00:00:06.840 --> 00:00:09.740
+máme seznam čehokoli. Seznam
+
+00:00:09.760 --> 00:00:11.560
+mentorů, seznam skóre, seznam
+
+00:00:11.600 --> 00:00:14.420
+surovin, jakýkoli seznam. Vždycky chceš použít
+
+00:00:14.440 --> 00:00:17.630
+pole. Ale existuje ještě jedna datová struktura, která se
+
+00:00:17.720 --> 00:00:20.060
+taky hodně používá, když chceš něco
+
+00:00:20.070 --> 00:00:23.380
+trochu složitějšího než seznam. Představ si,
+
+00:00:23.420 --> 00:00:24.780
+že o mně chceme uložit nějaké informace:
+
+00:00:25.500 --> 00:00:27.580
+moje jméno, můj věk, místo, kde jsem se narodil.
+
+00:00:28.280 --> 00:00:30.140
+Můžeš na to použít pole,
+
+00:00:30.150 --> 00:00:32.200
+ale není z toho moc jasné,
+
+00:00:32.240 --> 00:00:34.850
+co je co. Je Anglie místo, kde jsem se
+
+00:00:34.880 --> 00:00:37.210
+narodil, nebo kde žiju? Je 42 můj
+
+00:00:37.300 --> 00:00:40.120
+věk, nebo něco jiného? A když to pak chci
+
+00:00:40.160 --> 00:00:42.050
+použít, musím si pamatovat, že
+
+00:00:42.080 --> 00:00:44.740
+první pozice je pro jméno, druhá
+
+00:00:44.780 --> 00:00:47.900
+pro věk a třetí pro místo narození.
+
+00:00:47.920 --> 00:00:49.840
+Je to trochu nepřehledné, a nepřehledné je to
+
+00:00:49.880 --> 00:00:52.420
+proto, že tohle vlastně není seznam věcí.
+
+00:00:52.480 --> 00:00:55.769
+Je to složitější. A právě tady
+
+00:00:55.800 --> 00:00:58.500
+přicházejí na řadu slovníky. Slovník je
+
+00:00:58.560 --> 00:01:00.340
+nový typ datové struktury. Je to už tvůj pátý.
+
+00:01:00.420 --> 00:01:03.830
+Máš řetězce, čísla, Boolean, pole a
+
+00:01:03.880 --> 00:01:06.200
+teď slovníky. A teď si
+
+00:01:06.260 --> 00:01:08.620
+slovník představ jako stránku
+
+00:01:08.800 --> 00:01:12.180
+z kroužkového bloku. Na levé straně máš
+
+00:01:12.220 --> 00:01:15.460
+nadpisy, slova name, age a birthplace, a
+
+00:01:15.500 --> 00:01:18.400
+těm říkáme klíče. A na pravé
+
+00:01:18.480 --> 00:01:20.240
+straně, vedle každého nadpisu, máš
+
+00:01:20.300 --> 00:01:24.520
+samotná data, Jeremy, 42, England, a těm
+
+00:01:24.600 --> 00:01:28.300
+říkáme hodnoty. Stejně jako pole je i
+
+00:01:28.340 --> 00:01:31.180
+slovník jedna věc. Je to jedna stránka
+
+00:01:31.190 --> 00:01:33.830
+z kroužkového bloku. A stejně jako pole ho Jiki může
+
+00:01:33.840 --> 00:01:35.250
+dát do proměnné, do krabice,
+
+00:01:35.720 --> 00:01:37.930
+nebo ho použít jako vstup pro funkci, případně
+
+00:01:37.980 --> 00:01:39.540
+ho může dostat z
+
+00:01:39.560 --> 00:01:42.200
+výdejního otvoru. Tady je, jak slovník vypadá
+
+00:01:42.260 --> 00:01:45.080
+v kódu. Složené závorky
+
+00:01:45.120 --> 00:01:47.490
+označují začátek a konec a
+
+00:01:47.520 --> 00:01:49.420
+uvnitř máš dvojice: klíč
+
+00:01:49.480 --> 00:01:51.700
+vlevo, dvojtečku a hodnotu
+
+00:01:51.740 --> 00:01:53.860
+vpravo. Mezi jednotlivými
+
+00:01:53.900 --> 00:01:56.260
+dvojicemi je čárka. Jiki to uvidí a
+
+00:01:56.280 --> 00:01:58.600
+vytáhne si kroužkový blok. Zapíše name,
+
+00:01:58.960 --> 00:02:02.100
+Jeremy, age, 42 a tak dál pro každou
+
+00:02:02.140 --> 00:02:04.440
+dvojici. A když je hotový, stránku odtrhne
+
+00:02:04.480 --> 00:02:06.320
+a dá ji do krabice
+
+00:02:06.420 --> 00:02:09.360
+se štítkem person. Je dobré znát
+
+00:02:09.420 --> 00:02:12.060
+pár pravidel. Klíče jsou vždycky řetězce. Musí být
+
+00:02:12.140 --> 00:02:14.620
+v uvozovkách a každý klíč musí být
+
+00:02:14.680 --> 00:02:18.170
+jedinečný. Nemůžeš mít dva klíče
+
+00:02:18.260 --> 00:02:21.420
+s názvem name ve stejném slovníku. Hodnoty
+
+00:02:21.480 --> 00:02:23.150
+stejné být můžou,
+
+00:02:23.280 --> 00:02:25.810
+ale klíče musí být různé. A
+
+00:02:25.820 --> 00:02:27.600
+hodnoty můžou být cokoli.
+
+00:02:27.680 --> 00:02:31.000
+Řetězce, čísla, Boolean, pole, nebo dokonce jiné slovníky.
+
+00:02:32.140 --> 00:02:34.540
+Můžeš mít i prázdný slovník,
+
+00:02:34.600 --> 00:02:37.220
+stejně jako jsme měli prázdné pole,
+
+00:02:37.280 --> 00:02:38.800
+a můžeš s ním začít a postupně
+
+00:02:38.820 --> 00:02:42.210
+ho rozšiřovat. Dobře, takže
+
+00:02:42.260 --> 00:02:44.160
+slovník máš, ale jak z něj zase
+
+00:02:44.220 --> 00:02:46.900
+něco dostaneš? Používáme stejnou syntaxi
+
+00:02:46.920 --> 00:02:48.960
+s hranatými závorkami jako u polí a
+
+00:02:49.020 --> 00:02:52.980
+řetězců, ale místo čísla pozice
+
+00:02:53.020 --> 00:02:55.040
+dovnitř dáme klíč. Takže když chceme
+
+00:02:55.100 --> 00:02:57.390
+ze slovníku dostat něčí jméno,
+
+00:02:57.940 --> 00:03:01.620
+napíšeme proměnnou person, hranaté závorky a
+
+00:03:01.640 --> 00:03:03.580
+uvnitř klíč, v tomhle případě name,
+
+00:03:03.660 --> 00:03:07.260
+v uvozovkách. Tím Jikimu říkáš, aby se podíval
+
+00:03:07.300 --> 00:03:09.970
+do slovníku person, našel klíč
+
+00:03:10.080 --> 00:03:12.900
+name a vytáhl jeho hodnotu. Jiki
+
+00:03:13.040 --> 00:03:15.000
+jde ke krabici person, vytáhne z ní
+
+00:03:15.040 --> 00:03:17.340
+stránku z bloku, projede všechny
+
+00:03:17.400 --> 00:03:19.760
+klíče, dokud nenajde name, přečte
+
+00:03:19.800 --> 00:03:21.900
+hodnotu Jeremy a dá ji
+
+00:03:21.910 --> 00:03:27.540
+do nové krabice s názvem name. Hranaté závorky
+
+00:03:27.580 --> 00:03:29.980
+znamenají pořád to samé. Saháš do něčeho
+
+00:03:29.990 --> 00:03:32.370
+a něco z toho vytahuješ. U polí a řetězců
+
+00:03:32.960 --> 00:03:34.720
+číslem říkáš, z které pozice
+
+00:03:34.760 --> 00:03:37.580
+chceš co dostat. U slovníků
+
+00:03:37.700 --> 00:03:40.140
+používáš jako klíč řetězec. Je to
+
+00:03:40.180 --> 00:03:43.340
+stejná myšlenka, jen s trochu jinou syntaxí. Dobře, takže
+
+00:03:43.380 --> 00:03:45.390
+teď tě čeká pár cvičení, kde si procvičíš
+
+00:03:45.500 --> 00:03:47.640
+vytváření slovníků a čtení hodnot z nich.
+
+00:03:48.260 --> 00:03:50.160
+Všechno, co potřebuješ, jsme právě probrali:
+
+00:03:50.580 --> 00:03:52.660
+složené závorky na vytvoření, hranaté závorky
+
+00:03:52.680 --> 00:03:55.200
+na čtení hodnot. Nespěchej na ně. Hodně
+
+00:03:55.240 --> 00:03:56.820
+štěstí a brzy se tu zase uvidíme.

@@ -1,0 +1,222 @@
+WEBVTT
+
+NOTE en_md5 10ad7187acecddbe0b148815fa3e3508
+
+00:00:00.180 --> 00:00:02.610
+Vítej zpátky. Funkce, které už máš,
+
+00:00:02.800 --> 00:00:05.430
+dělají pokaždé úplně to samé.
+
+00:00:05.460 --> 00:00:10.760
+Funkce turn_around se vždycky dvakrát otočí doleva. Funkce shoot_if_alien_above vždycky
+
+00:00:10.800 --> 00:00:14.180
+zkontroluje okolí a vystřelí. Ale vzpomeň na funkce,
+
+00:00:14.240 --> 00:00:16.140
+se kterými se v kurzu potkáváš: každá
+
+00:00:16.160 --> 00:00:19.480
+dělá různé věci podle toho, co do ní vložíš. Funkce Rectangle
+
+00:00:19.520 --> 00:00:21.180
+bere jako vstupy levou a horní souřadnici,
+
+00:00:21.240 --> 00:00:23.820
+šířku a výšku, a pak nakreslí jiný
+
+00:00:23.900 --> 00:00:27.040
+obdélník podle toho, co jí řekneš.
+
+00:00:27.140 --> 00:00:29.200
+V tomhle videu ti ukážu, jak
+
+00:00:29.320 --> 00:00:31.920
+přidat vstupní štěrbiny i do tvých vlastních funkcí.
+
+00:00:33.520 --> 00:00:35.020
+K tomu potřebuješ vědět
+
+00:00:35.060 --> 00:00:38.080
+dvě věci. První je, jak to vypadá,
+
+00:00:38.140 --> 00:00:39.910
+co vlastně napsat, a druhá,
+
+00:00:40.040 --> 00:00:43.300
+co se při tom doopravdy děje. Ta první věc
+
+00:00:43.360 --> 00:00:46.930
+je celkem přímočará. Prostě přidáš obyčejné
+
+00:00:46.940 --> 00:00:49.680
+kulaté závorky a do nich názvy vstupů,
+
+00:00:49.740 --> 00:00:52.720
+které chceš. Představ si tedy, že vytváříme funkci,
+
+00:00:52.840 --> 00:00:56.400
+která má vystřelit mnohokrát. Říkejme
+
+00:00:56.440 --> 00:01:01.500
+jí shoot_many. Napsali bychom function shoot_many, závorka, num_shots,
+
+00:01:01.800 --> 00:01:06.280
+závorka, složené závorky a pak nějaký kód. Když
+
+00:01:06.300 --> 00:01:08.580
+tuhle funkci chceš použít, napíšeš
+
+00:01:08.640 --> 00:01:10.640
+shoot_many 5, když chceš vystřelit pětkrát,
+
+00:01:10.680 --> 00:01:13.180
+nebo shoot_many 2, když chceš
+
+00:01:13.300 --> 00:01:15.840
+vystřelit dvakrát. A teď to podstatné.
+
+00:01:15.920 --> 00:01:19.100
+Když se kód spustí, to, co vložíš
+
+00:01:19.160 --> 00:01:23.280
+do vstupu, ať je to 5, nebo 2, malý Jiki
+
+00:01:23.300 --> 00:01:27.080
+s čepicí uvnitř funkce vezme
+
+00:01:27.260 --> 00:01:29.880
+a dá do krabice s názvem num_shots
+
+00:01:30.460 --> 00:01:32.670
+a tuhle krabici pak postaví na police
+
+00:01:32.740 --> 00:01:34.940
+uvnitř funkce, kde ji použiješ
+
+00:01:34.960 --> 00:01:39.120
+v kódu funkce. Řeknu to ještě jednou. Když
+
+00:01:39.180 --> 00:01:42.110
+funkci použijeme zápisem shoot_many 5,
+
+00:01:42.900 --> 00:01:45.520
+Jiki venku zajde a sežene
+
+00:01:46.040 --> 00:01:48.040
+5 a vloží ji do vstupní štěrbiny
+
+00:01:48.180 --> 00:01:52.800
+funkce shoot_many. Uvnitř stroje malý Jiki tu
+
+00:01:52.840 --> 00:01:54.700
+5 vytáhne a dá ji do krabice
+
+00:01:54.780 --> 00:01:57.180
+s názvem num_shots, protože tak je
+
+00:01:57.220 --> 00:01:59.340
+ta vstupní štěrbina pojmenovaná, a pak
+
+00:01:59.360 --> 00:02:02.300
+tuhle krabici postaví na police uvnitř
+
+00:02:02.340 --> 00:02:05.140
+funkce ve stroji. A uvnitř
+
+00:02:05.200 --> 00:02:08.460
+funkce pak můžeš krabici num_shots
+
+00:02:09.340 --> 00:02:11.360
+používat stejně jako jakoukoli jinou krabici.
+
+00:02:11.380 --> 00:02:14.540
+Na názvu num_shots není nic kouzelného. Klidně
+
+00:02:14.560 --> 00:02:16.820
+jsme ji mohli pojmenovat jinak. Je to
+
+00:02:16.900 --> 00:02:19.780
+jen pokyn pro malého Jikiho, aby vždycky
+
+00:02:19.880 --> 00:02:23.020
+vytvořil krabici s tímhle štítkem uvnitř
+
+00:02:23.030 --> 00:02:25.640
+funkce a dal do ní to, co se do té
+
+00:02:25.720 --> 00:02:29.750
+štěrbiny vloží. A jakmile je
+
+00:02:29.840 --> 00:02:31.170
+v té krabici hodnota, můžeš s ní dělat
+
+00:02:31.220 --> 00:02:33.590
+všechno, co s krabicemi normálně děláš.
+
+00:02:33.620 --> 00:02:36.380
+Nechci ti kazit další cvičení, ale tady
+
+00:02:36.420 --> 00:02:39.100
+můžeš krabici num_shots použít
+
+00:02:39.140 --> 00:02:41.200
+třeba v cyklu repeat, aby funkce vystřelila
+
+00:02:41.240 --> 00:02:44.100
+správný početkrát. Vstupů ale můžeš mít
+
+00:02:44.200 --> 00:02:47.340
+klidně víc. Stačí je oddělit
+
+00:02:47.380 --> 00:02:49.580
+čárkami. Takže když máme funkci
+
+00:02:49.640 --> 00:02:52.329
+draw_star, která kreslí hvězdu podle
+
+00:02:52.360 --> 00:02:55.000
+pozice levého horního rohu, napíšeš function
+
+00:02:55.160 --> 00:03:00.060
+draw_star, závorka, left, čárka, top, závorka, pak složené
+
+00:03:00.080 --> 00:03:02.930
+závorky a pak tvůj kód. A když se pak
+
+00:03:02.960 --> 00:03:05.600
+funkce zavolá, malý Jiki prostě
+
+00:03:05.640 --> 00:03:07.320
+uloží hodnoty, které se do
+
+00:03:07.380 --> 00:03:10.660
+vstupů vloží, do krabic s názvem left a top
+
+00:03:10.680 --> 00:03:12.829
+a pak je postaví na police uvnitř
+
+00:03:12.829 --> 00:03:16.160
+funkce. Teď pro tebe mám jedno cvičení:
+
+00:03:16.200 --> 00:03:18.960
+vytvořit stejnou funkci walk,
+
+00:03:19.420 --> 00:03:21.160
+jakou jsme měli v jedné z prvních lekcí,
+
+00:03:21.240 --> 00:03:24.120
+kde můžeš napsat walk 5
+
+00:03:24.160 --> 00:03:27.300
+a posunout se o pět kroků dopředu. A tady píšeš v podstatě
+
+00:03:27.320 --> 00:03:29.660
+přesně stejný kód, jaký jsem
+
+00:03:29.700 --> 00:03:31.960
+k tomu napsal já. Užij si to a brzy
+
+00:03:31.980 --> 00:03:32.620
+se tu zase uvidíme.

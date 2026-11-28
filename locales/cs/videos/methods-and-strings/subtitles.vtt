@@ -1,0 +1,222 @@
+WEBVTT
+
+NOTE en_md5 6ff1da8907b7499eb2c565476fd62b73
+
+00:00:00.160 --> 00:00:02.940
+Vítej zpátky. Dosud jsme o
+
+00:00:03.180 --> 00:00:05.540
+řetězcích a číslech uvažovali jako o
+
+00:00:05.600 --> 00:00:10.140
+docela statických věcech. A i když statické jsou,
+
+00:00:10.180 --> 00:00:13.260
+mají v sobě zabudovanou spoustu schopností,
+
+00:00:13.540 --> 00:00:16.240
+které Jiki umí využít. A jak budeme
+
+00:00:16.320 --> 00:00:18.790
+postupovat dál, budeme se o téhle funkčnosti učit,
+
+00:00:18.840 --> 00:00:20.940
+o těch schopnostech, které mají
+
+00:00:20.980 --> 00:00:23.690
+a které ti hodně usnadní práci.
+
+00:00:23.700 --> 00:00:26.100
+Podíváme se na dva typy
+
+00:00:26.160 --> 00:00:30.220
+schopností: vlastnosti a metody. Začněme
+
+00:00:30.240 --> 00:00:34.750
+vlastnostmi. Vlastnosti jsou fakta o věcech,
+
+00:00:34.800 --> 00:00:37.370
+na která se můžeme Jikiho
+
+00:00:37.400 --> 00:00:40.800
+zeptat. Třeba řetězce mají vlastnost
+
+00:00:40.840 --> 00:00:43.500
+length (délka), pomocí které nám Jiki umí říct,
+
+00:00:43.540 --> 00:00:46.020
+jak je řetězec dlouhý. Takže
+
+00:00:46.060 --> 00:00:48.100
+nemusíme psát cyklus přes všechna písmena,
+
+00:00:48.140 --> 00:00:50.380
+abychom zjistili, jak je řetězec dlouhý.
+
+00:00:50.400 --> 00:00:52.300
+Můžeme se prostě zeptat Jikiho.
+
+00:00:53.700 --> 00:00:55.620
+A k tomu potřebujeme nový
+
+00:00:55.700 --> 00:00:59.080
+kus syntaxe: tečku. Třeba když
+
+00:00:59.100 --> 00:01:01.460
+máme řetězec Jeremy a chceme
+
+00:01:01.500 --> 00:01:05.540
+zjistit jeho délku, napíšeme Jeremy.length,
+
+00:01:07.240 --> 00:01:10.200
+a je to. Když Jiki vytvoří řetězec,
+
+00:01:10.400 --> 00:01:12.500
+spočítá písmena a prostě tak nějak
+
+00:01:12.540 --> 00:01:14.240
+napíše do rohu číslo, kolik
+
+00:01:14.260 --> 00:01:16.580
+jich je. A když pak použijeme
+
+00:01:16.620 --> 00:01:19.960
+vlastnost length, Jiki se prostě podívá,
+
+00:01:20.040 --> 00:01:23.130
+jaké to číslo bylo. Takže v našem příkladu
+
+00:01:23.220 --> 00:01:27.480
+Jeremy.length: když Jiki vytvoří řetězec Jeremy,
+
+00:01:27.560 --> 00:01:29.510
+spočítá písmena, napíše do rohu
+
+00:01:29.540 --> 00:01:32.580
+číslo šest, a když pak napíšeme Jeremy.length,
+
+00:01:33.060 --> 00:01:35.060
+podívá se, co tam stojí. Vlastnosti si tedy
+
+00:01:35.080 --> 00:01:37.980
+můžeš představit jako fakta
+
+00:01:38.020 --> 00:01:41.160
+o té věci. Říkal jsem, že máme vlastnosti
+
+00:01:41.220 --> 00:01:44.880
+a metody. Co jsou tedy metody? Metody jsou
+
+00:01:44.920 --> 00:01:49.590
+funkce, které patří k řetězci. Takže místo
+
+00:01:49.600 --> 00:01:52.120
+abychom psali funkci, do které
+
+00:01:52.180 --> 00:01:54.960
+řetězec vkládáme jako vstup, můžeme
+
+00:01:55.060 --> 00:01:59.020
+metodu použít přímo na řetězci.
+
+00:01:59.080 --> 00:02:01.700
+Vzpomínáš si třeba na funkci, ve které
+
+00:02:01.760 --> 00:02:04.700
+zjišťuješ, jestli řetězec obsahuje
+
+00:02:04.760 --> 00:02:07.580
+nějaké konkrétní písmeno? Řetězce na to mají
+
+00:02:07.720 --> 00:02:11.320
+metodu includes (obsahuje) a můžeme
+
+00:02:11.360 --> 00:02:13.440
+ji použít se stejnou tečkovou notací,
+
+00:02:13.480 --> 00:02:16.530
+jakou znáš u vlastností. Rozdíl je v tom,
+
+00:02:16.540 --> 00:02:18.280
+že je zapisujeme jako
+
+00:02:18.360 --> 00:02:21.989
+funkce, se závorkami a vstupy. Můžeme tedy
+
+00:02:22.000 --> 00:02:26.520
+napsat tohle a dostaneme zpátky true, protože Jeremy
+
+00:02:26.560 --> 00:02:28.840
+obsahuje E. Metody se
+
+00:02:28.880 --> 00:02:31.840
+od vlastností liší, protože nejsou statické údaje.
+
+00:02:32.500 --> 00:02:34.680
+Jsou to skutečné funkce. Můžeš si je představit
+
+00:02:34.720 --> 00:02:37.260
+jako funkce, které mají zabudovanou krabici
+
+00:02:37.300 --> 00:02:40.850
+s řetězcem uvnitř. Jak
+
+00:02:40.880 --> 00:02:43.150
+fungují, teď není moc důležité. Ještě
+
+00:02:43.160 --> 00:02:45.200
+nějakou dobu je stavět nebudeš.
+
+00:02:45.240 --> 00:02:47.720
+Stačí vědět, že metodu
+
+00:02:47.780 --> 00:02:50.200
+použiješ tak, že napíšeš tečku a pak
+
+00:02:50.240 --> 00:02:53.070
+obvyklou syntaxi funkce. U řetězců
+
+00:02:53.100 --> 00:02:55.160
+je dobré vědět, že metody nemění
+
+00:02:55.200 --> 00:02:58.400
+nic uvnitř řetězce. Například existuje
+
+00:02:58.480 --> 00:03:01.560
+metoda toUpperCase, která vrátí řetězec
+
+00:03:01.660 --> 00:03:04.010
+se všemi písmeny velkými. Původní řetězec
+
+00:03:04.060 --> 00:03:06.960
+to ale nezmění. Ten pořád obsahuje Jeremy
+
+00:03:07.120 --> 00:03:10.100
+napsané jen s velkým J. Jiki místo toho
+
+00:03:10.140 --> 00:03:13.120
+vytváří nový řetězec, celý velkými písmeny.
+
+00:03:14.480 --> 00:03:16.040
+Jak budeme postupovat dál, představím ti
+
+00:03:16.120 --> 00:03:18.100
+spoustu různých vlastností a metod,
+
+00:03:18.140 --> 00:03:20.810
+které můžeš používat. Čti si proto pečlivě
+
+00:03:20.840 --> 00:03:23.410
+zadání cvičení, ať se o všech
+
+00:03:23.440 --> 00:03:26.380
+těch věcech dozvíš. Nejdřív se ale vrátíme
+
+00:03:26.420 --> 00:03:29.380
+ke cvičení s pangramem z dřívějška, jen
+
+00:03:29.420 --> 00:03:32.600
+bude o něco složitější. Užij si to.
+
+00:03:32.640 --> 00:03:33.470
+Za chvíli se tu zase uvidíme.

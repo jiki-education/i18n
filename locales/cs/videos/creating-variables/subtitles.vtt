@@ -1,0 +1,396 @@
+WEBVTT
+
+NOTE en_md5 9ba87f0c52699c431570792318049b06
+
+00:00:00.220 --> 00:00:04.109
+Vítej zpátky. Doufám, že už teď celkem jistě
+
+00:00:04.280 --> 00:00:07.870
+používáš funkce a cykly repeat. V téhle
+
+00:00:07.900 --> 00:00:10.080
+lekci se pustíme do dalšího naprosto
+
+00:00:10.100 --> 00:00:12.610
+zásadního tématu, které budeš používat
+
+00:00:12.640 --> 00:00:14.880
+nejspíš v každém programu, který kdy napíšeš, a tím
+
+00:00:14.940 --> 00:00:19.220
+tématem jsou proměnné. Proměnné nám umožňují
+
+00:00:19.460 --> 00:00:22.700
+ukládat si informace. Když programujeme, často potřebujeme
+
+00:00:22.760 --> 00:00:25.420
+nějaké číslo nebo řetězec uložit,
+
+00:00:25.500 --> 00:00:27.780
+abychom je později použili, a právě k tomu
+
+00:00:27.800 --> 00:00:30.480
+slouží proměnné. Tak se pojďme na Jikiho
+
+00:00:30.580 --> 00:00:32.880
+sklad podívat z větší dálky. Uvidíš, že má
+
+00:00:32.940 --> 00:00:35.780
+ještě jednu řadu polic. První řadu už dobře známe,
+
+00:00:35.800 --> 00:00:37.160
+jsou na ní
+
+00:00:37.180 --> 00:00:39.680
+funkce, tyhle malé strojky jako move
+
+00:00:39.700 --> 00:00:42.140
+a rectangle. Na té druhé řadě
+
+00:00:42.160 --> 00:00:44.710
+ale nejsou stroje, nýbrž spousta
+
+00:00:44.760 --> 00:00:47.860
+krabic, a právě těm krabicím říkáme
+
+00:00:47.900 --> 00:00:50.080
+proměnné. Jikimu můžeš říct, aby do těch krabic
+
+00:00:50.140 --> 00:00:52.460
+uložil cokoli, a později ho
+
+00:00:52.580 --> 00:00:54.940
+poprosit, aby to zase vytáhl. Každá
+
+00:00:54.980 --> 00:00:57.480
+krabice má jméno, stejně jako
+
+00:00:57.520 --> 00:01:00.020
+ho mají funkce, a každá krabice obsahuje
+
+00:01:00.140 --> 00:01:03.000
+jen jednu věc. Zatím buď číslo,
+
+00:01:03.380 --> 00:01:05.320
+nebo řetězec. Ale ukládání složitějších věcí
+
+00:01:05.340 --> 00:01:07.480
+do krabic si ukážeme dál
+
+00:01:07.540 --> 00:01:10.800
+v kurzu. Jak tedy Jikimu řekneme, aby
+
+00:01:10.860 --> 00:01:12.500
+vyrobil krabici a něco do ní dal?
+
+00:01:13.240 --> 00:01:16.920
+Použijeme klíčové slovo let. Klíčové slovo let
+
+00:01:17.000 --> 00:01:19.200
+Jikimu říká, že má vyrobit
+
+00:01:19.300 --> 00:01:21.860
+novou krabici. Představ si, že rozbalí
+
+00:01:21.900 --> 00:01:23.760
+kartonovou krabici z obalu, složí ji
+
+00:01:23.800 --> 00:01:26.320
+dohromady, a pak se podívá na to, co následuje
+
+00:01:26.440 --> 00:01:28.840
+za slovem let. To je štítek,
+
+00:01:28.880 --> 00:01:30.620
+který dá na krabici, v tomhle
+
+00:01:30.720 --> 00:01:32.940
+případě name. Vytáhne tedy pero
+
+00:01:33.220 --> 00:01:36.260
+a na štítek napíše name. Pak
+
+00:01:36.320 --> 00:01:38.360
+se podívá na to, co následuje za
+
+00:01:38.440 --> 00:01:41.020
+rovnítkem. V tomhle případě je to moje jméno, Jeremy.
+
+00:01:41.740 --> 00:01:43.960
+A protože Jeremy je řetězec, řetězec,
+
+00:01:44.340 --> 00:01:45.640
+vezme papírek a
+
+00:01:45.660 --> 00:01:48.830
+napíše na něj Jeremy. Je to jen obyčejný řetězec,
+
+00:01:48.900 --> 00:01:50.460
+přesně jako barvy, se kterými už
+
+00:01:50.520 --> 00:01:52.660
+pracuješ, a pak ten papírek
+
+00:01:52.700 --> 00:01:56.410
+vloží do krabice. Takže jsme mu
+
+00:01:56.460 --> 00:01:58.260
+řekli, aby vyrobil krabici, dal na ni
+
+00:01:58.300 --> 00:02:00.120
+štítek a něco do ní vložil,
+
+00:02:00.640 --> 00:02:02.300
+a on teď tu krabici odnese
+
+00:02:02.380 --> 00:02:05.140
+a postaví na polici. A kdykoli jindy
+
+00:02:05.220 --> 00:02:07.980
+během programu může Jiki dojít
+
+00:02:08.020 --> 00:02:09.840
+k polici, sundat tu krabici, podívat se,
+
+00:02:09.979 --> 00:02:11.900
+co je uvnitř, a k tomu se hned
+
+00:02:11.940 --> 00:02:14.580
+dostaneme. Ale zatím si opravdu
+
+00:02:14.660 --> 00:02:16.540
+začni budovat tenhle mentální
+
+00:02:16.580 --> 00:02:19.120
+model. Programuju už věčnost a pořád
+
+00:02:19.180 --> 00:02:21.790
+si při psaní kódu představuju, že
+
+00:02:21.820 --> 00:02:23.680
+něco vkládám do krabice a že si to
+
+00:02:23.720 --> 00:02:26.340
+později zase vytáhnu. Když uvidíš
+
+00:02:26.400 --> 00:02:28.570
+klíčové slovo let, opravdu si řekni:
+
+00:02:28.690 --> 00:02:31.460
+„Dobře, to znamená, že vyrábím novou krabici.“
+
+00:02:33.520 --> 00:02:34.530
+Teď ještě pár slov
+
+00:02:34.580 --> 00:02:37.210
+ke jménům proměnných, tedy ke štítkům na
+
+00:02:37.260 --> 00:02:40.140
+těchhle krabicích. Máme pro ně několik
+
+00:02:40.180 --> 00:02:44.740
+pravidel. Za prvé, jména proměnných nesmí obsahovat
+
+00:02:44.780 --> 00:02:47.580
+mezery. Když chceš na štítek krabice
+
+00:02:47.700 --> 00:02:49.859
+napsat víc slov, natlačíme
+
+00:02:49.920 --> 00:02:51.900
+je k sobě a
+
+00:02:51.980 --> 00:02:55.180
+první písmeno každého slova změníme
+
+00:02:55.220 --> 00:02:57.520
+na velké. Tomuhle zápisu se říká camel
+
+00:02:57.680 --> 00:03:00.660
+case. Představ si velbloudí hrby, které vystrčí
+
+00:03:00.740 --> 00:03:02.540
+první písmeno každého dalšího slova nahoru,
+
+00:03:02.580 --> 00:03:05.260
+aby z něj bylo velké. Takže když
+
+00:03:05.340 --> 00:03:08.290
+chceš štítek, který znamená moje jméno, nenapíšeme
+
+00:03:08.320 --> 00:03:10.920
+dvě slova s mezerou, ale napíšeme
+
+00:03:10.960 --> 00:03:13.400
+jedno slovo s velkým N.
+
+00:03:15.200 --> 00:03:17.960
+Navíc každé jméno proměnné musí být jedinečné. Nemůžeš
+
+00:03:18.020 --> 00:03:20.180
+mít dvě krabice se stejným štítkem
+
+00:03:20.860 --> 00:03:23.180
+a proměnné taky nesmí mít stejné jméno
+
+00:03:23.240 --> 00:03:26.140
+jako funkce. Když na to zapomeneš, Jiki se
+
+00:03:26.180 --> 00:03:28.040
+zamotá a napíše ti chybovou zprávu.
+
+00:03:29.660 --> 00:03:31.210
+Dobře, podívejme se tedy, kde se nám
+
+00:03:31.280 --> 00:03:34.160
+může hodit proměnná. Řekněme, že
+
+00:03:34.200 --> 00:03:36.920
+kreslíme slunce na obloze. Víme,
+
+00:03:36.980 --> 00:03:39.490
+že na to můžeme použít funkci circle a
+
+00:03:39.580 --> 00:03:43.480
+předat jí čtyři vstupy: left, top, radius
+
+00:03:43.680 --> 00:03:47.000
+a color. Ale když kreslíme spoustu
+
+00:03:47.040 --> 00:03:49.160
+věcí a všechna ta čísla máme rozesetá
+
+00:03:49.180 --> 00:03:51.740
+po celém kódu, je opravdu těžké
+
+00:03:51.780 --> 00:03:55.020
+se v nich vyznat a něco z toho přečíst. Tak si radši
+
+00:03:55.280 --> 00:03:57.500
+vytvoříme proměnné pro
+
+00:03:57.600 --> 00:04:00.760
+left, top, radius a color a později se
+
+00:04:00.860 --> 00:04:04.560
+na ně budeme odkazovat. Naším cílem
+
+00:04:04.620 --> 00:04:06.380
+je, abychom mohli použít
+
+00:04:06.420 --> 00:04:11.200
+funkci circle a zadat jí hezká a čitelná jména
+
+00:04:11.220 --> 00:04:14.590
+krabic. Až Jiki ta jména uvidí, bude
+
+00:04:14.620 --> 00:04:16.480
+vědět, že má krabice sundat z police
+
+00:04:16.560 --> 00:04:20.459
+a použít to, co je v nich. Tak si
+
+00:04:20.519 --> 00:04:22.550
+pro ně vytvořme proměnné. Začneme
+
+00:04:22.550 --> 00:04:25.050
+levou pozicí slunce. Vytvoříme,
+
+00:04:25.580 --> 00:04:27.350
+ehm, použijeme klíčové slovo let, abychom
+
+00:04:27.350 --> 00:04:29.700
+Jikimu řekli, ať vytvoří novou krabici jménem
+
+00:04:29.740 --> 00:04:32.310
+leftPosition. Všimni si tam toho camel case
+
+00:04:32.500 --> 00:04:35.180
+s velkým P. A taky Jikimu
+
+00:04:35.260 --> 00:04:38.560
+řekneme, jaké číslo má do krabice dát. Ten
+
+00:04:38.580 --> 00:04:40.340
+ji postaví na polici a pak udělá
+
+00:04:40.420 --> 00:04:43.020
+totéž pro topPosition, radius
+
+00:04:43.180 --> 00:04:46.540
+a color. Kdykoli v
+
+00:04:46.620 --> 00:04:48.870
+kódu se teď na tyhle proměnné můžeme znovu odkázat
+
+00:04:49.000 --> 00:04:51.400
+a Jiki z nich vytáhne hodnoty a
+
+00:04:51.440 --> 00:04:53.530
+vloží je do stroje. Další skvělá
+
+00:04:53.640 --> 00:04:56.120
+věc na proměnných je, že kdykoli
+
+00:04:56.160 --> 00:04:58.960
+chceme něco nakreslit na stejné pozici
+
+00:04:59.000 --> 00:05:01.620
+jako slunce, můžeme znovu použít ty samé
+
+00:05:01.680 --> 00:05:04.980
+proměnné leftPosition a topPosition. Vezměme si
+
+00:05:05.000 --> 00:05:07.660
+jiný příklad. Představ si, že stavíš zeď
+
+00:05:07.700 --> 00:05:10.200
+z 30 cihel a chceš, aby všechny
+
+00:05:10.220 --> 00:05:11.840
+cihly měly stejnou šířku a
+
+00:05:11.880 --> 00:05:14.270
+stejnou výšku. Je mnohem lepší
+
+00:05:14.360 --> 00:05:17.100
+vytvořit si proměnné pro šířku a výšku
+
+00:05:17.280 --> 00:05:19.580
+na začátku kódu a pak
+
+00:05:19.660 --> 00:05:21.590
+se na ně odkazovat ve zbytku
+
+00:05:21.640 --> 00:05:23.900
+kódu. Protože když pak budeš chtít
+
+00:05:23.980 --> 00:05:25.960
+změnit šířku nebo výšku, stačí
+
+00:05:26.020 --> 00:05:28.260
+ji změnit na jednom místě a všechno
+
+00:05:28.380 --> 00:05:33.100
+ostatní se přizpůsobí. V dalších několika cvičeních
+
+00:05:33.260 --> 00:05:35.980
+budeš proměnné používat k psaní
+
+00:05:36.060 --> 00:05:38.840
+úhlednějšího a čitelnějšího kódu. A až si
+
+00:05:38.880 --> 00:05:41.910
+zvykneš vytvářet a používat proměnné, podíváme
+
+00:05:41.960 --> 00:05:44.280
+se na to, jak se proměnné můžou odkazovat na jiné
+
+00:05:44.320 --> 00:05:46.920
+proměnné, a teprve pak ukážou svou opravdovou sílu.
+
+00:05:47.620 --> 00:05:50.110
+Ale teď si jdi zatrénovat na těchhle cvičeních
+
+00:05:50.520 --> 00:05:51.880
+a brzy se tu zase uvidíme.

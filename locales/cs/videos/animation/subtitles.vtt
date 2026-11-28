@@ -1,0 +1,195 @@
+WEBVTT
+
+NOTE en_md5 e47167fc1482d0b37cf8c1318d2bbbbb
+
+00:00:00.100 --> 00:00:04.260
+Vítej zpátky. Dosud platilo, že když jsme kreslili
+
+00:00:04.300 --> 00:00:06.910
+pomocí cyklu repeat, každá nová věc,
+
+00:00:06.920 --> 00:00:10.310
+kterou jsme nakreslili, k obrázku něco přidala.
+
+00:00:10.340 --> 00:00:12.360
+Když nakreslíme novou cihlu do zdi,
+
+00:00:12.520 --> 00:00:15.840
+vyplní mezeru. Když nakreslíme 10
+
+00:00:15.900 --> 00:00:18.500
+kruhů, vidíme na obrazovce 10 kruhů.
+
+00:00:19.300 --> 00:00:22.220
+Je to jako malování. Jakmile jednou dáš barvu
+
+00:00:22.240 --> 00:00:24.580
+na zeď, nezmizí, když vedle
+
+00:00:24.640 --> 00:00:26.440
+namaluješ něco nového. Zůstane
+
+00:00:26.480 --> 00:00:30.320
+tam. Ale co když chceme, aby něco
+
+00:00:30.380 --> 00:00:33.980
+vypadalo, že se to hýbe? Znáš
+
+00:00:34.000 --> 00:00:36.150
+prolínací knížku? Byly hodně populární,
+
+00:00:36.160 --> 00:00:38.339
+když jsem byl malý, dnes už méně.
+
+00:00:38.380 --> 00:00:40.640
+Prolínací knížka je malá knížečka, kde je na každé
+
+00:00:40.680 --> 00:00:44.440
+stránce o kousek jiný obrázek. Když
+
+00:00:44.540 --> 00:00:47.640
+stránkami rychle listuješ, oči vidí,
+
+00:00:47.720 --> 00:00:51.170
+že se obrázky mění, a mozek má dojem, že se něco
+
+00:00:51.340 --> 00:00:54.020
+hýbe. Ve skutečnosti se nic nehýbe. Je to jen spousta
+
+00:00:54.060 --> 00:00:58.530
+trochu odlišných obrázků, jeden za druhým. A
+
+00:00:58.560 --> 00:01:02.400
+přesně tak funguje animace v kódu.
+
+00:01:02.589 --> 00:01:05.500
+Trik je pořád stejný. Než nakreslíme
+
+00:01:05.560 --> 00:01:08.920
+novou scénu, přetřeme celé
+
+00:01:08.960 --> 00:01:11.920
+plátno barvou pozadí, trochu jako když
+
+00:01:11.960 --> 00:01:14.400
+v prolínací knížce začneme na čisté stránce,
+
+00:01:15.320 --> 00:01:18.140
+a pak scénu nepatrně
+
+00:01:18.180 --> 00:01:21.740
+změníme, aby to vypadalo jako pohyb. Takže
+
+00:01:21.780 --> 00:01:24.040
+vezměme si známý kus kódu, kde
+
+00:01:24.080 --> 00:01:27.520
+kreslíme kruhy po obrazovce:
+
+00:01:27.560 --> 00:01:29.820
+nastavíme proměnnou position a máme
+
+00:01:29.840 --> 00:01:31.900
+blok repeat, ve kterém nakreslíme kruh
+
+00:01:31.940 --> 00:01:33.640
+a pak posuneme position o jedna doprava.
+
+00:01:34.680 --> 00:01:37.110
+Když ten blok repeat spustíme stokrát,
+
+00:01:37.500 --> 00:01:39.940
+uvidíme na obrazovce
+
+00:01:39.960 --> 00:01:43.320
+100 kruhů. A teď se podívejme, co se stane,
+
+00:01:43.340 --> 00:01:47.440
+když pokaždé přidáme jeden obyčejný obdélník
+
+00:01:47.500 --> 00:01:51.260
+před nakreslením kruhu. Místo stopy
+
+00:01:51.300 --> 00:01:54.210
+kruhů teď naše oči oklameme, takže vidí
+
+00:01:54.380 --> 00:01:57.440
+jediný kruh, který zdánlivě klouže
+
+00:01:57.520 --> 00:02:01.000
+po obrazovce. Pokaždé, když projdeme cyklem,
+
+00:02:01.020 --> 00:02:04.060
+namalujeme celé nové pozadí, přikryjeme
+
+00:02:04.260 --> 00:02:06.860
+všechno, co tam bylo předtím, a pak nakreslíme
+
+00:02:06.960 --> 00:02:11.120
+kruh na jeho nové místo. Každý
+
+00:02:11.200 --> 00:02:14.540
+průchod cyklem je jako nová
+
+00:02:14.600 --> 00:02:17.720
+stránka v prolínací knížce. A to
+
+00:02:17.740 --> 00:02:19.570
+nejdůležitější je, že kruh
+
+00:02:19.640 --> 00:02:22.390
+neposouváme. Kruh není objekt,
+
+00:02:22.400 --> 00:02:25.250
+který by se posouval. Je to jen kresba. Pokaždé,
+
+00:02:25.340 --> 00:02:27.220
+když projdeme cyklem, přemalujeme
+
+00:02:27.280 --> 00:02:29.350
+starou kresbu a uděláme úplně novou,
+
+00:02:29.980 --> 00:02:32.120
+o kousek doprava. Tvoje oko si to
+
+00:02:32.180 --> 00:02:35.280
+složí dohromady a vidí pohyb, ale ve skutečnosti je to
+
+00:02:35.360 --> 00:02:38.390
+jen spousta samostatných kreseb, jedna za druhou.
+
+00:02:40.080 --> 00:02:42.160
+V dalším cvičení tenhle nápad
+
+00:02:42.200 --> 00:02:45.420
+použiješ na západ slunce. Necháš
+
+00:02:45.460 --> 00:02:47.829
+slunce pohybovat, změníš jeho velikost
+
+00:02:47.880 --> 00:02:50.100
+i barvu. Pořád je to stejná technika. Nastav pár
+
+00:02:50.220 --> 00:02:53.900
+proměnných, namaluj čisté pozadí a nakresli všechno.
+
+00:02:53.940 --> 00:02:57.190
+Aktualizuj proměnné a pak to zopakuj. A
+
+00:02:57.240 --> 00:02:59.170
+pokud máš Premium, po dokončení cvičení
+
+00:02:59.170 --> 00:03:01.750
+Západ slunce si odemkneš i
+
+00:03:01.800 --> 00:03:05.860
+složitější projekt Rašící květina, kde se můžeš
+
+00:03:05.940 --> 00:03:08.180
+pořádně vyzkoušet, když to všechno
+
+00:03:08.220 --> 00:03:11.360
+dáš dohromady. Ten je fakt zábavný. Hodně
+
+00:03:11.400 --> 00:03:13.240
+štěstí a brzy na viděnou tady.

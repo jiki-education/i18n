@@ -1,0 +1,339 @@
+WEBVTT
+
+NOTE en_md5 d4b8c72f7a92dfb1d6fb4eb412fdc752
+
+00:00:00.400 --> 00:00:03.469
+Vítej zpátky. Zatím jsme si ukázali dva cykly,
+
+00:00:03.780 --> 00:00:06.580
+cyklus repeat a cyklus for-of.
+
+00:00:06.620 --> 00:00:08.109
+V téhle lekci se podíváme na
+
+00:00:08.200 --> 00:00:10.940
+další dva cykly a dvě užitečné techniky
+
+00:00:11.000 --> 00:00:14.140
+pro práci s cykly. Možná si pamatuješ, že jsem
+
+00:00:14.200 --> 00:00:15.980
+hned na začátku zmínil, že cyklus repeat
+
+00:00:16.020 --> 00:00:18.690
+v JavaScriptu vlastně vůbec neexistuje. Je to jen něco,
+
+00:00:18.860 --> 00:00:20.340
+co jsem přidal, aby ti byl život
+
+00:00:20.380 --> 00:00:23.190
+ze začátku o něco snazší. Tak co se
+
+00:00:23.200 --> 00:00:25.580
+používá místo něj? Používáme
+
+00:00:25.660 --> 00:00:28.150
+normální cyklus for, a ten vypadá takhle.
+
+00:00:29.380 --> 00:00:30.920
+Snad chápeš, proč z toho mohl
+
+00:00:30.940 --> 00:00:32.940
+být první den trochu strach.
+
+00:00:32.960 --> 00:00:35.120
+Ale teď už máš všechny
+
+00:00:35.140 --> 00:00:37.280
+znalosti, které k tomu potřebuješ.
+
+00:00:37.360 --> 00:00:40.340
+Pojďme si to rozebrat. Cyklus for
+
+00:00:40.360 --> 00:00:44.620
+má tři části: počáteční hodnotu, podmínku a
+
+00:00:44.640 --> 00:00:49.769
+zvýšení. Počáteční hodnota, ta část let i rovná se
+
+00:00:49.840 --> 00:00:52.220
+nula, se provede na začátku
+
+00:00:52.260 --> 00:00:54.920
+celého cyklu. Provede se jen jednou
+
+00:00:54.980 --> 00:00:58.240
+a tady vytvoří krabici s názvem i
+
+00:00:58.340 --> 00:01:02.520
+nastavenou na nulu. Další část, podmínka,
+
+00:01:03.240 --> 00:01:08.600
+se provede před každým průchodem cyklem. Pokud
+
+00:01:08.640 --> 00:01:11.100
+podmínka platí, cyklus
+
+00:01:11.110 --> 00:01:15.580
+znovu spustíme. Pokud ne, nespustíme. A
+
+00:01:15.660 --> 00:01:18.580
+nakonec je tu zvýšení, tedy i plus plus.
+
+00:01:19.400 --> 00:01:21.420
+i plus plus znamená totéž
+
+00:01:21.460 --> 00:01:24.420
+jako i rovná se i plus jedna. Je to jen
+
+00:01:24.460 --> 00:01:26.880
+zkratka, způsob, jak i pokaždé zvýšit
+
+00:01:26.940 --> 00:01:31.200
+o jedna. V tomhle příkladu tedy
+
+00:01:31.280 --> 00:01:34.200
+nastavíme i na nulu. Zkontrolujeme, jestli je i
+
+00:01:34.240 --> 00:01:36.300
+menší než dvě, což je,
+
+00:01:36.380 --> 00:01:38.360
+a tak cyklus spustíme. A pak na
+
+00:01:38.400 --> 00:01:41.640
+konci zvýšíme i o jedna, takže
+
+00:01:42.060 --> 00:01:44.380
+z i je jedna. Nula plus jedna je jedna.
+
+00:01:45.500 --> 00:01:47.400
+A jdeme znovu. Zkontrolujeme, jestli je
+
+00:01:47.580 --> 00:01:50.780
+jedna menší než dvě. Je, takže
+
+00:01:50.800 --> 00:01:52.580
+cyklus spustíme. A pak na
+
+00:01:52.620 --> 00:01:55.140
+konci znovu zvýšíme i. Teď je to
+
+00:01:55.240 --> 00:01:58.300
+dvě, jedna plus jedna jsou dvě. A pak
+
+00:01:58.340 --> 00:02:00.440
+jdeme potřetí. Tentokrát
+
+00:02:00.480 --> 00:02:02.970
+zkontrolujeme, jestli je dvě menší než dvě,
+
+00:02:02.980 --> 00:02:05.680
+a není, takže cyklus nespustíme
+
+00:02:05.780 --> 00:02:07.140
+a vlastně už je cyklus u konce.
+
+00:02:07.540 --> 00:02:10.539
+Prostě pokračujeme kódem, který je níž.
+
+00:02:10.640 --> 00:02:13.360
+Cyklus se tedy provedl dvakrát, a
+
+00:02:13.400 --> 00:02:16.100
+to se hodí vědět. Když
+
+00:02:16.140 --> 00:02:18.320
+začneme na nule a máme
+
+00:02:18.360 --> 00:02:21.460
+podmínku menší než, tak číslo, které tam
+
+00:02:21.520 --> 00:02:23.780
+dáme, v tomhle případě dvě, určuje,
+
+00:02:23.840 --> 00:02:26.530
+kolikrát se cyklus provede. Takže je to
+
+00:02:26.580 --> 00:02:28.900
+totéž, jako napsat repeat two.
+
+00:02:30.440 --> 00:02:33.020
+Není to těžké, ale je to mnohem
+
+00:02:33.060 --> 00:02:38.120
+komplikovanější než prostě napsat repeat two. Další
+
+00:02:38.180 --> 00:02:40.380
+cyklus, se kterým se seznámíme, je while (dokud).
+
+00:02:41.420 --> 00:02:45.800
+Ten říká: „Dokud platí nějaká podmínka, opakuj cyklus.“
+
+00:02:45.840 --> 00:02:47.190
+Můžeme mít třeba pravidlo,
+
+00:02:47.190 --> 00:02:49.710
+že v Space Invaders můžeš vystřelit
+
+00:02:49.740 --> 00:02:52.130
+jen pětkrát. Pak bychom tady měli cyklus,
+
+00:02:52.160 --> 00:02:54.170
+který říká: no, dokud je počet výstřelů menší
+
+00:02:54.200 --> 00:02:56.940
+než pět, opakuj cyklus, ve kterém si hráč
+
+00:02:56.960 --> 00:03:00.340
+může hrát. Pokaždé, když někdo vystřelí,
+
+00:03:00.680 --> 00:03:04.000
+zvýšíme numShots o jedna, až se nakonec
+
+00:03:04.480 --> 00:03:06.040
+dostaneme na pět a cyklus skončí.
+
+00:03:07.100 --> 00:03:08.880
+Jedna z potíží s cykly while je, že
+
+00:03:08.920 --> 00:03:11.440
+je docela snadné mít v kódu chybu, kvůli které
+
+00:03:11.480 --> 00:03:14.040
+cyklus nikdy neskončí. Říká se jim
+
+00:03:14.120 --> 00:03:15.890
+nekonečné cykly a patří
+
+00:03:15.940 --> 00:03:20.010
+k nejčastějším chybám v programech. Když se počítač zpomalí,
+
+00:03:20.020 --> 00:03:23.020
+roztočí se ventilátory, všechno začne hučet,
+
+00:03:23.060 --> 00:03:25.860
+často je to proto, že někdo nechal v kódu
+
+00:03:25.880 --> 00:03:29.380
+nekonečný cyklus, který nikdy neskončí. Dobře, ještě dvě
+
+00:03:29.460 --> 00:03:32.280
+klíčová slova v tomhle bleskovém videu. Prvním
+
+00:03:32.320 --> 00:03:35.300
+je klíčové slovo break. Můžeš ho použít
+
+00:03:35.320 --> 00:03:37.680
+kdekoli v těle jakéhokoli cyklu.
+
+00:03:38.760 --> 00:03:40.720
+Část mezi složenými závorkami, to je
+
+00:03:40.780 --> 00:03:43.840
+tělo cyklu. A když ho tam Jiki uvidí,
+
+00:03:43.880 --> 00:03:46.100
+okamžitě z cyklu vyskočí a přejde
+
+00:03:46.160 --> 00:03:48.780
+na kód, který je pod cyklem. Takže
+
+00:03:48.880 --> 00:03:50.600
+když máme zadání, podle kterého se má
+
+00:03:50.660 --> 00:03:53.280
+cyklus spustit padesátkrát, ale chceme skončit,
+
+00:03:53.420 --> 00:03:55.960
+když uživatel vystřelí pětkrát, můžeme
+
+00:03:56.000 --> 00:03:58.140
+nahoře mít cyklus for, který
+
+00:03:58.200 --> 00:04:00.940
+říká: od i rovná se nula až po menší než
+
+00:04:01.120 --> 00:04:03.300
+padesát. Uprostřed cyklu ale pak můžeme mít
+
+00:04:03.340 --> 00:04:04.720
+podmínku, která říká:
+
+00:04:04.880 --> 00:04:07.720
+pokud je numShots větší nebo rovno
+
+00:04:07.780 --> 00:04:12.520
+pěti, tak break, ukonči cyklus. Někdy
+
+00:04:12.560 --> 00:04:14.880
+ale chceme místo toho přeskočit
+
+00:04:14.890 --> 00:04:18.600
+konkrétní průchod cyklem. Představ si, že
+
+00:04:18.680 --> 00:04:20.780
+chceme pracovat jen s lichými čísly.
+
+00:04:21.600 --> 00:04:22.930
+Chceme umět říct: když je
+
+00:04:23.020 --> 00:04:25.780
+i liché, tentokrát se cyklus
+
+00:04:25.840 --> 00:04:28.380
+neprovede. Ale nechceme z cyklu úplně
+
+00:04:28.420 --> 00:04:30.280
+vyskočit. Chceme přeskočit jen
+
+00:04:30.320 --> 00:04:32.670
+tenhle jediný průchod a pak se podívat
+
+00:04:32.720 --> 00:04:35.600
+na další. A právě na to máme další
+
+00:04:35.640 --> 00:04:40.380
+klíčové slovo: continue. Když Jiki uvidí continue,
+
+00:04:40.420 --> 00:04:42.180
+prostě skočí zpátky na začátek
+
+00:04:42.220 --> 00:04:44.820
+cyklu a jde na další průchod. Takže v
+
+00:04:44.860 --> 00:04:47.200
+cyklu for-of, když uvidí continue,
+
+00:04:47.260 --> 00:04:48.580
+přesune se na další položku
+
+00:04:48.640 --> 00:04:51.780
+v poli. V cyklu for narazí na
+
+00:04:51.840 --> 00:04:54.400
+zvýšení v i plus plus a pak
+
+00:04:54.480 --> 00:04:57.980
+začne další průchod. Takže máme cykly for,
+
+00:04:58.060 --> 00:05:00.800
+cykly while, break a continue. V tomhle videu
+
+00:05:00.840 --> 00:05:02.440
+bylo hodně informací, ale můžeš se k němu
+
+00:05:02.500 --> 00:05:04.550
+kdykoli vrátit
+
+00:05:04.580 --> 00:05:07.080
+a ke každému tématu najdeš i stránku v Knihovně pojmů.
+
+00:05:07.800 --> 00:05:09.800
+Zkus to všechno použít v praxi
+
+00:05:09.820 --> 00:05:12.220
+v dalších pár cvičeních. Hodně štěstí, užij si to
+
+00:05:12.680 --> 00:05:14.060
+a brzy se tu zase uvidíme.

@@ -1,0 +1,207 @@
+WEBVTT
+
+NOTE en_md5 d39fabecd86df2df0d2b749f6d2241ba
+
+00:00:00.260 --> 00:00:02.070
+Vítej zpátky. Doufám, že tě bavila
+
+00:00:02.120 --> 00:00:04.900
+ta smršť cvičení. Děláš fantastické
+
+00:00:04.940 --> 00:00:07.970
+pokroky. Výborně. Tohle video bude
+
+00:00:08.000 --> 00:00:10.740
+krátké. Už víš, co jsou řetězce.
+
+00:00:10.940 --> 00:00:12.800
+Jsou to papírky s textem.
+
+00:00:12.840 --> 00:00:15.440
+Používáš je v kurzu celou dobu.
+
+00:00:15.520 --> 00:00:18.960
+Dosud ale šlo vždy o řetězec
+
+00:00:19.100 --> 00:00:22.000
+napsaný přímo v kódu. Co se stane,
+
+00:00:22.040 --> 00:00:24.620
+když chceš sestavit řetězec
+
+00:00:24.660 --> 00:00:28.500
+z proměnných nebo na základě podmínky? Jak
+
+00:00:28.560 --> 00:00:31.200
+na to? No, jsou na to dva způsoby,
+
+00:00:31.300 --> 00:00:34.520
+které ti ukážu. Prvnímu z nich
+
+00:00:34.640 --> 00:00:38.370
+se říká spojování řetězců (anglicky string concatenation).
+
+00:00:38.460 --> 00:00:41.600
+Je to učeně znějící a trochu matoucí název
+
+00:00:41.640 --> 00:00:46.120
+pro to, když k sobě přidáš dva řetězce. Představ si, že máš dvě slova, „hello“ a
+
+00:00:46.160 --> 00:00:48.420
+„world“, a chceš vytvořit řetězec,
+
+00:00:48.440 --> 00:00:51.730
+který obsahuje „hello world“. Můžeš prostě napsat
+
+00:00:51.940 --> 00:00:54.460
+„hello world“ jako jeden řetězec. Ale stejně tak
+
+00:00:54.540 --> 00:00:59.570
+můžeš napsat „hello“ plus mezera „world“
+
+00:00:59.600 --> 00:01:03.260
+a dostaneš ten samý řetězec. V tomhle případě
+
+00:01:03.340 --> 00:01:05.340
+to samozřejmě moc užitečné není.
+
+00:01:05.940 --> 00:01:08.180
+Ale co kdybychom měli proměnnou
+
+00:01:08.240 --> 00:01:10.420
+se jménem nějakého člověka a chtěli ho
+
+00:01:10.460 --> 00:01:12.780
+pozdravit? Představ si tedy, že máme
+
+00:01:12.820 --> 00:01:16.020
+proměnnou name (jméno), která někdy obsahuje jméno Jeremy
+
+00:01:16.060 --> 00:01:18.860
+a jindy jméno Jiki. Chceme pomocí té proměnné
+
+00:01:18.920 --> 00:01:22.280
+říct „hello Jeremy“, nebo „hello Jiki“.
+
+00:01:23.380 --> 00:01:25.860
+No a tohle zvládneme právě pomocí spojování
+
+00:01:25.920 --> 00:01:30.600
+řetězců, když napíšeme „hello“ plus name.
+
+00:01:30.620 --> 00:01:33.480
+Dostaneme buď „hello Jeremy“, nebo „hello
+
+00:01:33.620 --> 00:01:37.320
+Jiki“, nebo pozdrav pro kohokoli dalšího, podle toho,
+
+00:01:37.360 --> 00:01:41.000
+co je v krabici name. Totéž můžeme udělat
+
+00:01:41.040 --> 00:01:44.220
+i pomocí takzvaných šablonových literálů
+
+00:01:44.280 --> 00:01:48.790
+(anglicky template literals). To je další zbytečně učený a matoucí název, který
+
+00:01:48.840 --> 00:01:53.920
+znamená vkládání řetězců do jiných řetězců. Takže místo toho,
+
+00:01:53.960 --> 00:01:56.950
+abychom řetězce spojovali dohromady, můžeme mít
+
+00:01:57.120 --> 00:02:00.830
+řetězec nebo šablonu, která má uvnitř místa
+
+00:02:00.900 --> 00:02:04.020
+pro další řetězce. K tomu použijeme
+
+00:02:04.040 --> 00:02:09.800
+místo uvozovek obrácené apostrofy (anglicky backticks). Obrácené apostrofy vypadají
+
+00:02:09.880 --> 00:02:12.420
+jako obrácené čárky, jak už název napovídá,
+
+00:02:12.460 --> 00:02:15.080
+ale možná je ještě neznáš, takže
+
+00:02:15.120 --> 00:02:17.100
+budeš muset najít správnou klávesu
+
+00:02:17.140 --> 00:02:20.730
+na klávesnici. Pomocí nich vytvoříme
+
+00:02:20.800 --> 00:02:24.150
+šablonu, která může obsahovat další řetězce. A když
+
+00:02:24.220 --> 00:02:27.220
+do šablony chceme vložit řetězec,
+
+00:02:27.300 --> 00:02:30.540
+použijeme další podivnou syntaxi, a to dolar a složené závorky.
+
+00:02:30.580 --> 00:02:33.160
+Takže stejnou věc, jakou jsme právě viděli,
+
+00:02:33.180 --> 00:02:36.200
+tedy „hello“ plus name, můžeme
+
+00:02:36.420 --> 00:02:40.700
+napsat takhle: obrácený apostrof, hello, dolar,
+
+00:02:40.860 --> 00:02:45.180
+složená závorka, name, složená závorka, obrácený apostrof. Vypadá to
+
+00:02:45.220 --> 00:02:46.560
+mnohem líp, než to zní, když to říkám.
+
+00:02:47.800 --> 00:02:50.520
+A dělá to přesně to samé,
+
+00:02:50.580 --> 00:02:53.320
+jako když řetězce spojujeme dohromady. Ale když máš
+
+00:02:53.390 --> 00:02:56.120
+víc řetězců, které je potřeba poskládat na jedno
+
+00:02:56.160 --> 00:02:58.320
+místo, může to být mnohem efektivnější.
+
+00:02:59.160 --> 00:03:00.049
+Chvíli ti potrvá,
+
+00:03:00.100 --> 00:03:02.380
+než si na tuhle konkrétní syntaxi zvykneš,
+
+00:03:02.900 --> 00:03:05.420
+ale nic tak složitého na ní vlastně není.
+
+00:03:07.000 --> 00:03:09.140
+Teď tě čekají dvě cvičení, na kterých
+
+00:03:09.180 --> 00:03:11.780
+si to procvičíš. První používá stejný
+
+00:03:11.840 --> 00:03:14.420
+vzor „hello name“, který jsme právě viděli. Můžeš
+
+00:03:14.460 --> 00:03:17.060
+ho vyřešit buď spojováním řetězců, nebo šablonami,
+
+00:03:18.100 --> 00:03:20.640
+a obojí ti pro připomenutí dám
+
+00:03:20.680 --> 00:03:23.880
+do zadání. Druhé cvičení je klasická
+
+00:03:24.100 --> 00:03:27.120
+otázka z pracovního pohovoru. Když se to naučíš,
+
+00:03:27.200 --> 00:03:29.760
+bude se ti to hodit u každého budoucího pohovoru.
+
+00:03:30.620 --> 00:03:31.980
+Hodně štěstí a brzy
+
+00:03:32.040 --> 00:03:32.380
+na viděnou tady.

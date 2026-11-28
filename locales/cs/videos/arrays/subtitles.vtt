@@ -1,0 +1,297 @@
+WEBVTT
+
+NOTE en_md5 9d89d6259cdafb0e4850d658df9bd781
+
+00:00:00.140 --> 00:00:02.440
+Vítej zpátky. V kurzu teď přichází
+
+00:00:02.520 --> 00:00:05.280
+docela důležitý milník. Zatím pracuješ
+
+00:00:05.440 --> 00:00:08.060
+s čísly, řetězci a Booleany, což je jen
+
+00:00:08.120 --> 00:00:10.500
+vznešenější název pro pravdu a nepravdu. Tomuhle
+
+00:00:10.540 --> 00:00:13.350
+říkáme datové typy. V tomhle videu ale
+
+00:00:13.400 --> 00:00:16.260
+přidáme první složený datový
+
+00:00:16.340 --> 00:00:20.080
+typ. Je to datový typ, který v sobě může držet
+
+00:00:20.180 --> 00:00:23.300
+víc věcí, ne jen jednu,
+
+00:00:23.380 --> 00:00:26.780
+a tenhle složený datový typ se jmenuje pole.
+
+00:00:28.220 --> 00:00:30.280
+Když teď uslyšíš slovo pole,
+
+00:00:30.320 --> 00:00:33.060
+představ si opravdový řetěz,
+
+00:00:33.440 --> 00:00:36.800
+na kterém visí pohromadě spousta věcí. Viset
+
+00:00:36.820 --> 00:00:39.520
+na něm může cokoli: řetězce, čísla, Booleany,
+
+00:00:40.100 --> 00:00:42.360
+dokonce i jiná pole, dokonce i věci, které jsme
+
+00:00:42.440 --> 00:00:44.280
+se ještě neučili. Ale tím se
+
+00:00:44.320 --> 00:00:47.440
+teď netrapme. Všechno na tom řetězu jde
+
+00:00:47.500 --> 00:00:50.320
+popořadě, v tom pořadí, v jakém je to na řetěz navěšené.
+
+00:00:51.180 --> 00:00:54.860
+Takže pole obsahuje spoustu věcí, ale
+
+00:00:54.920 --> 00:00:58.800
+pořád je to jeden pevný prvek, jedna pevná věc,
+
+00:00:58.840 --> 00:01:01.440
+jedno pole s hromadou prvků uvnitř.
+
+00:01:03.320 --> 00:01:06.090
+Jiki může tohle pole, tenhle řetěz, vzít
+
+00:01:06.160 --> 00:01:08.060
+a dát ho do krabice, stejně jako
+
+00:01:08.120 --> 00:01:09.300
+umí dát do krabice řetězec
+
+00:01:09.320 --> 00:01:11.580
+nebo číslo. Může ho vhodit
+
+00:01:11.600 --> 00:01:13.340
+do vstupní štěrbiny stroje.
+
+00:01:13.900 --> 00:01:15.320
+Může ho vytáhnout z výdejního
+
+00:01:15.330 --> 00:01:18.860
+otvoru. To pole je jedna věc a Jiki
+
+00:01:18.900 --> 00:01:20.800
+s ním pracuje přesně stejně
+
+00:01:21.280 --> 00:01:23.840
+jako s řetězci, čísly a vším ostatním, co jsme
+
+00:01:23.880 --> 00:01:27.920
+zatím viděli. V kódu vypadá pole
+
+00:01:28.020 --> 00:01:30.240
+taky trochu jako řetěz.
+
+00:01:30.300 --> 00:01:32.420
+Na každém konci má hranatou závorku
+
+00:01:32.880 --> 00:01:34.770
+a mezi nimi spoustu položek navěšených
+
+00:01:34.800 --> 00:01:38.420
+na řetěz, oddělených čárkami. Tak třeba kdybychom
+
+00:01:38.440 --> 00:01:40.590
+chtěli vytvořit pole
+
+00:01:40.600 --> 00:01:42.480
+se jmény některých našich mentorů,
+
+00:01:43.100 --> 00:01:46.440
+dali bychom dohromady krabici s názvem mentors
+
+00:01:46.460 --> 00:01:49.260
+a ten řetěz bychom do ní vložili.
+
+00:01:49.280 --> 00:01:52.900
+Napsali bychom let mentors =, úplně stejně
+
+00:01:53.140 --> 00:01:55.300
+jako u jakékoli jiné krabice, a pak
+
+00:01:55.320 --> 00:01:57.860
+by přišla otevírací hranatá závorka,
+
+00:01:57.920 --> 00:02:00.480
+spousta prvků, jejich jména oddělená čárkami,
+
+00:02:00.500 --> 00:02:02.700
+a nakonec zavírací hranatá závorka. Když to Jiki
+
+00:02:02.760 --> 00:02:04.730
+uvidí, dojde si pro čtyři
+
+00:02:04.820 --> 00:02:07.760
+papírky, jeden pro každé jméno, vezme
+
+00:02:07.840 --> 00:02:10.650
+nový řetěz, navlékne je na něj
+
+00:02:10.680 --> 00:02:12.800
+a ten řetěz pak dá do krabice
+
+00:02:12.860 --> 00:02:16.580
+mentors. Do pole můžeš dát cokoli: řetězce,
+
+00:02:16.660 --> 00:02:19.820
+čísla, Booleany, klidně i mix všeho možného.
+
+00:02:19.860 --> 00:02:22.900
+Tohle všechno jsou příklady naprosto platných polí.
+
+00:02:24.800 --> 00:02:27.320
+Prázdné pole taky vytvořit můžeš. Je to
+
+00:02:27.380 --> 00:02:30.080
+prostě řetěz, na kterém nic není. Pořád
+
+00:02:30.140 --> 00:02:31.760
+je to opravdová věc. Pořád má oba
+
+00:02:31.820 --> 00:02:33.800
+své konce. Pořád je to řetěz. Jen
+
+00:02:33.860 --> 00:02:36.160
+na něm nejsou žádné položky. Ale
+
+00:02:36.200 --> 00:02:38.400
+i takové prázdné pole můžeš dát
+
+00:02:38.420 --> 00:02:40.260
+do krabice, zase ho vytáhnout
+
+00:02:40.280 --> 00:02:44.120
+a použít později. Dobře, takže pole
+
+00:02:44.160 --> 00:02:46.850
+vytvoříš pomocí hranatých závorek. Ale jak
+
+00:02:46.860 --> 00:02:48.820
+je vlastně používáme? Jak zjistíme,
+
+00:02:48.880 --> 00:02:50.910
+co je uvnitř, a jak dostaneme věci
+
+00:02:50.980 --> 00:02:53.829
+ven? Úplně stejně, jako když jsme
+
+00:02:53.860 --> 00:02:55.410
+chtěli dostat písmena
+
+00:02:55.440 --> 00:02:58.040
+z řetězce. Použijeme hranaté závorky
+
+00:02:58.100 --> 00:03:00.980
+s číslem uvnitř. Vraťme se
+
+00:03:01.020 --> 00:03:03.020
+k našemu poli mentorů. Když chceme
+
+00:03:03.060 --> 00:03:05.560
+dostat ven prvního z nich, napíšeme mentors,
+
+00:03:05.800 --> 00:03:08.720
+hranatá závorka, nula. Pamatuj, že
+
+00:03:08.880 --> 00:03:13.280
+v JavaScriptu počítáme od nuly. A pole můžeme
+
+00:03:13.290 --> 00:03:15.190
+procházet úplně stejně,
+
+00:03:15.220 --> 00:03:18.460
+jako jsme dřív procházeli řetězce, pomocí for-of.
+
+00:03:19.400 --> 00:03:21.580
+Pole fungují přesně stejně. Jediný
+
+00:03:21.680 --> 00:03:23.980
+rozdíl je, že tentokrát nedostaneme
+
+00:03:24.040 --> 00:03:26.720
+písmeno, ale to, co je na tom místě
+
+00:03:26.780 --> 00:03:28.900
+v poli. V našem příkladu
+
+00:03:28.940 --> 00:03:31.620
+jméno mentora. Takže když poprvé
+
+00:03:31.680 --> 00:03:34.280
+někomu děkujeme, děkujeme DJ. Podruhé
+
+00:03:34.320 --> 00:03:38.400
+děkujeme Becky, a tak dál. Vlastnost length
+
+00:03:38.460 --> 00:03:41.500
+můžeme použít i na polích, stejně
+
+00:03:41.560 --> 00:03:43.940
+jako jsme se ji naučili u řetězců. Když
+
+00:03:43.980 --> 00:03:45.980
+máme v krabici mentors pole
+
+00:03:46.100 --> 00:03:50.040
+se čtyřmi řetězci a napíšeme mentors.length, vrátí to čtyři.
+
+00:03:50.980 --> 00:03:53.500
+A úplně stejně můžeme
+
+00:03:53.520 --> 00:03:56.180
+na polích použít i includes. Když napíšeme mentors.includes,
+
+00:03:56.540 --> 00:03:59.880
+v závorce DJ, vrátí to true. Ale když
+
+00:03:59.960 --> 00:04:03.600
+napíšeme mentors.includes, v závorce Frank, vrátí to false.
+
+00:04:05.080 --> 00:04:07.360
+Všechno funguje přesně stejně jako u řetězců.
+
+00:04:07.420 --> 00:04:09.640
+Jen tentokrát pracujeme s prvky
+
+00:04:09.660 --> 00:04:12.160
+pole, ne s písmeny řetězce.
+
+00:04:14.140 --> 00:04:17.160
+V dalších dvou cvičeních si tyhle
+
+00:04:17.200 --> 00:04:19.540
+různé techniky vyzkoušíš. Budeš muset
+
+00:04:19.560 --> 00:04:21.130
+popřemýšlet, jestli potřebuješ dostat
+
+00:04:21.300 --> 00:04:23.680
+z pole jen jeden prvek pomocí
+
+00:04:23.720 --> 00:04:26.220
+hranatých závorek, nebo jestli chceš
+
+00:04:26.280 --> 00:04:28.820
+projít v cyklu všechny prvky a každý postupně
+
+00:04:28.880 --> 00:04:31.860
+zkontrolovat nebo s ním něco udělat. Jako vždy, když
+
+00:04:31.920 --> 00:04:34.040
+se zasekneš, mrkni na nápovědy. Za chvíli
+
+00:04:34.080 --> 00:04:34.860
+se tu zase uvidíme.

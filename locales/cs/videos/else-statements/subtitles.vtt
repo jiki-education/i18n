@@ -1,0 +1,246 @@
+WEBVTT
+
+NOTE en_md5 8f7393dfe843d0e2ba5227cef441168a
+
+00:00:00.140 --> 00:00:02.860
+Tak, vítej zpátky. Příkazy if ti už pomáhají
+
+00:00:03.240 --> 00:00:05.920
+ověřovat podmínky a spustit kód jen tehdy,
+
+00:00:05.960 --> 00:00:08.800
+když něco platí. Teď se pojďme podívat
+
+00:00:09.080 --> 00:00:13.500
+na if a jeho komplice: else. S příkazem
+
+00:00:13.560 --> 00:00:16.100
+if Jiki spustí blok kódu, když
+
+00:00:16.140 --> 00:00:19.310
+podmínka platí, a když neplatí, ten
+
+00:00:19.340 --> 00:00:22.210
+blok přeskočí. Ale co když
+
+00:00:22.240 --> 00:00:24.060
+chceš, aby Jiki udělal jednu věc,
+
+00:00:24.100 --> 00:00:26.740
+když podmínka platí, a jinou
+
+00:00:26.750 --> 00:00:30.300
+věc, když neplatí? Přesně k tomu
+
+00:00:30.340 --> 00:00:33.180
+slouží else. Větev else můžeme napsat
+
+00:00:33.200 --> 00:00:36.440
+za zavírací složenou závorku if a Jiki ji
+
+00:00:36.480 --> 00:00:39.230
+spustí, když podmínka v if neplatí.
+
+00:00:40.060 --> 00:00:42.370
+Když se vrátíme k příkladu s vyhazovačem v klubu,
+
+00:00:42.930 --> 00:00:44.840
+máme teď na výběr buď otevřít
+
+00:00:44.860 --> 00:00:48.670
+dveře, nebo dotyčného poslat pryč, což je
+
+00:00:48.680 --> 00:00:51.440
+nejspíš lepší než ho úplně ignorovat, jako jsme
+
+00:00:51.480 --> 00:00:54.560
+to dělali předtím. Představ si to jako
+
+00:00:54.580 --> 00:00:56.780
+rozcestí. Jiki dojde na rozcestí,
+
+00:00:57.000 --> 00:00:58.820
+ověří podmínku, a pak se může
+
+00:00:58.860 --> 00:01:01.020
+vydat jednou cestou, pokud platí, nebo
+
+00:01:01.060 --> 00:01:03.000
+se může vydat druhou, pokud neplatí.
+
+00:01:03.760 --> 00:01:07.050
+Nikdy ale nejde oběma cestami. Ale co
+
+00:01:07.100 --> 00:01:10.730
+když máš víc než dvě možnosti? Představ si,
+
+00:01:10.780 --> 00:01:14.340
+že náš vyhazovač prodává vstupenky. Pod třináct let
+
+00:01:14.360 --> 00:01:17.460
+dostaneš dětskou vstupenku. Mezi třinácti a dvaceti
+
+00:01:17.520 --> 00:01:19.820
+vstupenku pro teenagery. Od dvaceti výš je to
+
+00:01:19.860 --> 00:01:21.920
+vstupenka pro dospělé. Takže teď máš tři různé
+
+00:01:22.000 --> 00:01:25.700
+výsledky. Proto můžeme za else přidat
+
+00:01:25.760 --> 00:01:28.640
+další příkaz if. Můžeme tedy
+
+00:01:28.680 --> 00:01:32.420
+říct: „Když platí tohle, udělej tohle. Když neplatí
+
+00:01:32.560 --> 00:01:36.160
+a platí tamto, udělej tamto. Jinak udělej tuhle další věc.“
+
+00:01:37.040 --> 00:01:39.120
+V našem příkladu tedy Jiki uvidí
+
+00:01:39.280 --> 00:01:43.120
+if a ověří první podmínku. Je šestnáct
+
+00:01:43.460 --> 00:01:47.380
+menší než třináct? Ne. Takže přejde
+
+00:01:47.420 --> 00:01:51.000
+k else if. Je šestnáct menší než
+
+00:01:51.040 --> 00:01:55.800
+dvacet? Ano, to platí. Spustí tedy ten
+
+00:01:55.820 --> 00:01:58.960
+blok a vydá vstupenku pro teenagery. Ale
+
+00:01:59.000 --> 00:02:02.340
+tím skončí. Nic dalšího nekontroluje.
+
+00:02:03.020 --> 00:02:05.000
+Na poslední else se
+
+00:02:05.080 --> 00:02:08.600
+vůbec nepodívá. Jakmile Jiki najde podmínku, která platí,
+
+00:02:09.080 --> 00:02:11.480
+spustí ten blok a všechno ostatní
+
+00:02:11.540 --> 00:02:14.980
+pod ním přeskočí. Tohle je to klíčové,
+
+00:02:15.000 --> 00:02:18.380
+co je potřeba pochopit. Vždy se provede jen jeden blok. Jiki
+
+00:02:18.390 --> 00:02:20.980
+prochází tenhle řetěz, najde první podmínku,
+
+00:02:21.020 --> 00:02:24.400
+která platí, spustí její blok a jde dál. Teď
+
+00:02:24.420 --> 00:02:25.980
+je tu jedna věc, kterou je potřeba
+
+00:02:26.020 --> 00:02:29.020
+opravdu pochopit, protože na tom se lidé často zaseknou. Je tu
+
+00:02:29.220 --> 00:02:33.800
+nenápadný, ale velmi důležitý rozdíl mezi napsáním dvou
+
+00:02:33.960 --> 00:02:39.120
+samostatných příkazů if a použitím else if.
+
+00:02:39.180 --> 00:02:41.390
+Představ si, že vytváříme program, který udělí buď
+
+00:02:41.440 --> 00:02:44.989
+základní cenu, nebo bonusovou cenu, podle
+
+00:02:45.020 --> 00:02:48.660
+skóre hráče. Podívej se na tyhle dvě možnosti.
+
+00:02:49.660 --> 00:02:53.360
+Jedna používá else a druhá... else, pardon.
+
+00:02:53.460 --> 00:02:55.800
+Jedna používá else if a druhá používá
+
+00:02:55.880 --> 00:03:00.240
+dva příkazy if. Co se bude dít jinak? Zastav se
+
+00:03:00.280 --> 00:03:02.140
+na chvíli a zamysli se nad tím. Klidně si zastav
+
+00:03:02.180 --> 00:03:06.570
+video. V prvním případě, s
+
+00:03:06.600 --> 00:03:10.340
+else if, zkontrolujeme vysoké skóre
+
+00:03:10.400 --> 00:03:12.860
+a dáme cenu, a pak už
+
+00:03:12.920 --> 00:03:15.720
+else if nespustíme. Takže kdo
+
+00:03:15.760 --> 00:03:18.120
+má skóre přes sto, dostane
+
+00:03:18.160 --> 00:03:21.850
+jen bonusovou cenu. Ale ve druhém
+
+00:03:21.880 --> 00:03:25.840
+příkladu jsou oba příkazy if úplně nezávislé. Provedou
+
+00:03:25.920 --> 00:03:29.860
+se oba a obě podmínky budou platit. Takže
+
+00:03:29.900 --> 00:03:33.280
+dotyčný tady dostane dvě ceny. V
+
+00:03:33.340 --> 00:03:35.700
+prvním případě jednu cenu. Ve druhém
+
+00:03:35.840 --> 00:03:38.380
+dvě ceny. Zastav se na chvíli a
+
+00:03:38.440 --> 00:03:42.990
+ujisti se, že to opravdu chápeš. Je taky zajímavé,
+
+00:03:43.040 --> 00:03:45.850
+že správně může být jedno i druhé, podle
+
+00:03:45.880 --> 00:03:48.060
+toho, jak je hra navržená. Možná
+
+00:03:48.100 --> 00:03:50.600
+soutěžící dostane normální cenu a k tomu
+
+00:03:50.660 --> 00:03:54.160
+bonusovou, a možná se mu ta normální jen povýší
+
+00:03:54.200 --> 00:03:56.780
+na bonusovou. Ani jeden z těch kódů není
+
+00:03:56.820 --> 00:04:00.060
+správný nebo špatný. Každý se hodí v jiné
+
+00:04:00.120 --> 00:04:03.620
+situaci. Ale musíš vědět, který... musíš
+
+00:04:03.640 --> 00:04:05.560
+vědět, který z nich chceš
+
+00:04:05.640 --> 00:04:08.960
+použít. V dalších cvičeních budeš
+
+00:04:09.000 --> 00:04:11.320
+používat if, else if a else
+
+00:04:11.380 --> 00:04:14.340
+na různé situace. Hodně štěstí. Uvidíme se
+
+00:04:14.360 --> 00:04:15.040
+tady zase brzy.

@@ -1,0 +1,264 @@
+WEBVTT
+
+NOTE en_md5 d53eb0ea7bb0ec1daa64bb73829462f2
+
+00:00:00.240 --> 00:00:03.700
+Vítej zpátky. Zatím jsme všechno psali
+
+00:00:03.720 --> 00:00:06.880
+lineárně, tedy tak, že Jiki
+
+00:00:06.920 --> 00:00:10.660
+plní jeden pokyn za druhým shora
+
+00:00:10.670 --> 00:00:14.220
+dolů. V této lekci se podíváme
+
+00:00:14.260 --> 00:00:16.330
+na to, jak může Jiki z tohoto
+
+00:00:16.460 --> 00:00:19.690
+striktního toku shora dolů vybočit, a konkrétně jak
+
+00:00:19.720 --> 00:00:21.800
+mu můžeme říct, aby spustil stejnou
+
+00:00:21.880 --> 00:00:24.320
+část kódu mnohokrát
+
+00:00:24.360 --> 00:00:28.680
+za sebou. Představ si třeba, že jsi
+
+00:00:28.760 --> 00:00:31.180
+v bludišti a chceš udělat 10 kroků
+
+00:00:31.240 --> 00:00:34.240
+dopředu. Dřív jsem ti dal funkci walk,
+
+00:00:34.280 --> 00:00:36.690
+aby ti s tím pomohla, ale co kdyby
+
+00:00:36.740 --> 00:00:39.670
+neexistovala? Co kdyby ti zůstala jen
+
+00:00:39.920 --> 00:00:44.700
+funkce move? Místo psaní move desetkrát
+
+00:00:44.760 --> 00:00:48.000
+za sebou, což je dost monotónní,
+
+00:00:48.740 --> 00:00:50.420
+potřebujeme umět
+
+00:00:50.500 --> 00:00:54.000
+říct: „Hele, Jiki, udělej desetkrát
+
+00:00:54.120 --> 00:00:59.840
+to, co řeknu příště. Move.“ Abychom to
+
+00:00:59.900 --> 00:01:02.320
+v kódu uměli, potřebujeme
+
+00:01:02.480 --> 00:01:07.300
+použít naše první klíčové slovo. Klíčová slova jsou pokyny,
+
+00:01:07.340 --> 00:01:10.180
+kterým Jiki rozumí. Vypadají trochu
+
+00:01:10.220 --> 00:01:13.980
+jako stroje, ale stroje to nejsou. Když Jiki uvidí
+
+00:01:14.020 --> 00:01:16.460
+klíčové slovo, nehledá stroj
+
+00:01:16.500 --> 00:01:18.920
+na polici, prostě ví, že má
+
+00:01:18.960 --> 00:01:23.300
+něco udělat. Je to zabudované v jeho hlavě.
+
+00:01:23.320 --> 00:01:25.700
+V kurzu se naučíme asi 20
+
+00:01:25.740 --> 00:01:28.480
+různých klíčových slov a tím
+
+00:01:28.520 --> 00:01:32.560
+prvním je klíčové slovo repeat.
+
+00:01:32.580 --> 00:01:35.540
+Klíčové slovo repeat dělá přesně to, co jsem právě řekl.
+
+00:01:36.100 --> 00:01:40.580
+Říká Jikimu: „Opakuj tolikrát, kolik řeknu,
+
+00:01:40.700 --> 00:01:42.990
+to, co řeknu příště.“ Podívej se na tento
+
+00:01:43.080 --> 00:01:45.960
+kód. Nejprve tedy pomocí
+
+00:01:46.000 --> 00:01:48.440
+klíčového slova repeat Jikimu řekneme, že bude
+
+00:01:48.480 --> 00:01:51.580
+něco dělat vícekrát. Potom do kulatých
+
+00:01:51.680 --> 00:01:53.940
+závorek napíšeme, kolikrát chceš,
+
+00:01:53.980 --> 00:01:57.070
+aby to Jiki zopakoval, a pak
+
+00:01:57.100 --> 00:02:00.030
+máme tyto složené závorky
+
+00:02:00.040 --> 00:02:02.850
+a uvnitř nich je to,
+
+00:02:02.860 --> 00:02:06.020
+co chceme, aby Jiki opakoval. Tento vzorec
+
+00:02:06.100 --> 00:02:09.320
+je v programování neuvěřitelně častý. Určíme
+
+00:02:09.380 --> 00:02:12.400
+klíčové slovo, obvykle s nějakou informací,
+
+00:02:12.440 --> 00:02:14.549
+v tomto případě s počtem
+
+00:02:14.580 --> 00:02:17.620
+opakování, a pak blok kódu ve složených
+
+00:02:17.680 --> 00:02:20.880
+závorkách. Takže zpátky ve světě bludiště:
+
+00:02:21.520 --> 00:02:25.220
+místo move, move, move, move
+
+00:02:25.260 --> 00:02:30.580
+můžeme napsat repeat čtyřikrát move. Jiki
+
+00:02:30.590 --> 00:02:32.860
+ten kód uvidí a použije
+
+00:02:32.940 --> 00:02:36.870
+stroj move čtyřikrát za sebou.
+
+00:02:36.900 --> 00:02:38.960
+A nemusí to být jen jedna věc
+
+00:02:39.000 --> 00:02:41.800
+ve složených závorkách. Jiki může dělat
+
+00:02:41.900 --> 00:02:45.320
+více věcí opakovaně. Můžeme mu říct,
+
+00:02:45.460 --> 00:02:48.080
+aby udělal move, pak turnLeft, a aby
+
+00:02:48.120 --> 00:02:51.540
+celé tohle zopakoval čtyřikrát. Když Jiki
+
+00:02:51.560 --> 00:02:54.000
+tohle uvidí, použije stroj move, pak
+
+00:02:54.060 --> 00:02:56.880
+stroj turnLeft, pak stroj move, pak
+
+00:02:56.920 --> 00:02:59.340
+stroj turnLeft, pak stroj move
+
+00:02:59.430 --> 00:03:01.720
+a tak dál, dokud obojí neudělá
+
+00:03:01.800 --> 00:03:07.160
+čtyřikrát. Těmto pokynům k opakování říkáme cykly
+
+00:03:07.840 --> 00:03:09.540
+a existuje spousta různých cyklů,
+
+00:03:09.580 --> 00:03:11.980
+které všechny fungují trochu jinak.
+
+00:03:12.000 --> 00:03:15.210
+V tomto kurzu je probereme všechny.
+
+00:03:15.220 --> 00:03:17.710
+Je tu ještě jedna věc, kterou je dobré vědět:
+
+00:03:17.760 --> 00:03:20.300
+úhledný a přehledný kód
+
+00:03:20.480 --> 00:03:24.240
+je při práci s cykly naprosto zásadní. Když
+
+00:03:24.280 --> 00:03:26.800
+má kód dobrou vizuální strukturu,
+
+00:03:26.860 --> 00:03:28.940
+je velmi snadné vidět, co se děje.
+
+00:03:29.660 --> 00:03:31.740
+Ale když ne, když zapomeneš
+
+00:03:31.780 --> 00:03:34.400
+pěkně odsazovat nebo si odsazení
+
+00:03:34.460 --> 00:03:38.630
+spleteš, je to velmi rychle matoucí.
+
+00:03:38.660 --> 00:03:41.500
+V tomto kurzu tedy máme vždy jedno pravidlo.
+
+00:03:41.600 --> 00:03:45.049
+Počáteční složenou závorku vždy píšeš
+
+00:03:45.080 --> 00:03:48.430
+na stejný řádek jako příkaz repeat.
+
+00:03:48.430 --> 00:03:50.860
+Koncovou složenou závorku vždy píšeš
+
+00:03:50.940 --> 00:03:54.080
+na vlastní řádek za příkazem
+
+00:03:54.120 --> 00:03:56.399
+a kód mezi nimi vždy odsadíš o dvě
+
+00:03:56.480 --> 00:04:00.120
+mezery. Tím zůstane všechno opravdu úhledné,
+
+00:04:01.020 --> 00:04:02.560
+a když na to zapomeneš nebo zkusíš
+
+00:04:02.620 --> 00:04:04.360
+jiný vzorec, dostaneš chybu.
+
+00:04:06.100 --> 00:04:08.080
+V několika dalších cvičeních bude tvým cílem
+
+00:04:08.120 --> 00:04:11.060
+vyřešit některé úkoly
+
+00:04:11.100 --> 00:04:13.720
+s co nejmenším počtem řádků kódu
+
+00:04:13.780 --> 00:04:15.320
+a pomoct ti s tím můžou cykly
+
+00:04:15.380 --> 00:04:18.060
+repeat. Potom se podíváme, jak
+
+00:04:18.070 --> 00:04:19.990
+cyklus repeat spojit s dalšími
+
+00:04:20.019 --> 00:04:23.270
+pojmy, a uvidíme opravdu silnější
+
+00:04:23.320 --> 00:04:25.540
+techniky. Bav se a brzy na viděnou
+
+00:04:25.580 --> 00:04:26.039
+tady.
