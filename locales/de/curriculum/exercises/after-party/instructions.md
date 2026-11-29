@@ -1,7 +1,7 @@
 ---
 title: "After Party"
 description: "Finde heraus, wie viele Gäste eine Berühmtheit mitbringen darf, mithilfe von zwei Arrays, die zueinander passen."
-en_md5: 622d23b4488d6bc76957579a7a5e8993
+en_md5: 26955db933c5dd507a89d7607a7028eb
 ---
 
 Wir spielen wieder die Rolle eines Türstehers. Diesmal haben wir es aber mit A-Promis auf der After Party zu tun.

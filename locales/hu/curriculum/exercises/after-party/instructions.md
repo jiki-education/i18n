@@ -1,7 +1,7 @@
 ---
 title: "After Party"
 description: "Derítsd ki, hány vendéget hozhat magával egy híresség, két egymáshoz igazodó tömb alapján."
-en_md5: 622d23b4488d6bc76957579a7a5e8993
+en_md5: 26955db933c5dd507a89d7607a7028eb
 ---
 
 Újra kidobóembert játszunk. De ezúttal a legnagyobb hírességekkel van dolgunk az After Partyn.

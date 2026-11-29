@@ -1,7 +1,7 @@
 ---
 title: "After Party"
 description: "Averigua cuántos invitados puede traer una celebridad, usando dos arrays que se corresponden."
-en_md5: 622d23b4488d6bc76957579a7a5e8993
+en_md5: 26955db933c5dd507a89d7607a7028eb
 ---
 
 Volvemos a hacer el papel de portero. Pero esta vez, nos toca lidiar con celebridades de primera categoría en el After Party.

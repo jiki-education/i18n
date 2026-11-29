@@ -1,7 +1,7 @@
 ---
 title: "Dopo la festa"
 description: "Scopri quanti ospiti una celebrità può portare con sé, usando due array allineati."
-en_md5: 622d23b4488d6bc76957579a7a5e8993
+en_md5: 26955db933c5dd507a89d7607a7028eb
 ---
 
 Siamo di nuovo nei panni di un buttafuori. Ma questa volta abbiamo a che fare con celebrità di serie A all'After Party.

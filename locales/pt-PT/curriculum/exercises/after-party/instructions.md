@@ -1,7 +1,7 @@
 ---
 title: "After Party"
 description: "Consulta quantos acompanhantes uma celebridade pode trazer, usando dois arrays alinhados entre si."
-en_md5: 622d23b4488d6bc76957579a7a5e8993
+en_md5: 26955db933c5dd507a89d7607a7028eb
 ---
 
 Estamos de volta a fazer de porteiro. Mas, desta vez, estamos a lidar com celebridades de primeira linha no After Party.

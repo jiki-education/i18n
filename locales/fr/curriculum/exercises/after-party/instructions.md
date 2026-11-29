@@ -1,7 +1,7 @@
 ---
 title: "L'after"
 description: "Retrouve combien d'invités une célébrité peut faire entrer, à l'aide de deux tableaux alignés."
-en_md5: 622d23b4488d6bc76957579a7a5e8993
+en_md5: 26955db933c5dd507a89d7607a7028eb
 ---
 
 On reprend notre rôle de videur. Mais cette fois, on a affaire à des stars de premier plan pour l'after.

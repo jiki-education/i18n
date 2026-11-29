@@ -1,7 +1,7 @@
 ---
 title: "After Party"
 description: "Saznaj koliko gostiju poznata ličnost sme da povede, koristeći dva niza koja se poklapaju."
-en_md5: 622d23b4488d6bc76957579a7a5e8993
+en_md5: 26955db933c5dd507a89d7607a7028eb
 ---
 
 Ponovo smo u ulozi izbacivača. Ali ovog puta, suočavamo se sa slavnim ličnostima sa A-liste na After Party-ju.
