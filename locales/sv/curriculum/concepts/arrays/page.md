@@ -18,7 +18,7 @@ En array innehåller alltså en massa saker, men den är ett enda helt element, 
 
 Jiki kan ta den där arrayen, den där kedjan, och lägga den i en låda, precis som han kan lägga en sträng i en låda eller ett tal i en låda.
 
-Han kan stoppa den i inkastet på en maskin. Han kan dra ut den ur en rutschkana. Den här arrayen är en enda sak, och Jiki jobbar med den på precis samma sätt som han jobbar med strängar, tal och allt annat du har sett hittills.
+Han kan stoppa den i inkastet på en maskin. Han kan dra ut den ur en returränna. Den här arrayen är en enda sak, och Jiki jobbar med den på precis samma sätt som han jobbar med strängar, tal och allt annat du har sett hittills.
 
 I kod ser en array faktiskt också lite ut som en kedja. Den har hakparenteser (`[]`) i ändarna och sedan en massa saker som är hopkedjade, åtskilda med kommatecken.
 

@@ -20,7 +20,7 @@ Till vänster har du rubrikerna, orden `"name"`, `"age"`, `"birthplace"`, och de
 
 Och till höger, bredvid varje rubrik, har du själva datan, `"Jeremy"`, `42`, `"England"`, och dem kallar vi värden (_values_ på engelska).
 
-Precis som en array är en uppslagstabell en enda sak. Den är ett blad ur ett spiralblock. Och precis som med arrayer kan Jiki lägga den i en variabel, i en låda, eller använda den som indata till en funktion, eller få ut en uppslagstabell ur rutschkanan. Så här ser en uppslagstabell ut i kod. Vi använder klammerparenteser (`{}`) för att visa var den börjar och slutar, och inuti har du par: en nyckel till vänster, ett kolon och sedan värdet till höger. Och mellan varje par sätter vi ett kommatecken. Så när Jiki ser det här tar han fram sitt spiralblock. Han skriver `name`, `"Jeremy"`, `age`, `42`, och så vidare för varje par.
+Precis som en array är en uppslagstabell en enda sak. Den är ett blad ur ett spiralblock. Och precis som med arrayer kan Jiki lägga den i en variabel, i en låda, eller använda den som indata till en funktion, eller få ut en uppslagstabell ur returrännan. Så här ser en uppslagstabell ut i kod. Vi använder klammerparenteser (`{}`) för att visa var den börjar och slutar, och inuti har du par: en nyckel till vänster, ett kolon och sedan värdet till höger. Och mellan varje par sätter vi ett kommatecken. Så när Jiki ser det här tar han fram sitt spiralblock. Han skriver `name`, `"Jeremy"`, `age`, `42`, och så vidare för varje par.
 
 Och när han är klar river han av bladet och lägger det i en låda med etiketten `person`.
 
