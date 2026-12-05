@@ -21,7 +21,7 @@ Dependiendo del valor de `size` que elijas, el muñeco de nieve debe crecer.
 - Necesitas obtener todas las demás variables usando expresiones aritméticas.
 - El radio de la cabeza es `size * 2`, el radio del cuerpo es `size * 3` y el radio de la base es `size * 4`.
 - Los círculos deben tocarse entre sí: el cuerpo se coloca directamente encima de la base y la cabeza directamente encima del cuerpo. (Nuestro muñeco de nieve está un poco más en precario que en ejercicios anteriores: cada bola de nieve se coloca exactamente sobre la de abajo sin que se derritan entre sí. ¡Debe ser un día bien helado!)
-- La parte inferior del círculo de la base queda a una distancia `size` del borde inferior.
+- La parte inferior del círculo base queda a una distancia `size` por encima del borde inferior.
 - Necesitas calcular los centros de las tres bolas de nieve.
 
 ### Variables
@@ -31,7 +31,7 @@ Tu tarea consiste en asignar estas variables a partir de las instrucciones anter
 - `headRadius` (radio de la cabeza): se obtiene a partir de `size`
 - `bodyRadius` (radio del cuerpo): se obtiene a partir de `size`
 - `baseRadius` (radio de la base): se obtiene a partir de `size`
-- `baseY` (coordenada Y de la base): se obtiene a partir de `size` y `baseRadius` (la base está apoyada en el suelo)
+- `baseY` (coordenada Y de la base): se obtiene a partir de `size` y `baseRadius` (la base está situada sobre el suelo)
 - `bodyY` (coordenada Y del cuerpo): se obtiene a partir de `baseY`, `baseRadius` y `bodyRadius`
 - `headY` (coordenada Y de la cabeza): se obtiene a partir de `bodyY`, `bodyRadius` y `headRadius`
 
