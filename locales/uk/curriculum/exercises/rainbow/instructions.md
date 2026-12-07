@@ -4,7 +4,7 @@ description: "Намалюйте веселку зі 100 різнокольор�
 en_md5: 18cf1d57b1f3683a4484b507528f9acb
 ---
 
-Завдання цієї вправи: створити гарний візерунок веселки зі 100 вертикальних смуг. Він має виглядати ось так:
+Завдання цієї вправи: створити гарний візерунок веселки зі 100 вертикальних смуг. Він повинен мати ось такий вигляд:
 
 <img src="/static/images/exercise-assets/rainbow/example.webp" alt="Веселка" style="width: 100%; max-width: 300px; border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 5px; box-shadow: 0 0 3px rgba(0, 0, 0, 0.1); margin-bottom: 8px;" />
 
