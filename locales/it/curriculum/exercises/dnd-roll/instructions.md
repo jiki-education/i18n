@@ -11,8 +11,8 @@ Uno degli scenari che devi gestire è incontrare un goblin. Per attaccare il gob
 - Genera un **punteggio di attacco** lanciando un dado a 20 facce.
 - Genera un **punteggio di danno base** lanciando un dado a 12 facce.
 - Genera un **punteggio di danno bonus** lanciando un dado a 10 facce.
-- Somma il danno base e il danno bonus per ottenere il **danno totale**.
-- Colpisci il goblin con il tuo tiro per attaccare e il danno totale.
+- Somma il danno base ed il danno bonus per ottenere il **danno totale**.
+- Colpisci il goblin con il tuo tiro per attaccare ed il danno totale.
 
 Dopo ogni volta che lanci un dado, devi annunciare il numero che hai ottenuto alle altre persone con cui stai giocando. Se provi a colpire senza annunciare i numeri, potrebbero pensare che stai barando!
 
@@ -20,6 +20,6 @@ Hai a disposizione tre funzioni:
 
 - `roll(sides)` (lanciare un dado) lancia un dado con il numero di facce dato. Questa funzione restituisce (_returns_ in inglese) il risultato.
 - `announce(value)` (annunciare un valore) annuncia un lancio di dado.
-- `strike(attack, damage)` (colpire con attacco e danno) colpisce il goblin con il tuo tiro per attaccare e il danno totale.
+- `strike(attack, damage)` (colpire con attacco e danno) colpisce il goblin con il tuo tiro per attaccare ed il danno totale.
 
-**Importante:** Ogni volta che chiami `roll()`, Jiki lancia un dado e ottiene un numero diverso. Non aspettarti che lanciando due volte lo stesso dado si ottenga lo stesso numero ogni volta.
+**Importante:** Ogni volta che chiami `roll()`, Jiki lancia un dado ed ottiene un numero diverso. Non aspettarti che lanciando due volte lo stesso dado si ottenga lo stesso numero ogni volta.

@@ -32,7 +32,7 @@ Ma se ti dicessi: «Scrivimi del codice che possa risolvere qualsiasi labirinto 
   height="400"
 />
 
-Quindi ti serve un modo per dire a Jiki di andare avanti. Continua a controllare da che parte puoi andare, continua a prendere decisioni, continua ad avanzare, ancora e ancora, finché non hai raggiunto l'obiettivo.
+Quindi ti serve un modo per dire a Jiki di andare avanti. Continua a controllare da che parte puoi andare, continua a prendere decisioni, continua ad avanzare, ancora ed ancora, finché non hai raggiunto l'obiettivo.
 
 <img
   class="concept-image"
@@ -42,12 +42,12 @@ Quindi ti serve un modo per dire a Jiki di andare avanti. Continua a controllare
   height="400"
 />
 
-E il modo per farlo è molto semplice. Basta non dare un numero al comando `repeat`. Lascia semplicemente vuote quelle parentesi. Se lo fai, Jiki continuerà ad andare avanti finché qualcos'altro non gli dirà di fermarsi. Più avanti vedremo quali sono quei qualcos'altro. Ma per ora, continuerà ad andare avanti finché l'esercizio non sarà finito, o finché non deciderà che è passata un'eternità, che ha bisogno di una pausa e che ne ha abbastanza.
+Ed il modo per farlo è molto semplice. Basta non dare un numero al comando `repeat`. Lascia semplicemente vuote quelle parentesi. Se lo fai, Jiki continuerà ad andare avanti finché qualcos'altro non gli dirà di fermarsi. Più avanti vedremo quali sono quei qualcos'altro. Ma per ora, continuerà ad andare avanti finché l'esercizio non sarà finito, o finché non deciderà che è passata un'eternità, che ha bisogno di una pausa e che ne ha abbastanza.
 
 <img
   class="concept-image"
   src="/static/images/concept-assets/repeat-while/jiki-treadmill-exhausted.webp"
-  alt="Jiki accasciato esausto sul tapis roulant dopo aver corso per un'eternità, pronto a mollare e a fare una pausa"
+  alt="Jiki accasciato esausto sul tapis roulant dopo aver corso per un'eternità, pronto a mollare ed a fare una pausa"
   width="500"
   height="378"
 />

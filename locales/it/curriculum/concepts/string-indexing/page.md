@@ -1,6 +1,6 @@
 ---
 title: "Indicizzazione delle stringhe"
-description: "Usare le parentesi quadre e un numero di posizione per estrarre una singola lettera da una stringa. Ricorda che le posizioni partono da zero."
+description: "Usare le parentesi quadre ed un numero di posizione per estrarre una singola lettera da una stringa. Ricorda che le posizioni partono da zero."
 en_md5: cd31e0366b3090b358494667003f54c9
 ---
 
@@ -14,7 +14,7 @@ Immagina di avere il mio nome, Jeremy, e di voler estrarre la mia iniziale J. Co
   height="353"
 />
 
-Beh, puoi pensare a una stringa come a una serie di lettere. Quindi `"Jeremy"` ha sei lettere, J-E-R-E-M-Y, ed ognuna occupa una posizione. `"J"` è nella prima posizione, `"y"` è nell'ultima.
+Beh, puoi pensare ad una stringa come ad una serie di lettere. Quindi `"Jeremy"` ha sei lettere, J-E-R-E-M-Y, ed ognuna occupa una posizione. `"J"` è nella prima posizione, `"y"` è nell'ultima.
 
 Ora, in JavaScript e nella maggior parte dei linguaggi di programmazione, queste posizioni partono da zero. Quindi la prima lettera `"J"` è alla posizione zero, poi abbiamo `"e"` alla posizione uno, `"r"` alla due, `"e"` alla tre, `"m"` alla quattro e `"y"` alla cinque.
 

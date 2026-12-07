@@ -1,14 +1,14 @@
 ---
 title: "Perché questa funzionalità non è implementata?"
-excerpt: "Scopri perché alcune funzionalità del linguaggio sono escluse da Jiki e come questo ti aiuti a imparare in modo più efficace."
+excerpt: "Scopri perché alcune funzionalità del linguaggio sono escluse da Jiki e come questo ti aiuti ad imparare in modo più efficace."
 tags: ["exercises"]
 seo:
-  description: "Capire perché Jiki esclude alcune funzionalità di JavaScript e Python per aiutare i principianti a imparare"
+  description: "Capire perché Jiki esclude alcune funzionalità di JavaScript e Python per aiutare i principianti ad imparare"
   keywords: ["jiki", "javascript", "python", "funzionalità escluse", "arma a doppio taglio", "apprendimento"]
 en_md5: 54efd50d3331fa1e315aed1728a6f859
 ---
 
-Hai provato a eseguire il tuo codice e hai ricevuto un messaggio che dice che qualcosa non è disponibile in questa versione del linguaggio? Continua a leggere per capire cosa succede!
+Hai provato ad eseguire il codice e hai ricevuto un messaggio che dice che qualcosa non è disponibile in questa versione del linguaggio? Continua a leggere per capire cosa succede!
 
 Se invece hai ricevuto un messaggio che dice «Questa funzionalità non è ancora disponibile per te», è una situazione diversa: leggi **[Quando si sbloccherà questa funzionalità?](/articles/when-will-this-feature-unlock)**.
 
@@ -16,11 +16,11 @@ Se invece hai ricevuto un messaggio che dice «Questa funzionalità non è ancor
 
 Hai usato una parola chiave o un concetto che la nostra versione del linguaggio non supporta. Non preoccuparti: non è un bug!
 
-Le versioni di JavaScript e Python che usi in Jiki sono state **progettate appositamente da noi** per aiutarti a imparare. Abbiamo rimosso con attenzione alcune funzionalità per evitare che tu ti imbatta accidentalmente in parti complesse o confuse del linguaggio prima di essere pronto ad affrontarle.
+Le versioni di JavaScript e Python che usi in Jiki sono state **progettate appositamente da noi** per aiutarti ad imparare. Abbiamo rimosso con attenzione alcune funzionalità per evitare che tu ti imbatta accidentalmente in parti complesse o confuse del linguaggio prima di essere pronto ad affrontarle.
 
 ## Perché escludere alcune funzionalità?
 
-I linguaggi di programmazione sono progettati per **professionisti**. Contengono funzionalità avanzate che aiutano gli sviluppatori esperti a lavorare più velocemente, oltre a un bagaglio storico — funzionalità che probabilmente avrebbero dovuto essere rimosse anni fa ma rimangono per mantenere in funzione i vecchi sistemi.
+I linguaggi di programmazione sono progettati per **professionisti**. Contengono funzionalità avanzate che aiutano gli sviluppatori esperti a lavorare più velocemente, oltre ad un bagaglio storico — funzionalità che probabilmente avrebbero dovuto essere rimosse anni fa ma rimangono per mantenere in funzione i vecchi sistemi.
 
 Quando stai imparando, queste funzionalità creano confusione. Rimuovendole, Jiki ti permette di concentrarti su ciò che conta: **imparare a pensare come un programmatore**.
 
@@ -42,7 +42,7 @@ Man mano che avanzi in Jiki, alcune di queste funzionalità si sbloccheranno. Ma
 
 ## I dettagli
 
-Non hai bisogno di leggere questa sezione a meno che tu non sia interessato a cosa succede sotto il cofano e alle decisioni che abbiamo preso.
+Non hai bisogno di leggere questa sezione a meno che tu non sia interessato a cosa succede sotto il cofano ed alle decisioni che abbiamo preso.
 
 ### JavaScript
 

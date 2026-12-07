@@ -14,13 +14,13 @@ Jiki è una piattaforma incentrata sulla conversazione empatica. Abbiamo una bas
 
 ## Hai visto o vissuto qualcosa di scomodo?
 
-Se vedi o subisci abusi, molestie, discriminazioni, o non ti senti al sicuro o ti senti turbato, scrivi a abuse@jiki.io. Prenderemo la tua segnalazione sul serio.
+Se vedi o subisci abusi, molestie, discriminazioni, o non ti senti al sicuro o ti senti turbato, scrivi ad abuse@jiki.io. Prenderemo la tua segnalazione sul serio.
 
 ## Applicazione
 
-Monitoriamo attivamente le violazioni del Codice di Condotta (CoC) e prendiamo qualsiasi segnalazione di violazioni con la massima serietà. Abbiamo bannato collaboratori, mentori e utenti a causa di violazioni.
+Monitoriamo attivamente le violazioni del Codice di Condotta (CoC) e prendiamo qualsiasi segnalazione di violazioni con la massima serietà. Abbiamo bannato collaboratori, mentori ed utenti a causa di violazioni.
 
-Dopo aver ricevuto una segnalazione di una violazione del CoC, esaminiamo la cronologia delle conversazioni di quella persona su Jiki e sui canali di comunicazione correlati e cerchiamo di capire se qualcuno ha deliberatamente violato il CoC o ha superato accidentalmente il limite. Generalmente contattiamo la persona segnalata per discutere di eventuali preoccupazioni e la avvertiamo che violazioni ripetute porteranno a un ban. A volte decidiamo che non è avvenuta alcuna violazione e che non è necessaria alcuna azione, e a volte banniamo anche le persone al primo reato. Ci impegniamo a essere equi, ma preferiamo sbagliare nel proteggere la cultura della nostra community.
+Dopo aver ricevuto una segnalazione di una violazione del CoC, esaminiamo la cronologia delle conversazioni di quella persona su Jiki e sui canali di comunicazione correlati e cerchiamo di capire se qualcuno ha deliberatamente violato il CoC o ha superato accidentalmente il limite. Generalmente contattiamo la persona segnalata per discutere di eventuali preoccupazioni e la avvertiamo che violazioni ripetute porteranno ad un ban. A volte decidiamo che non è avvenuta alcuna violazione e che non è necessaria alcuna azione, ed a volte banniamo anche le persone al primo reato. Ci impegniamo ad essere equi, ma preferiamo sbagliare nel proteggere la cultura della nostra community.
 
 La direzione di Jiki Ltd si riserva il diritto di intraprendere qualsiasi azione ritenga opportuna in merito alle violazioni del CoC.
 
@@ -48,7 +48,7 @@ Jiki dovrebbe essere un luogo sicuro per tutti, a prescindere da
 
 In quanto membro di questa community, accetti che:
 
-- Siamo collettivamente e individualmente impegnati per la sicurezza e l'inclusività.
+- Siamo collettivamente ed individualmente impegnati per la sicurezza e l'inclusività.
 - Abbiamo tolleranza zero per abusi, molestie o discriminazioni.
 - Rispettiamo i confini e le identità delle persone.
 - Ci asteniamo dall'usare un linguaggio che possa essere considerato offensivo o oppressivo (sistemico o meno), ad esempio sessista, razzista, omofobo, transfobico, abilista, classista, ecc. Questo include (ma non solo) vari insulti.
@@ -57,7 +57,7 @@ In quanto membro di questa community, accetti che:
 Ci impegniamo attivamente per:
 
 - Essere una community sicura
-- Coltivare una rete di supporto e incoraggiamento reciproco
+- Coltivare una rete di supporto ed incoraggiamento reciproco
 - Incoraggiare forme di espressione responsabili e variegate
 
 Condanniamo:
@@ -83,4 +83,4 @@ Se dici qualcosa che viene ritenuto offensivo, e vieni richiamato per questo, ce
 - Chiedere consigli / aiuto per evitare di commettere l'offesa in futuro.
 - Scusarsi e chiedere perdono.
 
-_Questa politica è un documento «vivo», soggetto a perfezionamento ed espansione in futuro. Questa politica si applica al sito web di Jiki, all'organizzazione GitHub di Jiki, a qualsiasi altro canale di comunicazione relativo a Jiki (ad es. Forum, Slack, Twitter, email) e a qualsiasi altra entità o evento di Jiki Ltd._
+_Questa politica è un documento «vivo», soggetto a perfezionamento ed espansione in futuro. Questa politica si applica al sito web di Jiki, all'organizzazione GitHub di Jiki, a qualsiasi altro canale di comunicazione relativo a Jiki (ad es. Forum, Slack, Twitter, email) ed a qualsiasi altra entità o evento di Jiki Ltd._

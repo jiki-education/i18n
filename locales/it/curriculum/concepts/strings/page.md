@@ -4,7 +4,7 @@ description: "Pezzi di testo racchiusi tra virgolette (una lettera, una parola, 
 en_md5: 4947f6ac1b3eb8eb85d2dea9b82ffc40
 ---
 
-Quando vuoi usare un numero, ti basta scriverlo, e Jiki capisce cosa intendi. Ma se vuoi usare una lettera, una parola o una frase? Per esempio, con la funzione `rectangle` (rettangolo) o la funzione `circle` (cerchio), cosa succederebbe se ci fosse un input in più in cui specificare il colore? Come scriveremmo il colore da mettere nella macchina? Se scriviamo semplicemente la parola `green` (verde) o `blue` (blu), Jiki penserà che ci riferiamo a una macchina sugli scaffali, e dirà: "Non c'è nessuna macchina che si chiama green. Non so cosa fare."
+Quando vuoi usare un numero, ti basta scriverlo, e Jiki capisce cosa intendi. Ma se vuoi usare una lettera, una parola o una frase? Per esempio, con la funzione `rectangle` (rettangolo) o la funzione `circle` (cerchio), cosa succederebbe se ci fosse un input in più in cui specificare il colore? Come scriveremmo il colore da mettere nella macchina? Se scriviamo semplicemente la parola `green` (verde) o `blue` (blu), Jiki penserà che ci riferiamo ad una macchina sugli scaffali, e dirà: «Non c'è nessuna macchina che si chiama green. Non so cosa fare.»
 
 <img
   class="concept-image"
@@ -14,7 +14,7 @@ Quando vuoi usare un numero, ti basta scriverlo, e Jiki capisce cosa intendi. Ma
   height="400"
 />
 
-Quindi abbiamo una regola: ogni volta che dobbiamo usare del testo, dobbiamo metterlo tra virgolette, virgolette doppie. E ogni volta che metti qualcosa tra virgolette in questo modo, Jiki lo copia su un foglio di carta. Se scrivi `"green"`, ottieni un foglio con scritto "green". Se scrivi `"5"`, ottieni un foglio con scritto "5": anche se sembra un numero, per Jiki è solo testo. Questi fogli di carta li chiamiamo stringhe.
+Quindi abbiamo una regola: ogni volta che dobbiamo usare del testo, dobbiamo metterlo tra virgolette, virgolette doppie. Ed ogni volta che metti qualcosa tra virgolette in questo modo, Jiki lo copia su un foglio di carta. Se scrivi `"green"`, ottieni un foglio con scritto «green». Se scrivi `"5"`, ottieni un foglio con scritto «5»: anche se sembra un numero, per Jiki è solo testo. Questi fogli di carta li chiamiamo stringhe.
 
 <img
   class="concept-image"
@@ -29,7 +29,7 @@ Le stringhe possono essere singole lettere, parole, frasi, paragrafi, perfino li
 <img
   class="concept-image"
   src="/static/images/concept-assets/strings/string-examples.webp"
-  alt="Una lavagna che mostra stringhe di diversa lunghezza tra virgolette: una singola lettera, una parola, una frase e un indirizzo su più righe"
+  alt="Una lavagna che mostra stringhe di diversa lunghezza tra virgolette: una singola lettera, una parola, una frase ed un indirizzo su più righe"
   width="500"
   height="398"
 />

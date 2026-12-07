@@ -26,13 +26,13 @@ Ma alcune macchine hanno delle fessure, come la macchina `walk` (cammina). La ma
   height="400"
 />
 
-Per attivare la macchina nel gioco, scriviamo il nome della funzione, in questo caso `walk`, e aggiungiamo la parentesi di apertura. Poi, prima della parentesi di chiusura, indichiamo quale deve essere l'input. In questo esempio, l'input è il numero tre, così `walk` sa che deve far avanzare il personaggio di tre passi:
+Per attivare la macchina nel gioco, scriviamo il nome della funzione, in questo caso `walk`, ed aggiungiamo la parentesi di apertura. Poi, prima della parentesi di chiusura, indichiamo quale deve essere l'input. In questo esempio, l'input è il numero tre, così `walk` sa che deve far avanzare il personaggio di tre passi:
 
 ```javascript
 walk(3)
 ```
 
-Quando Jiki lo vede, prende il numero tre (puoi pensare a quel numero come a una monetina) e lo inserisce nella fessura di input della macchina prima di girare la manovella per caricarla.
+Quando Jiki lo vede, prende il numero tre (puoi pensare a quel numero come ad una monetina) e lo inserisce nella fessura di input della macchina prima di girare la manovella per caricarla.
 
 <img
   class="concept-image"
@@ -60,7 +60,7 @@ Quindi, nel nostro codice, scriviamo semplicemente ogni numero e poi mettiamo un
 rectangle(10, 20, 30, 40)
 ```
 
-Se provi a usare una funzione con il numero sbagliato di input, riceverai un errore. Per esempio, se provi a mettere un input in una macchina che non ha fessure, Jiki ti dirà che non puoi farlo. E se provi a usare una macchina che ha una fessura di input ma non dici a Jiki cosa metterci, anche in quel caso si fermerà e si lamenterà. Prova, se ti senti un po' ribelle, e guarda cosa succede. Farai molti errori di questo tipo man mano che le cose diventano più complicate. Cerca di non stressarti o di non arrabbiarti. Impariamo tutti sbagliando. È letteralmente il modo più veloce per il nostro cervello di interiorizzare davvero le cose. E tutti fanno questi errori. Siamo partiti tutti da zero, quindi non ti stressare.
+Se provi ad usare una funzione con il numero sbagliato di input, riceverai un errore. Per esempio, se provi a mettere un input in una macchina che non ha fessure, Jiki ti dirà che non puoi farlo. E se provi ad usare una macchina che ha una fessura di input ma non dici a Jiki cosa metterci, anche in quel caso si fermerà e si lamenterà. Prova, se ti senti un po' ribelle, e guarda cosa succede. Farai molti errori di questo tipo man mano che le cose diventano più complicate. Cerca di non stressarti o di non arrabbiarti. Impariamo tutti sbagliando. È letteralmente il modo più veloce per il nostro cervello di interiorizzare davvero le cose. E tutti fanno questi errori. Siamo partiti tutti da zero, quindi non ti stressare.
 
 Un'altra cosa che vale la pena menzionare: a volte negli esercizi vedrai delle righe che iniziano con due barre oblique, `//`. Queste si chiamano commenti (_comments_ in inglese). Sono note private solo per te che Jiki ignorerà completamente. Quindi, se Jiki vede una riga che inizia con queste due barre, la salta semplicemente e passa alla riga successiva. I commenti ti danno un modo per scrivere appunti personali. Sono molto utili per ricordarti come funzionano le cose. Spesso i commenti vengono scritti anche per te, in modo che quando inizi un esercizio possano suggerirti dove scrivere il codice o come risolvere qualcosa. Ma sentiti libero di aggiungere anche i tuoi commenti.
 

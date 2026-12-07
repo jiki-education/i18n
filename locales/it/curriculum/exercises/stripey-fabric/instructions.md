@@ -31,12 +31,12 @@ Stai progettando un algoritmo per creare un rotolo di tessuto a righe, che dovre
 
 Il motivo è una sequenza ripetuta di `"yellow"`, `"blue"`, `"yellow"`, `"green"`. La prima e l'ultima striscia sono `"purple"`.
 
-L'area di disegno è larga `100` e alta `100`. Devi disegnare `20` strisce, ognuna larga `5`.
+L'area di disegno è larga `100` ed alta `100`. Devi disegnare `20` strisce, ognuna larga `5`.
 
 ### Regole dell'esercizio
 
-Non puoi risolvere questo esercizio scrivendo semplicemente 20 istruzioni `rectangle(...)`. Il tuo codice deve funzionare per qualsiasi dimensione del tessuto. Infatti, puoi usare la funzione `rectangle(...)` (rettangolo) una sola volta nel tuo codice!
+Non puoi risolvere questo esercizio scrivendo semplicemente 20 istruzioni `rectangle(...)`. Il codice deve funzionare per qualsiasi dimensione del tessuto. Infatti, puoi usare la funzione `rectangle(...)` (rettangolo) una sola volta nel codice!
 
-Invece, devi creare un ciclo e utilizzare l'operatore resto (_remainder_ in inglese) che abbiamo visto nell'ultima lezione video. Pensa bene all'ordine delle istruzioni: è la chiave per riuscire in questo esercizio.
+Invece, devi creare un ciclo ed utilizzare l'operatore resto (_remainder_ in inglese) che abbiamo visto nell'ultima lezione video. Pensa bene all'ordine delle istruzioni: è la chiave per riuscire in questo esercizio.
 
 Prenditi il tuo tempo e divertiti!

@@ -4,7 +4,7 @@ description: "Convalida numeri di identificazione come quelli delle carte di cre
 en_md5: 07b0aea3adc2353e50a26e5cbe5cd162
 ---
 
-Abbiamo appena visto come convalidare i codici ISBN dei libri. Esiste un'altra formula molto diffusa per controllare numeri in tanti contesti diversi: la formula di Luhn. È famosa soprattutto perché serve a individuare gli errori di battitura nei numeri delle carte di credito.
+Abbiamo appena visto come convalidare i codici ISBN dei libri. Esiste un'altra formula molto diffusa per controllare numeri in tanti contesti diversi: la formula di Luhn. È famosa soprattutto perché serve ad individuare gli errori di battitura nei numeri delle carte di credito.
 
 ### Il controllo di Luhn
 

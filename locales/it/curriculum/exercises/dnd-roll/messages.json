@@ -8,7 +8,7 @@
   "describers": {
     "roll": "ha lanciato un dado e ha ottenuto ${return}",
     "announce": "ha annunciato ${arg1}",
-    "strike": "ha colpito il goblin con l'attacco ${arg1} e il danno ${arg2}"
+    "strike": "ha colpito il goblin con l'attacco ${arg1} ed il danno ${arg2}"
   },
   "checks": {
     "announcementCount": "Erano attesi 3 annunci, ma ne hai fatti {{got}}. Assicurati di annunciare ogni lancio.",
@@ -17,18 +17,18 @@
     "thirdAnnouncement": "Il terzo annuncio doveva essere {{bonus}} (il tiro per il danno bonus), ma hai ottenuto {{got}}.",
     "notStruck": "Non hai colpito il goblin. Assicurati di chiamare <code>strike()</code>.",
     "wrongAttack": "L'attacco doveva essere {{attack}}, ma hai ottenuto {{got}}. Passa il tiro per attaccare a <code>strike()</code>.",
-    "wrongDamage": "Il danno totale doveva essere {{totalDamage}} ({{damage}} + {{bonus}}), ma hai ottenuto {{got}}. Somma il danno base e il bonus."
+    "wrongDamage": "Il danno totale doveva essere {{totalDamage}} ({{damage}} + {{bonus}}), ma hai ottenuto {{got}}. Somma il danno base ed il bonus."
   },
   "tasks": {
     "rollAndStrike": {
       "name": "Lancia i dadi e colpisci il goblin",
-      "description": "Lancia tre dadi (d20 per l'attacco, d12 per il danno base, d10 per il bonus), annuncia ogni lancio, poi colpisci il goblin con il tuo tiro per attaccare e il danno totale (base + bonus)."
+      "description": "Lancia tre dadi (d20 per l'attacco, d12 per il danno base, d10 per il bonus), annuncia ogni lancio, poi colpisci il goblin con il tuo tiro per attaccare ed il danno totale (base + bonus)."
     }
   },
   "scenarios": {
     "randomRolls": {
       "name": "Lancia e colpisci",
-      "description": "Lancia un d20 per l'attacco, d12 per il danno base, d10 per il bonus. Colpisci il goblin con il tuo attacco e il danno totale."
+      "description": "Lancia un d20 per l'attacco, d12 per il danno base, d10 per il bonus. Colpisci il goblin con il tuo attacco ed il danno totale."
     }
   },
   "hints": {
@@ -47,7 +47,7 @@
       "category": "Azione"
     },
     "strike": {
-      "description": "Colpisce il goblin con il tiro per attaccare e il danno totale dati.",
+      "description": "Colpisce il goblin con il tiro per attaccare ed il danno totale dati.",
       "category": "Azione"
     }
   }

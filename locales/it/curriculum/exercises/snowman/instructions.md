@@ -6,7 +6,7 @@ en_md5: a0d177f513d3c260b77e6f5443cb5df4
 
 Eccoci di nuovo con il pupazzo di neve che hai disegnato prima con tre cerchi. Ma questa volta userai le variabili.
 
-Hai lo stesso punto di partenza con i contorni dei cerchi, e abbiamo scritto il codice per i tre cerchi per te (queste righe sono di sola lettura).
+Hai lo stesso punto di partenza con i contorni dei cerchi, ed abbiamo scritto il codice per i tre cerchi per te (queste righe sono di sola lettura).
 
 Devi definire le variabili corrette per risolvere l'esercizio.
 

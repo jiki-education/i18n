@@ -9,31 +9,31 @@
   "tasks": {
     "buildSkyline": {
       "name": "Costruisci lo skyline della città",
-      "description": "Costruisci più edifici di larghezze e altezze casuali per creare uno skyline urbano."
+      "description": "Costruisci più edifici di larghezze ed altezze casuali per creare uno skyline urbano."
     }
   },
   "scenarios": {
     "buildings1": {
       "name": "1 edificio",
-      "description": "Costruisci un singolo edificio con larghezza e altezza casuali."
+      "description": "Costruisci un singolo edificio con larghezza ed altezza casuali."
     },
     "buildings2": {
       "name": "2 edifici",
-      "description": "Costruisci 2 edifici con larghezze e altezze casuali."
+      "description": "Costruisci 2 edifici con larghezze ed altezze casuali."
     },
     "buildings3": {
       "name": "3 edifici",
-      "description": "Costruisci 3 edifici con larghezze e altezze casuali."
+      "description": "Costruisci 3 edifici con larghezze ed altezze casuali."
     },
     "buildings4": {
       "name": "4 edifici",
-      "description": "Costruisci 4 edifici con larghezze e altezze casuali."
+      "description": "Costruisci 4 edifici con larghezze ed altezze casuali."
     }
   },
   "hints": {
     "whereToStart": {
       "question": "Da dove comincio con un esercizio così grande?",
-      "answer": "Scomponi il problema. Il ciclo esterno gestisce un edificio alla volta. All'interno di quel ciclo, disegni tre cose a turno: il piano terra (con l'ingresso), i piani superiori (solo muri e vetro) e il tetto piatto. Fai passare il primo scenario con un solo edificio prima di preoccuparti di più edifici."
+      "answer": "Scomponi il problema. Il ciclo esterno gestisce un edificio alla volta. All'interno di quel ciclo, disegni tre cose a turno: il piano terra (con l'ingresso), i piani superiori (solo muri e vetro) ed il tetto piatto. Fai passare il primo scenario con un solo edificio prima di preoccuparti di più edifici."
     },
     "buildingDimensions": {
       "question": "Come faccio a sapere che aspetto deve avere ogni edificio?",
@@ -48,7 +48,7 @@
       "answer": "Percorri l'edificio una colonna alla volta. La prima e l'ultima colonna sono muri; tutto il resto è vetro; una colonna centrale è l'ingresso. La colonna dell'ingresso si calcola a partire dal bordo sinistro dell'edificio e dalla sua larghezza."
     },
     "upperFloorsAndRoof": {
-      "question": "Come disegno i piani superiori e il tetto?",
+      "question": "Come disegno i piani superiori ed il tetto?",
       "answer": "Ogni piano superiore segue lo stesso schema del piano terra ma senza l'ingresso: muri ai lati, vetro in mezzo. Ricorda che il piano terra conta già come uno dei piani, quindi devi solo impilare i rimanenti sopra di esso, salendo in `y`. Il tetto è poi una fila piena di muri che copre l'intera larghezza, e non conta come un piano."
     },
     "stuckError": {

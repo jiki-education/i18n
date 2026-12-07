@@ -5,8 +5,8 @@
   },
   "tasks": {
     "shootTheAliens": {
-      "name": "Tieni traccia di tutti gli alieni e abbattili",
-      "description": "Usa getStartingAliensInRow() per ottenere le posizioni degli alieni, poi spostati lungo lo schermo e abbattili. Tieni traccia degli alieni che hai già abbattuto aggiornando gli array."
+      "name": "Tieni traccia di tutti gli alieni ed abbattili",
+      "description": "Usa getStartingAliensInRow() per ottenere le posizioni degli alieni, poi spostati lungo lo schermo ed abbattili. Tieni traccia degli alieni che hai già abbattuto aggiornando gli array."
     }
   },
   "scenarios": {
@@ -41,7 +41,7 @@
       "answer": "Tieni traccia della tua posizione orizzontale in una variabile, aggiornandola ogni volta che ti muovi. Quella posizione è l'indice negli array delle righe, quindi `row1[position]` ti dice se c'è un alieno sopra di te nella riga 1."
     },
     "stopDoubleShoot": {
-      "question": "Come faccio a evitare di sparare due volte allo stesso alieno?",
+      "question": "Come faccio ad evitare di sparare due volte allo stesso alieno?",
       "answer": "Dopo aver chiamato `shoot()`, imposta quell'indice nella riga a `false`. La prossima volta nel ciclo la stessa posizione segnalerà che non c'è nessun alieno."
     },
     "whichRowToShoot": {
@@ -51,11 +51,11 @@
   },
   "functions": {
     "moveLeft": {
-      "description": "Muove il laser **di una posizione verso sinistra**. Se provi a uscire dal bordo sinistro dello schermo, perdi la partita!",
+      "description": "Muove il laser **di una posizione verso sinistra**. Se provi ad uscire dal bordo sinistro dello schermo, perdi la partita!",
       "category": "Movimento"
     },
     "moveRight": {
-      "description": "Muove il laser **di una posizione verso destra**. Se provi a uscire dal bordo destro dello schermo, perdi la partita!",
+      "description": "Muove il laser **di una posizione verso destra**. Se provi ad uscire dal bordo destro dello schermo, perdi la partita!",
       "category": "Movimento"
     },
     "shoot": {

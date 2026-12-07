@@ -10,7 +10,7 @@
     "topRight": "Il rettangolo in alto a destra non è corretto.",
     "brickCount": "Il muro deve essere composto esattamente da 55 mattoni.",
     "codeQuality": {
-      "rectangleCalledOnce": "Stai usando la funzione <code>rectangle</code> in più punti del tuo codice. Dovrebbe apparire una sola volta!"
+      "rectangleCalledOnce": "Stai usando la funzione <code>rectangle</code> in più punti del codice. Dovrebbe apparire una sola volta!"
     }
   },
   "tasks": {
@@ -28,15 +28,15 @@
   "hints": {
     "onlyOneRectangleCall": {
       "question": "Posso chiamare `rectangle` una sola volta. Come faccio a disegnare 55 mattoni?",
-      "answer": "Metti l'unica chiamata a `rectangle` dentro un ciclo. A ogni iterazione cambiano x e y in modo che un nuovo mattone venga disegnato in una nuova posizione."
+      "answer": "Metti l'unica chiamata a `rectangle` dentro un ciclo. Ad ogni iterazione cambiano x e y in modo che un nuovo mattone venga disegnato in una nuova posizione."
     },
     "wholeGrid": {
       "question": "Come faccio a disegnare un'intera griglia invece di una sola fila?",
-      "answer": "Usa cicli annidati. Il ciclo esterno scorre le file (cambiando y), e il ciclo interno scorre i mattoni in quella fila (cambiando x)."
+      "answer": "Usa cicli annidati. Il ciclo esterno scorre le file (cambiando y), ed il ciclo interno scorre i mattoni in quella fila (cambiando x)."
     },
     "offsetRows": {
       "question": "Come gestisco il fatto che le file sono sfalsate in modo diverso?",
-      "answer": "Osserva attentamente l'immagine. Una fila su due è spostata lateralmente e ha un numero diverso di mattoni. Quindi dovrai gestire i due tipi di fila in modo diverso, scegliendo una posizione di partenza e un numero di mattoni per ciascuna."
+      "answer": "Osserva attentamente l'immagine. Una fila su due è spostata lateralmente e ha un numero diverso di mattoni. Quindi dovrai gestire i due tipi di fila in modo diverso, scegliendo una posizione di partenza ed un numero di mattoni per ciascuna."
     },
     "oddEven": {
       "question": "Come faccio a capire se il numero di una fila è pari o dispari?",
@@ -44,12 +44,12 @@
     },
     "sizesAndSpacings": {
       "question": "Che dimensioni e spaziature devo usare?",
-      "answer": "Ogni mattone è largo `20` e alto `10`, quindi x aumenta di `20` tra un mattone e l'altro in una fila, e y cambia di `10` tra una fila e l'altra."
+      "answer": "Ogni mattone è largo `20` ed alto `10`, quindi x aumenta di `20` tra un mattone e l'altro in una fila, e y cambia di `10` tra una fila e l'altra."
     }
   },
   "functions": {
     "rectangle": {
-      "description": "Disegna un rettangolo nella posizione (left, top) con la larghezza, l'altezza e il colore specificati",
+      "description": "Disegna un rettangolo nella posizione (left, top) con la larghezza, l'altezza ed il colore specificati",
       "category": "Disegno di forme geometriche"
     }
   }

@@ -6,7 +6,7 @@ en_md5: 0634cd72388bef118e9dd22131a3c1cd
 
 Finora, quando abbiamo parlato di stringhe e numeri, li abbiamo considerati oggetti piuttosto statici.
 
-E anche se lo sono, in realtà possiedono molte funzionalità incorporate che Jiki può usare.
+Ed anche se lo sono, in realtà possiedono molte funzionalità incorporate che Jiki può usare.
 
 Ci sono due tipi di capacità che vedremo: proprietà e metodi.
 

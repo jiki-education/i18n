@@ -1,6 +1,6 @@
 ---
 title: "Costruire array"
-description: "Partire con un array vuoto e usare `push` per aggiungere elementi uno alla volta mentre scorri i dati."
+description: "Partire con un array vuoto ed usare `push` per aggiungere elementi uno alla volta mentre scorri i dati."
 en_md5: c3358ca032f965cf058bb72df37ffbd4
 ---
 

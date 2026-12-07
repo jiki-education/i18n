@@ -15,7 +15,7 @@ Per disegnare rettangoli abbiamo bisogno di conoscere le distanze dall'alto e da
 
 <img src="/static/images/exercise-assets/fix-wall/intro-rectangle.webp" alt="Ripara il muro" style="width: 100%; max-width: 300px; border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 5px; box-shadow: 0 0 3px rgba(0, 0, 0, 0.1); margin-bottom: 8px;" />
 
-Stai sempre disegnando su un'area di disegno di larghezza 100 e altezza 100. Quindi l'angolo in alto a sinistra dell'area di disegno è `0,0` e l'angolo in basso a destra è `100,100`.
+Stai sempre disegnando su un'area di disegno di larghezza 100 ed altezza 100. Quindi l'angolo in alto a sinistra dell'area di disegno è `0,0` e l'angolo in basso a destra è `100,100`.
 
 ### Riparare il muro
 

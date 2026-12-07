@@ -12,8 +12,8 @@ Non ti è sembrato un po' insoddisfacente dover usare `turnLeft()` (gira a sinis
 
 Bene, questa è la tua occasione per rimediare!
 
-Crea una nuova funzione chiamata `turnAround` all'inizio del tuo codice. Non ha input e non restituisce nulla: deve semplicemente chiamare `turnLeft()` due volte.
+Crea una nuova funzione chiamata `turnAround` all'inizio del codice. Non ha input e non restituisce nulla: deve semplicemente chiamare `turnLeft()` due volte.
 
 Poi usa quella funzione nella soluzione, dentro l'istruzione else finale.
 
-Cerca di fare in modo che il tuo programma finale sia di 17 righe di codice in tutto.
+Cerca di fare in modo che il programma finale sia di 17 righe di codice in tutto.

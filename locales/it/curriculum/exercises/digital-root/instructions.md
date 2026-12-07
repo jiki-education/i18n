@@ -1,6 +1,6 @@
 ---
 title: "Radice numerica"
-description: "Riduci un numero a una sola cifra sommando ripetutamente le sue cifre."
+description: "Riduci un numero ad una sola cifra sommando ripetutamente le sue cifre."
 en_md5: 9847d9ea8c4a86ad65869e4f7b4c718e
 ---
 

@@ -19,9 +19,9 @@ Esistono due limiti di messaggi:
 - **Limite giornaliero:** fino a 100 messaggi al giorno.
 - **Limite mensile:** fino a 500 messaggi al mese.
 
-Un "messaggio" è una singola domanda che invii a Jiki. La risposta di Jiki non conta ai fini del limite, contano solo i messaggi che invii tu.
+Un «messaggio» è una singola domanda che invii a Jiki. La risposta di Jiki non conta ai fini del limite, contano solo i messaggi che invii tu.
 
-Quando ti avvicini a un limite, mostreremo un discreto avviso sotto la casella dei messaggi, così non sarai mai colto alla sprovvista.
+Quando ti avvicini ad un limite, mostreremo un discreto avviso sotto la casella dei messaggi, così non sarai mai colto alla sprovvista.
 
 ## Quando i limiti si azzerano
 
@@ -42,7 +42,7 @@ Questi limiti esistono per alcuni motivi:
 
 - **Mantenere Jiki sostenibile.** Ogni risposta dell'AI ha un costo reale. Limiti equi ci permettono di offrire un aiuto AI generoso senza che diventi insostenibile.
 - **Mantenere Jiki veloce per tutti.** Limitare l'uso estremo mantiene il servizio reattivo per tutti gli studenti.
-- **Incoraggiare buone abitudini di apprendimento.** L'obiettivo è che Jiki ti aiuti a sbloccarti e ad andare avanti, non a sostituire lo sforzo produttivo che costruisce una vera comprensione.
+- **Incoraggiare buone abitudini di apprendimento.** L'obiettivo è che Jiki ti aiuti a sbloccarti ed ad andare avanti, non a sostituire lo sforzo produttivo che costruisce una vera comprensione.
 
 ## E se ho bisogno di più?
 

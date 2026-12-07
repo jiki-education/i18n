@@ -36,8 +36,8 @@ Il modo più affidabile per installare VS Code su Linux è scaricare il pacchett
 
 1. Apri [code.visualstudio.com](https://code.visualstudio.com) nel tuo browser.
 2. Clicca **Download for Linux** e scegli il pacchetto che corrisponde alla tua distribuzione:
-   - Scegli il pacchetto **.deb** su sistemi basati su Debian e Ubuntu.
-   - Scegli il pacchetto **.rpm** su sistemi basati su Fedora, Red Hat e openSUSE.
+   - Scegli il pacchetto **.deb** su sistemi basati su Debian ed Ubuntu.
+   - Scegli il pacchetto **.rpm** su sistemi basati su Fedora, Red Hat ed openSUSE.
 3. Apri il pacchetto scaricato con il gestore di installazione del tuo sistema e clicca **Installa**, oppure installalo dal terminale:
    - Su Debian o Ubuntu, esegui `sudo apt install ./<file>.deb` nella cartella in cui l'hai scaricato.
    - Su Fedora o Red Hat, esegui `sudo dnf install ./<file>.rpm` nella cartella in cui l'hai scaricato.
@@ -47,4 +47,4 @@ Il modo più affidabile per installare VS Code su Linux è scaricare il pacchett
 
 In qualunque modo tu l'abbia installato, ora puoi aprire VS Code ogni volta che vuoi scrivere codice. Su Windows e macOS comparirà insieme alle altre applicazioni, e su Linux lo troverai nel menu delle applicazioni.
 
-Fatto. Ora hai un editor di codice a tutti gli effetti installato e sei pronto a iniziare a scrivere codice.
+Fatto. Ora hai un editor di codice a tutti gli effetti installato e sei pronto ad iniziare a scrivere codice.

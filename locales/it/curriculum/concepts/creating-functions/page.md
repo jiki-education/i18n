@@ -35,7 +35,7 @@ Quindi questo è ciò che vogliamo all'interno della nostra funzione.
 
 Ora, aggiungi sotto una riga che dica a Jiki di usare questa funzione. L'hai già visto molte volte.
 
-E poi il nostro compito sarà racchiudere tutte queste prime cinque righe in una funzione, in modo che quando Jiki usa `walk5`, siano proprio quelle prime cinque righe di codice a essere eseguite.
+E poi il nostro compito sarà racchiudere tutte queste prime cinque righe in una funzione, in modo che quando Jiki usa `walk5`, siano proprio quelle prime cinque righe di codice ad essere eseguite.
 
 Per trasformare queste cinque righe in una funzione, questi cinque `move` in una funzione, dobbiamo usare una nuova parola chiave: la parola chiave `function`.
 
@@ -56,7 +56,7 @@ Quando Jiki vede la parola chiave `function`, andrà a costruire una nuova macch
 <img
   class="concept-image"
   src="/static/images/concept-assets/creating-functions/jiki-machine-whiteboard.webp"
-  alt="Jiki in piedi accanto a una nuova macchina con una lavagna al suo interno per scrivere le istruzioni della funzione"
+  alt="Jiki in piedi accanto ad una nuova macchina con una lavagna al suo interno per scrivere le istruzioni della funzione"
   width="500"
   height="396"
 />

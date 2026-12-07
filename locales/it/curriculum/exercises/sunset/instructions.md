@@ -10,8 +10,8 @@ Il tuo compito è animare una scena del tramonto che duri 100 iterazioni. Dovreb
 
 Abbiamo disegnato la scena iniziale per te. Devi animare alcune cose, usando lo stile flip-book che hai imparato nell'ultimo video:
 
-- **La dimensione del sole**: Deve iniziare con un raggio di 5 e crescere di 0,2 a ogni iterazione.
-- **La posizione del sole**: Ha un centro iniziale di (50, 10) e deve scendere nel cielo di 1 a ogni iterazione.
+- **La dimensione del sole**: Deve iniziare con un raggio di 5 e crescere di 0,2 ad ogni iterazione.
+- **La posizione del sole**: Ha un centro iniziale di (50, 10) e deve scendere nel cielo di 1 ad ogni iterazione.
 - **Il colore del sole**: Anima il passaggio dal giallo all'arancione usando RGB. Puoi scegliere i valori che preferisci, ma noi ti consigliamo di partire da `255, 237, 0` e ridurre il verde per un bell'effetto.
 - **Il colore del cielo**: Usa HSL per animare il colore del cielo. Dovrai aumentare la tonalità (_hue_ in inglese) durante l'animazione. Scegli i valori che ti sembrano belli. Noi abbiamo scelto un tramonto rosa nell'animazione qui sopra, ma puoi scegliere tantissime atmosfere diverse!
 

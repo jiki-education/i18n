@@ -26,4 +26,4 @@ Tutte queste variabili devono usare `radius` o `center` (ad esempio una formula 
 
 ### Verifica la reattività
 
-Mentre lavori, puoi cambiare il raggio da `2` a `12` per vedere se tutto si ridimensiona correttamente. Se il tuo codice è corretto, dovresti vedere ogni cosa scalare in modo ordinato attorno al centro dell'immagine!
+Mentre lavori, puoi cambiare il raggio da `2` a `12` per vedere se tutto si ridimensiona correttamente. Se il codice è corretto, dovresti vedere ogni cosa scalare in modo ordinato attorno al centro dell'immagine!

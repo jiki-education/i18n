@@ -32,7 +32,7 @@ draw(0, "Monday", ["cloud", "snow"])
 
 ## Cosa significa ogni descrizione
 
-Ogni descrizione corrisponde a un array preciso di simboli:
+Ogni descrizione corrisponde ad un array preciso di simboli:
 
 - `"Sunny ☀️"`: `["sun"]`
 - `"Dull 😴"`: `["cloud"]`

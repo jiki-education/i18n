@@ -10,12 +10,12 @@ Prendi tutti i vestiti puliti dai tuoi cassetti e li metti in un cesto. Poi vai 
 
 Ora hai due cesti e vuoi controllare se ogni calzino ha il suo paio oppure no.
 
-Scrivi una funzione chiamata `matchingSocks` (abbinare i calzini). Prende due input: il cesto pulito e il cesto sporco, entrambi come array di stringhe. Restituisci un array con tutte le paia di calzini.
+Scrivi una funzione chiamata `matchingSocks` (abbinare i calzini). Prende due input: il cesto pulito ed il cesto sporco, entrambi come array di stringhe. Restituisci un array con tutte le paia di calzini.
 
 Per esempio:
 
 - Se il cesto pulito contiene: `["left blue sock", "green sweater"]`
-- E il cesto sporco contiene: `["blue shorts", "right blue sock", "left green sock"]`
+- Ed il cesto sporco contiene: `["blue shorts", "right blue sock", "left green sock"]`
 - Dovresti restituire `["blue socks"]`
 
 Le descrizioni seguono queste regole:
@@ -26,7 +26,7 @@ Le descrizioni seguono queste regole:
 
 ### Metodi
 
-Questo esercizio contiene molti metodi per stringhe e array che puoi usare per semplificarti un po' la vita. Dai un'occhiata a tutte le descrizioni qui sotto per vedere cosa hai a disposizione nella tua cassetta degli attrezzi per questa sfida.
+Questo esercizio contiene molti metodi per stringhe ed array che puoi usare per semplificarti un po' la vita. Dai un'occhiata a tutte le descrizioni qui sotto per vedere cosa hai a disposizione nella tua cassetta degli attrezzi per questa sfida.
 
 ### Bonus
 

@@ -1,10 +1,10 @@
 ---
 title: "Completa il muro"
-description: "Posare una fila di mattoni usando un ciclo e una variabile di posizione."
+description: "Posare una fila di mattoni usando un ciclo ed una variabile di posizione."
 en_md5: 6d13bb1ad8a10de21422bd597308f7dd
 ---
 
-Nel primo esercizio di disegno che hai completato, hai usato la funzione `rectangle` (rettangolo) per riempire alcuni spazi vuoti in un muro. In questo esercizio, riprendiamo quel concetto usando un ciclo per aggiungere la fila superiore a un muro.
+Nel primo esercizio di disegno che hai completato, hai usato la funzione `rectangle` (rettangolo) per riempire alcuni spazi vuoti in un muro. In questo esercizio, riprendiamo quel concetto usando un ciclo per aggiungere la fila superiore ad un muro.
 
 Tutte le file tranne quella superiore sono già complete. Devi aggiungere la fila finale di 5 mattoni. Il muro finale dovrebbe apparire così:
 
@@ -13,7 +13,7 @@ Tutte le file tranne quella superiore sono già complete. Devi aggiungere la fil
 Ecco cosa devi sapere:
 
 - Ogni mattone è alto 10 e largo 20.
-- La funzione `rectangle` può apparire solo una volta nel tuo codice!
+- La funzione `rectangle` può apparire solo una volta nel codice!
 - Il colore corretto è `"brick"`.
 
-Riprendi le idee che hai usato di recente e andrà tutto bene. Buona fortuna!
+Riprendi le idee che hai usato di recente ed andrà tutto bene. Buona fortuna!

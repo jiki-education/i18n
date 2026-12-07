@@ -4,7 +4,7 @@ description: "Cerca pepite d'oro in un fiume e vendi quello che trovi."
 en_md5: 8bde716ada0b3c0edb30f1ae680448f0
 ---
 
-Prima che la California diventasse la patria della tecnologia, era la patria dell'oro! Oltre 300.000 persone arrivarono e iniziarono a cercare nei fiumi piccole pepite d'oro da vendere.
+Prima che la California diventasse la patria della tecnologia, era la patria dell'oro! Oltre 300.000 persone arrivarono ed iniziarono a cercare nei fiumi piccole pepite d'oro da vendere.
 
 In questo esercizio costruirai un robot che va a setacciare l'oro.
 

@@ -23,7 +23,7 @@ Poi, scrivi una funzione `whatAmI(string)` (cosa sono) che usa quelle funzioni a
 
 ### Compiti bonus
 
-Ci sono molti modi validi per risolvere questo esercizio. Potresti provare a usare un'istruzione `continue`, ma ci sono molte altre buone soluzioni.
+Ci sono molti modi validi per risolvere questo esercizio. Potresti provare ad usare un'istruzione `continue`, ma ci sono molte altre buone soluzioni.
 
 C'è anche un compito bonus che ti sfida a risolvere tutto l'esercizio in 42 righe di codice o meno. Quel limite non è necessariamente la soluzione più adatta. Un paio di righe in più probabilmente dà una soluzione migliore, e ci sono anche soluzioni più corte. Ma è un buon obiettivo per mettere alla prova le tue capacità.
 

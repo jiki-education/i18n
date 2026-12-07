@@ -18,7 +18,7 @@ Quando inizi a scrivere codice sul tuo computer, hai bisogno di un posto dove sc
 
 Un editor di codice è un tipo di editor di testo. Lavora con testo semplice e non aggiunge mai formattazione nascosta, quindi quello che scrivi è esattamente ciò che il computer vede. La differenza è che un editor di codice è un editor di testo costruito appositamente per il codice. Oltre al testo semplice, capisce la struttura di ciò che stai scrivendo e ti aiuta in modi che un elaboratore di testi non potrebbe mai fare:
 
-- **Evidenziazione della sintassi** colora le diverse parti del tuo codice, così è più facile da leggere e individuare gli errori.
+- **Evidenziazione della sintassi** colora le diverse parti del tuo codice, così è più facile da leggere ed individuare gli errori.
 - **Indentazione automatica** mantiene il codice allineato in modo ordinato, cosa molto importante in molti linguaggi di programmazione.
 - **Segnalazione degli errori** indica i problemi, spesso ancor prima di eseguire il programma.
 - **Completamento automatico** suggerisce il resto di ciò che stai scrivendo, quindi scrivi più velocemente e fai meno errori di battitura.
@@ -40,4 +40,4 @@ Non hai bisogno di nessuno di questi per seguire Jiki, ma li incontrerai, quindi
 - <a href="https://www.jetbrains.com/ides/" target="_blank" rel="noopener noreferrer">JetBrains IDEs</a> (come <a href="https://www.jetbrains.com/pycharm/" target="_blank" rel="noopener noreferrer">PyCharm</a> e <a href="https://www.jetbrains.com/idea/" target="_blank" rel="noopener noreferrer">IntelliJ IDEA</a>) sono strumenti potenti e più pesanti, pensati per sviluppatori professionisti che lavorano su grandi progetti.
 - <a href="https://www.vim.org" target="_blank" rel="noopener noreferrer">Vim</a> e <a href="https://neovim.io" target="_blank" rel="noopener noreferrer">Neovim</a> sono editor guidati da tastiera che vivono nel terminale. Sono molto amati dagli sviluppatori esperti, ma hanno una curva di apprendimento ripida.
 
-Il nostro consiglio mentre stai imparando è semplice: inizia con VS Code, prendi confidenza con la scrittura del codice, e in seguito esplora gli altri una volta che saprai cosa ti piace.
+Il nostro consiglio mentre stai imparando è semplice: inizia con VS Code, prendi confidenza con la scrittura del codice, ed in seguito esplora gli altri una volta che saprai cosa ti piace.

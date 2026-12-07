@@ -21,7 +21,7 @@ Il tuo compito è percorrere il sentiero, comporre la poesia e poi recitarla.
 
 - Le **parole** vanno nella poesia, con uno **spazio tra una parola e l'altra**.
 - Gli **elementi decorativi** non fanno parte della poesia e vanno ignorati.
-- Un **apostrofo** occupa una casella tutta sua e unisce le parole ai suoi lati. `heart`, poi `'` e poi `s` diventa `heart's`.
+- Un **apostrofo** occupa una casella tutta sua ed unisce le parole ai suoi lati. `heart`, poi `'` e poi `s` diventa `heart's`.
 - Anche la **virgola** occupa una casella tutta sua. Si attacca alla parola che la precede, ma dopo c'è comunque uno spazio.
 - Il poeta smette di camminare quando raggiunge la **bandiera a scacchi**, oppure non appena ha raccolto **sette parole**. Vale quella che si verifica per prima.
 - Ogni volta che il poeta si ferma, in qualunque modo lo faccia, recita ciò che ha raccolto. Puoi chiamare `recite()` **solo una volta**.

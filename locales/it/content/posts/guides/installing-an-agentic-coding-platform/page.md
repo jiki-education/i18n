@@ -3,7 +3,7 @@ title: "Installare una piattaforma di agentic coding"
 excerpt: "Istruzioni passo passo per installare OpenCode, effettuare l'accesso e scegliere un modello IA, con opzioni che non costano nulla."
 tags: ["agentic-coding", "installazione"]
 seo:
-  description: "Una guida per principianti all'installazione di OpenCode, la piattaforma di agentic coding che consigliamo, con opzioni gratuite di modelli IA tramite Zen e il piano Go a basso costo."
+  description: "Una guida per principianti all'installazione di OpenCode, la piattaforma di agentic coding che consigliamo, con opzioni gratuite di modelli IA tramite Zen ed il piano Go a basso costo."
   keywords:
     [
       "opencode",
@@ -20,7 +20,7 @@ en_md5: a5c3efc92432a167085818beba5b6bc7
 
 ## Introduzione
 
-Una piattaforma di agentic coding è uno strumento che permette a un'IA di lavorare sul codice insieme a te: leggendo file, apportando modifiche ed eseguendo comandi sul tuo computer. Se questa frase ti è nuova, inizia con la nostra guida su [cos'è l'agentic coding](/guides/what-is-agentic-coding) e torna qui quando sarai pronto a installarne una.
+Una piattaforma di agentic coding è uno strumento che permette ad un'IA di lavorare sul codice insieme a te: leggendo file, apportando modifiche ed eseguendo comandi sul tuo computer. Se questa frase ti è nuova, inizia con la nostra guida su [cos'è l'agentic coding](/guides/what-is-agentic-coding) e torna qui quando sarai pronto ad installarne una.
 
 Questa guida ti accompagnerà nell'installazione di **OpenCode**, nell'accesso e nella scelta di un modello IA. Devi farlo solo una volta e puoi fare tutto senza spendere soldi.
 
@@ -28,7 +28,7 @@ Questa guida ti accompagnerà nell'installazione di **OpenCode**, nell'accesso e
 
 Ci sono diversi buoni strumenti di agentic coding, tra cui Claude Code (Anthropic) e Codex (OpenAI). Sono tutti molto simili da usare, quindi nulla di ciò che impari andrà perso se in futuro vorrai cambiare. Detto questo, ti consigliamo **[OpenCode](https://opencode.ai)** mentre stai imparando, per tre motivi:
 
-- **Puoi usarlo gratuitamente.** È l'unico strumento di questo tipo, al momento, a offrire un livello gratuito affidabile, stabile e realmente utilizzabile, destinato a non scomparire.
+- **Puoi usarlo gratuitamente.** È l'unico strumento di questo tipo, al momento, ad offrire un livello gratuito affidabile, stabile e realmente utilizzabile, destinato a non scomparire.
 - **Funziona con quasi tutti i modelli IA.** Puoi iniziare con i modelli gratuiti e provare quelli più avanzati in seguito, se vorrai esplorare, senza cambiare strumento.
 - **Funziona nel terminale**, che è il modo in cui la maggior parte degli sviluppatori professionisti usa questi strumenti, quindi stai imparando il modo "vero". E puoi eseguirlo all'interno di VS Code, così si trova proprio accanto al tuo codice.
 
@@ -39,14 +39,14 @@ Puoi usare OpenCode in due modi, e questa guida ti prepara per entrambi:
 
 ## Quanto costa
 
-OpenCode di per sé non costa nulla. Quello per cui puoi scegliere di pagare è il modello IA che fa il ragionamento. Quando connetti OpenCode a un modello, vedrai due opzioni del team di OpenCode:
+OpenCode di per sé non costa nulla. Quello per cui puoi scegliere di pagare è il modello IA che fa il ragionamento. Quando connetti OpenCode ad un modello, vedrai due opzioni del team di OpenCode:
 
 - **Zen** offre alcuni modelli gratuitamente. Sono gratis perché le aziende che li producono li stanno promuovendo, il che significa che la selezione cambia nel tempo e le tue conversazioni potrebbero essere usate per migliorare i modelli. È un compromesso accettabile per gli esercizi di apprendimento, ma non incollare nulla di privato o personale.
-- **Go** è un abbonamento: **10 $/mese** (con il primo mese a 5 $) per un accesso generoso a un insieme di modelli molto più potenti. Non ti serve dal primo giorno. Inizia con i modelli gratuiti di Zen e passa a Go se raggiungi i limiti.
+- **Go** è un abbonamento: **10 $/mese** (con il primo mese a 5 $) per un accesso generoso ad un insieme di modelli molto più potenti. Non ti serve dal primo giorno. Inizia con i modelli gratuiti di Zen e passa a Go se raggiungi i limiti.
 
 ## Quale modello scegliere?
 
-Se non sei sicuro di cosa sia un "modello", la nostra guida ai [concetti chiave dell'agentic coding](/guides/key-agentic-coding-concepts) lo spiega bene. In breve: il modello è il "cervello" vero e proprio dell'IA, e modelli diversi sono più intelligenti, veloci o economici di altri.
+Se non sei sicuro di cosa sia un «modello», la nostra guida ai [concetti chiave dell'agentic coding](/guides/key-agentic-coding-concepts) lo spiega bene. In breve: il modello è il "cervello" vero e proprio dell'IA, e modelli diversi sono più intelligenti, veloci o economici di altri.
 
 All'interno di OpenCode puoi cambiare modello in qualsiasi momento digitando `/models`. Il nostro consiglio:
 
@@ -64,12 +64,12 @@ Ti servono due cose:
 
 ## Installare OpenCode
 
-Installare OpenCode è un unico comando nel terminale. Se non hai mai usato un terminale prima, questo è un bel primo assaggio: scrivi un'istruzione e il computer esegue il lavoro.
+Installare OpenCode è un unico comando nel terminale. Se non hai mai usato un terminale prima, questo è un bel primo assaggio: scrivi un'istruzione ed il computer esegue il lavoro.
 
 ### Windows
 
-1. Apri VS Code, connettilo a WSL (Ctrl+Shift+P, poi **WSL: Connect to WSL**) e apri un terminale (menu Terminal, quindi **New Terminal**).
-2. Copia e incolla questo comando nel terminale e premi Invio:
+1. Apri VS Code, connettilo a WSL (Ctrl+Shift+P, poi **WSL: Connect to WSL**) ed apri un terminale (menu Terminal, quindi **New Terminal**).
+2. Copia ed incolla questo comando nel terminale e premi Invio:
    ```
    curl -fsSL https://opencode.ai/install | bash
    ```
@@ -78,7 +78,7 @@ Installare OpenCode è un unico comando nel terminale. Se non hai mai usato un t
 ### macOS
 
 1. Apri **Terminale** (premi Cmd+Spazio, digita "terminale" e premi Invio) oppure apri un terminale all'interno di VS Code (menu Terminal, quindi **New Terminal**).
-2. Copia e incolla questo comando nel terminale e premi Invio:
+2. Copia ed incolla questo comando nel terminale e premi Invio:
    ```
    curl -fsSL https://opencode.ai/install | bash
    ```
@@ -87,7 +87,7 @@ Installare OpenCode è un unico comando nel terminale. Se non hai mai usato un t
 ### Linux
 
 1. Apri il terminale, oppure aprine uno all'interno di VS Code (menu Terminal, quindi **New Terminal**).
-2. Copia e incolla questo comando nel terminale e premi Invio:
+2. Copia ed incolla questo comando nel terminale e premi Invio:
    ```
    curl -fsSL https://opencode.ai/install | bash
    ```
@@ -99,7 +99,7 @@ Installare OpenCode è un unico comando nel terminale. Se non hai mai usato un t
 
 Ora apri OpenCode e connettilo a Zen in modo che abbia un modello con cui parlare:
 
-1. In VS Code, apri una cartella che contiene del codice (qualsiasi tuo progetto di pratica va benissimo) e apri un terminale (menu Terminal, quindi **New Terminal**).
+1. In VS Code, apri una cartella che contiene del codice (qualsiasi tuo progetto di pratica va benissimo) ed apri un terminale (menu Terminal, quindi **New Terminal**).
 2. Digita `opencode` e premi Invio. L'interfaccia di OpenCode apparirà nel pannello del terminale, proprio accanto al tuo codice. (La prima volta che lo fai, installerà anche una piccola estensione di VS Code che connette i due, così OpenCode può vedere quale file hai aperto.)
 3. La prima volta che lo esegui, apparirà un elenco intitolato "Connect a provider". (Se non ti viene mostrato, digita `/connect` per richiamarlo.) Usa i tasti freccia per scegliere **OpenCode Zen (Recommended)** e premi Invio.
 
@@ -112,7 +112,7 @@ Ora apri OpenCode e connettilo a Zen in modo che abbia un modello con cui parlar
 
 <figure class="post-figure" style="max-width:500px">
   <img src="/images/guides/installing-an-agentic-coding-platform/zen-api-key.webp" alt="OpenCode che richiede una chiave API, con l'istruzione di andare su opencode.ai/zen per ottenerla" />
-  <figcaption>Ottieni la tua chiave da opencode.ai/zen e incollala qui.</figcaption>
+  <figcaption>Ottieni la tua chiave da opencode.ai/zen ed incollala qui.</figcaption>
 </figure>
 
 5. Infine, ti mostrerà l'elenco dei modelli, con quelli gratuiti contrassegnati da **Free** sulla destra. Scegline uno tra quelli (come abbiamo detto sopra, al momento in cui scriviamo **DeepSeek V4 Flash Free** è un'ottima scelta). Puoi cambiare modello in qualsiasi momento digitando `/models`.

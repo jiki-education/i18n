@@ -10,7 +10,7 @@ Questo esercizio è una versione più complessa del precedente esercizio sul Pan
 
 Crea una funzione chiamata `isPangram` (verifica se la frase è un pangramma) che riceve una frase come stringa e restituisce un valore booleano che indica se è un pangramma oppure no.
 
-Ti abbiamo fornito il tuo codice precedente come punto di partenza.
+Ti abbiamo fornito il codice precedente come punto di partenza.
 
 ### Funzioni ausiliarie
 

@@ -1,12 +1,12 @@
 ---
 title: "Metodi"
-description: "Funzioni che appartengono a un valore e vengono chiamate con la notazione con il punto, come `\"Jeremy\".includes(\"e\")` o `\"Jeremy\".toUpperCase()`."
+description: "Funzioni che appartengono ad un valore e vengono chiamate con la notazione con il punto, come `\"Jeremy\".includes(\"e\")` o `\"Jeremy\".toUpperCase()`."
 en_md5: 37c097a81459cd2ff4ae684559bd4311
 ---
 
 Finora, quando abbiamo parlato di stringhe o numeri, li abbiamo trattati come elementi piuttosto statici.
 
-E anche se lo sono, in realtà hanno molte funzionalità incorporate che Jiki può usare.
+Ed anche se lo sono, in realtà hanno molte funzionalità incorporate che Jiki può usare.
 
 E man mano che andiamo avanti, impareremo queste funzionalità, queste specie di capacità che hanno e che ti semplificano la vita.
 
@@ -26,7 +26,7 @@ Quindi possiamo scrivere:
 "Jeremy".includes("e") // true
 ```
 
-E otterremo `true`, perché `"Jeremy"` contiene una `"e"`.
+Ed otterremo `true`, perché `"Jeremy"` contiene una `"e"`.
 
 <img
   class="concept-image"

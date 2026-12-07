@@ -15,7 +15,7 @@ La tonalità è la sfumatura di colore che desideri, e va da 0 a 360. Immagina u
 <img
   class="concept-image"
   src="/static/images/concept-assets/hsl/hsl-hue-wheel.webp"
-  alt="Una ruota dei colori e un arcobaleno che mostrano che 0 è rosso, 120 è verde e 240 è blu"
+  alt="Una ruota dei colori ed un arcobaleno che mostrano che 0 è rosso, 120 è verde e 240 è blu"
   width="500"
   height="398"
 />

@@ -29,7 +29,7 @@ Un'altra cosa collegata a questo. A volte avrai una variabile che è true e vuoi
 <img
   class="concept-image"
   src="/static/images/concept-assets/logical-not/pong-court.webp"
-  alt="Un campo in stile Pong con racchette e una pallina che rimbalza da un lato all'altro, per illustrare l'inversione di una variabile movingRight"
+  alt="Un campo in stile Pong con racchette ed una pallina che rimbalza da un lato all'altro, per illustrare l'inversione di una variabile movingRight"
   width="500"
   height="352"
 />

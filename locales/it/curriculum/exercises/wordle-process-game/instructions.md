@@ -10,9 +10,9 @@ Una volta completato questo esercizio, sbloccherai una **Sfida Premium** in cui 
 
 ### Questo esercizio
 
-Per ora devi creare una funzione chiamata `processGame(target, guesses)` (elabora la partita) che accetta due input: la parola segreta da indovinare e un array dei tentativi fatti dal giocatore.
+Per ora devi creare una funzione chiamata `processGame(target, guesses)` (elabora la partita) che accetta due input: la parola segreta da indovinare ed un array dei tentativi fatti dal giocatore.
 
-Devi calcolare lo stato di ogni riga e poi chiamare la funzione `colorRow(row, states)` (colora la riga) con il numero di riga (`1-6`) e un array di stati, uno per ogni lettera.
+Devi calcolare lo stato di ogni riga e poi chiamare la funzione `colorRow(row, states)` (colora la riga) con il numero di riga (`1-6`) ed un array di stati, uno per ogni lettera.
 
 Per esempio, se chiamassimo `processGame("crane", ["spoil", "trace", "crane"])`, ci aspetteremmo che il codice usasse la funzione `colorRow` tre volte:
 
@@ -35,7 +35,7 @@ Se una lettera compare due volte in un tentativo ma solo una volta nella parola 
 
 La stessa idea si estende: se una lettera compare tre volte nel tentativo e due nella parola, due vengono colorate e la terza diventa grigia.
 
-Esegui il secondo scenario bonus e osserva la riga `"swiss"`. La parola segreta è `"swims"`, che contiene due `"s"`, ed entrambe sono già verdi: quella all'inizio e quella alla fine. Ma il codice colora anche la quarta casella di giallo, il che dice al giocatore che c'è _un'altra_ `"s"` ancora da trovare. Non ce n'è un'altra. Quella quarta casella dovrebbe essere grigia.
+Esegui il secondo scenario bonus ed osserva la riga `"swiss"`. La parola segreta è `"swims"`, che contiene due `"s"`, ed entrambe sono già verdi: quella all'inizio e quella alla fine. Ma il codice colora anche la quarta casella di giallo, il che dice al giocatore che c'è _un'altra_ `"s"` ancora da trovare. Non ce n'è un'altra. Quella quarta casella dovrebbe essere grigia.
 
 Devi risolvere parzialmente il problema nel primo scenario bonus (quindi parti da lì!), per poi risolverlo completamente nel secondo.
 

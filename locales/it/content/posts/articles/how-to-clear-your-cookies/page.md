@@ -18,7 +18,7 @@ Se preferisci non perdere gli accessi ad altri siti, ogni browser ti consente di
 2. Fai clic sul lucchetto (o sull'icona "tune") a sinistra della barra degli indirizzi.
 3. Scegli **Impostazioni sito**.
 4. Accanto a **Cookie e dati dei siti**, fai clic su **Elimina dati**.
-5. Ricarica la pagina e accedi di nuovo.
+5. Ricarica la pagina ed accedi di nuovo.
 
 ## Safari (Mac)
 
@@ -26,22 +26,22 @@ Se preferisci non perdere gli accessi ad altri siti, ogni browser ti consente di
 2. Fai clic sulla scheda **Privacy**.
 3. Fai clic su **Gestisci dati siti web**.
 4. Cerca **jiki.io**, selezionalo e fai clic su **Rimuovi**.
-5. Chiudi la finestra delle impostazioni, ricarica Jiki e accedi di nuovo.
+5. Chiudi la finestra delle impostazioni, ricarica Jiki ed accedi di nuovo.
 
 ## Firefox
 
 1. Apri Firefox e vai a [https://jiki.io](https://jiki.io).
 2. Fai clic sul lucchetto a sinistra della barra degli indirizzi.
 3. Scegli **Cancella cookie e dati dei siti**.
-4. Conferma, quindi ricarica la pagina e accedi di nuovo.
+4. Conferma, quindi ricarica la pagina ed accedi di nuovo.
 
 ## Microsoft Edge
 
 1. Apri Edge e vai a [https://jiki.io](https://jiki.io).
 2. Fai clic sul lucchetto a sinistra della barra degli indirizzi.
-3. Scegli **Cookie e autorizzazioni sito** poi **Gestisci cookie e dati dei siti**.
+3. Scegli **Cookie ed autorizzazioni sito** poi **Gestisci cookie e dati dei siti**.
 4. Trova **jiki.io**, fai clic sull'icona del cestino e conferma.
-5. Ricarica la pagina e accedi di nuovo.
+5. Ricarica la pagina ed accedi di nuovo.
 
 ## Browser mobile
 

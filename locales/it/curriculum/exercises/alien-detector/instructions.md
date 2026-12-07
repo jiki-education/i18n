@@ -1,6 +1,6 @@
 ---
 title: "Rilevatore di alieni"
-description: "Muovi il laser da sinistra a destra e abbatti gli alieni."
+description: "Muovi il laser da sinistra a destra ed abbatti gli alieni."
 en_md5: c38eb1c7876bdff1fc61e9fa0c455e48
 ---
 

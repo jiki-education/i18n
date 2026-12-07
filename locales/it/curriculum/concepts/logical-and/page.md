@@ -10,7 +10,7 @@ Potresti usare un'istruzione if annidata (_nested_ in inglese), un po' come i ci
 
 Per fortuna, c'è un modo più semplice: usare condizioni composte. Invece di controllare una sola cosa nella condizione, possiamo controllare due, tre o più cose. E per farlo, dobbiamo usare la parola chiave `and`. Ora, purtroppo, in JavaScript la parola chiave `and` non è davvero `"and"`, come succede in alcuni linguaggi. Invece, devi mettere due e commerciali `&&` (ampersand in inglese) una accanto all'altra. Dovrai ricordartelo: è un po' fastidioso, ma ci farai l'abitudine.
 
-Quindi possiamo usarlo per creare una condizione più complessa. Possiamo dire che se `age` è maggiore di `20` e `outfit` è `"disco"`, allora andiamo avanti. Se `age` è minore di `20` o `outfit` non è `"disco"`, allora l'intera condizione risulta falsa. Se hai mai studiato logica, magari hai fatto un po' di elettronica o matematica più avanzata, allora questo ti sembrerà molto naturale. Altrimenti, lo imparerai in fretta.
+Quindi possiamo usarlo per creare una condizione più complessa. Possiamo dire che se `age` è maggiore di `20` ed `outfit` è `"disco"`, allora andiamo avanti. Se `age` è minore di `20` o `outfit` non è `"disco"`, allora l'intera condizione risulta falsa. Se hai mai studiato logica, magari hai fatto un po' di elettronica o matematica più avanzata, allora questo ti sembrerà molto naturale. Altrimenti, lo imparerai in fretta.
 
 ```javascript
 if (age > 20 && outfit === "disco") {
@@ -18,7 +18,7 @@ if (age > 20 && outfit === "disco") {
 }
 ```
 
-C'è una cosa che fa inciampare le persone sia con and che con or: ogni lato della condizione e/o deve essere un confronto completo. Quindi, anche se confronti la stessa variabile su entrambi i lati, devi ripeterla. Non puoi scrivere "if age è maggiore di 13 e minore di 20". Devi scrivere "if age è maggiore di 13 e age è minore di 20". Entrambi i lati devono essere confronti completi.
+C'è una cosa che fa inciampare le persone sia con and che con or: ogni lato della condizione e/o deve essere un confronto completo. Quindi, anche se confronti la stessa variabile su entrambi i lati, devi ripeterla. Non puoi scrivere «if age è maggiore di 13 e minore di 20». Devi scrivere «if age è maggiore di 13 ed age è minore di 20». Entrambi i lati devono essere confronti completi.
 
 ```javascript
 if (age > 13 && age < 20)

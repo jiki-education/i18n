@@ -12,7 +12,7 @@ Avrai probabilmente appena notato una **sfida** e ti starai chiedendo di cosa si
 
 Le sfide sono **esercizi più difficili e più sostanziosi** che ti spingono oltre rispetto a quelli normali. Mentre la maggior parte degli esercizi si concentra sull'esercitare un concetto o una tecnica specifica, le sfide ti chiedono di fare uno sforzo in più e mettere davvero alla prova le tue abilità.
 
-Pensa agli esercizi come a un modo per costruire ogni abilità, e alle sfide come a un modo per spingere quelle abilità più in là. Sono pensate per **metterti alla prova** e offrirti una vera sfida, che dà soddisfazione affrontare.
+Pensa agli esercizi come ad un modo per costruire ogni abilità, ed alle sfide come ad un modo per spingere quelle abilità più in là. Sono pensate per **metterti alla prova** ed offrirti una vera sfida, che dà soddisfazione affrontare.
 
 Le sfide sono riservate esclusivamente agli [utenti Premium](/premium)
 
@@ -43,6 +43,6 @@ Sono ottime per:
 - **Non stressartene.** Sono pensate per essere impegnative, ed è assolutamente normale non riuscirci subito.
 - **Usa ciò che sai.** Non ti servono tecniche segrete: tutto ciò che hai imparato finora è sufficiente.
 - **Tornaci sopra.** Se ti blocchi, vai avanti con gli esercizi normali per imparare qualcosa in più, poi torna a provarci. Probabilmente la seconda volta ti sembrerà più facile.
-- **Rivisita le sfide già completate.** Anche dopo averne completata una, puoi sempre tornare e provare a migliorare la tua soluzione man mano che impari cose nuove.
+- **Rivisita le sfide già completate.** Anche dopo averne completata una, puoi sempre tornare e provare a migliorare la soluzione man mano che impari cose nuove.
 
-Le sfide sono lì per metterti alla prova, aiutarti a crescere e, si spera, farti divertire parecchio. Goditele!
+Le sfide sono lì per metterti alla prova, aiutarti a crescere e, si spera, offrire tanto divertimento. Goditele!

@@ -3,7 +3,7 @@ title: "Come entrare nel settore tech nel 2026"
 excerpt: "Per 30 anni, il codice è stato il guardiano per entrare nel settore tech. Ora che i LLM lo scrivono per te, la strada è cambiata. Ecco come entrare davvero nel settore tech nel 2026."
 tags: ["jiki", "learn-to-code", "llms", "beginners", "careers"]
 seo:
-  description: "Un tempo il codice era il guardiano per entrare nel settore tech. Nel 2026, i LLM scrivono il codice e il tuo valore sta nel saper costruire le cose bene. Ecco come entrare nel settore tech."
+  description: "Un tempo il codice era il guardiano per entrare nel settore tech. Nel 2026, i LLM scrivono il codice ed il tuo valore sta nel saper costruire le cose bene. Ecco come entrare nel settore tech."
   keywords:
     ["come entrare nel settore tech", "entrare nel settore tech nel 2026", "imparare a programmare", "carriere nel settore tech", "programmare con l'IA", "LLM", "jiki"]
 en_md5: 97e72fe48a7ff5994923a94cd0220620
@@ -11,9 +11,9 @@ en_md5: 97e72fe48a7ff5994923a94cd0220620
 
 ## Introduzione
 
-Riuscire a creare è una delle grandi gioie della vita. Non sono mai stato bravo a disegnare o dipingere, ma per 30 anni il codice è stato il mio strumento preferito per creare. Mi ha permesso di costruire prodotti che aiutano milioni di persone, è stato uno sfogo per la mia creatività e un luogo in cui mettermi alla prova intellettualmente.
+Riuscire a creare è una delle grandi gioie della vita. Non sono mai stato bravo a disegnare o dipingere, ma per 30 anni il codice è stato il mio strumento preferito per creare. Mi ha permesso di costruire prodotti che aiutano milioni di persone, è stato uno sfogo per la mia creatività ed un luogo in cui mettermi alla prova intellettualmente.
 
-E in quei 30 anni, **la strada per entrare nel settore tech è stata stabile:**
+Ed in quei 30 anni, **la strada per entrare nel settore tech è stata stabile:**
 
 1. Impara le basi della programmazione.
 2. Inizia a creare cose semplici.
@@ -21,13 +21,13 @@ E in quei 30 anni, **la strada per entrare nel settore tech è stata stabile:**
 4. Crea cose più complesse.
 5. Torna al punto 3 (ripeti all'infinito!)
 
-A un certo punto, saresti stato pronto per candidarti per un lavoro. E saresti stato valutato su quanto bene conoscevi un linguaggio o un algoritmo o sapevi manipolare le strutture dati.
+Ad un certo punto, saresti stato pronto per candidarti per un lavoro. E saresti stato valutato su quanto bene conoscevi un linguaggio o un algoritmo o sapevi manipolare le strutture dati.
 
 **Il codice è sempre stato il guardiano**. L'unica cosa che dovevi padroneggiare per poter fare qualsiasi cosa. Non potevi letteralmente usare una tecnologia se non sapevi come scrivere codice per farla funzionare. Non potevi ottenere un lavoro se non avevi solide competenze di programmazione.
 
 Ma ora, grazie ai LLM, tutto questo sta cambiando.
 
-Tra 5 anni, **nessuno ti assumerà per le tue competenze di programmazione**. Sono irrilevanti. Nell'ultimo anno ho scritto a malapena una riga di codice, ma grazie a Claude ho prodotto centinaia di migliaia di righe di codice. E funzionano. Stanno insieme in modo coerente e alimentano piattaforme come [Jiki](https://jiki.io) e hanno risolto innumerevoli bug su [Exercism](https://exercism.org), [Kaido](https://kaido.org) e [Giki](https://gikiactions.com). Ma lo fanno solo perché so quello che faccio. Senza la guida di un essere umano, non sarebbero arrivate a questo punto.
+Tra 5 anni, **nessuno ti assumerà per le tue competenze di programmazione**. Sono irrilevanti. Nell'ultimo anno ho scritto a malapena una riga di codice, ma grazie a Claude ho prodotto centinaia di migliaia di righe di codice. E funzionano. Stanno insieme in modo coerente ed alimentano piattaforme come [Jiki](https://jiki.io) e hanno risolto innumerevoli bug su [Exercism](https://exercism.org), [Kaido](https://kaido.org) e [Giki](https://gikiactions.com). Ma lo fanno solo perché so quello che faccio. Senza la guida di un essere umano, non sarebbero arrivate a questo punto.
 
 Il valore di uno sviluppatore non sta nella sua capacità di scrivere codice ([anche se devi comunque saperlo fare!](/blog/should-i-still-learn-to-code-in-2026)). Sta nella sua **capacità di costruire le cose bene**.
 
@@ -46,9 +46,9 @@ Il tuo nuovo ciclo è:
 Per farlo hai bisogno di due cose:
 
 - Una guida (👋)
-- La voglia di sperimentare, giocare e imparare!
+- La voglia di sperimentare, giocare ed imparare!
 
-E devi fare quel giocare e imparare ai confini della tua conoscenza. Devi continuare a provare cose nuove e **investire nella comprensione di ciò che sta succedendo**.
+E devi fare quel giocare ed imparare ai confini della tua conoscenza. Devi continuare a provare cose nuove ed **investire nella comprensione di ciò che sta succedendo**.
 
 ### La trappola
 
@@ -62,7 +62,7 @@ Ogni giorno che uso Claude Code, fa cose che per me sono palesemente sbagliate. 
 
 ### Crescere di livello
 
-Hai bisogno di **qualcuno che ti insegni** come funziona tutto e i percorsi mentali giusti da seguire. Poi devi costruire cose, fare errori, vedere cosa succede quando Claude ti mette nei pasticci e imparare da quelle esperienze. In modo da poter aggiungere valore a un'azienda che costruisce cose. Devi capire la tecnologia, capire come viene sviluppato il software, imparare a leggere il codice per capire cosa sta succedendo e sentirti sicuro dell'intero flusso e processo di creazione.
+Hai bisogno di **qualcuno che ti insegni** come funziona tutto ed i percorsi mentali giusti da seguire. Poi devi costruire cose, fare errori, vedere cosa succede quando Claude ti mette nei pasticci ed imparare da quelle esperienze. In modo da poter aggiungere valore ad un'azienda che costruisce cose. Devi capire la tecnologia, capire come viene sviluppato il software, imparare a leggere il codice per capire cosa sta succedendo e sentirti sicuro dell'intero flusso e processo di creazione.
 
 E [Jiki](https://jiki.io) ti insegnerà la prima parte. Segui il nostro corso Impara a programmare per acquisire le basi della programmazione come si deve, così che quando passerai a costruire cose con un LLM capirai cosa sta facendo. **E divertiti un sacco lungo la strada.**
 

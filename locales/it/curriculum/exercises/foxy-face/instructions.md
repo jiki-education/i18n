@@ -30,7 +30,7 @@ La faccia è simmetrica (il lato sinistro è identico al lato destro). Ha 8 tria
 
 ### Trovare le coordinate corrette
 
-Abbiamo disegnato i contorni di alcune parti per aiutarti a iniziare. Se **segui l'ordine indicato nei commenti**, vedrai che tutto risulterà un po' più semplice.
+Abbiamo disegnato i contorni di alcune parti per aiutarti ad iniziare. Se **segui l'ordine indicato nei commenti**, vedrai che tutto risulterà un po' più semplice.
 
 Come negli esercizi precedenti, puoi **passare il mouse sull'area di disegno** per trovare le coordinate; inoltre, **tutti i numeri usati sono divisibili per 5** (ad esempio `5`, `10`, `15`, ecc. sono validi).
 

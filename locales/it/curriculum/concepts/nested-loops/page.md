@@ -4,7 +4,7 @@ description: "Inserire un ciclo dentro un altro, in modo che il ciclo interno ve
 en_md5: 4ca3e15c1737b6e8cf2f03a56d23a887
 ---
 
-Mettiamo di voler creare una fila di fiori. Possiamo scriverlo in questo modo: impostiamo una posizione, piantiamo un fiore, aumentiamo la posizione di 10, ripetiamo, e otteniamo una bella fila ordinata di fiori.
+Mettiamo di voler creare una fila di fiori. Possiamo scriverlo in questo modo: impostiamo una posizione, piantiamo un fiore, aumentiamo la posizione di 10, ripetiamo, ed otteniamo una bella fila ordinata di fiori.
 
 ```javascript
 let x = 10
@@ -44,7 +44,7 @@ Quindi, nello stesso modo in cui dobbiamo spostare la posizione orizzontale un p
 
 Pensa a qual è il valore in ogni momento. La posizione verticale parte da 10. Per le prime cinque volte che piantiamo, rimane così. La posizione orizzontale aumenta. Poi aggiungiamo altri 10 a quella posizione verticale, e piantiamo altri cinque fiori un po' più in basso. Reimpostiamo la posizione orizzontale di nuovo a 10, e poi la aumentiamo di nuovo ogni volta.
 
-E adesso possiamo dire di ripetere tutto quattro volte, ed otterremo quattro file da cinque piante ciascuna.
+Ed adesso possiamo dire di ripetere tutto quattro volte, ed otterremo quattro file da cinque piante ciascuna.
 
 ```javascript
 let y = 10
@@ -66,6 +66,6 @@ repeat(4) {
   height="400"
 />
 
-La cosa fondamentale da capire è che Jiki porta a termine tutto il lavoro nel ciclo interno (_inner loop_ in inglese) prima di tornare al ciclo esterno (_outer loop_ in inglese). Non salta avanti e indietro: completa il ciclo interno, poi passa al passo successivo del ciclo esterno.
+La cosa fondamentale da capire è che Jiki porta a termine tutto il lavoro nel ciclo interno (_inner loop_ in inglese) prima di tornare al ciclo esterno (_outer loop_ in inglese). Non salta avanti ed indietro: completa il ciclo interno, poi passa al passo successivo del ciclo esterno.
 
 In questa situazione, puoi pensare al ciclo esterno come a chi controlla i gruppi o la riga, ed al ciclo interno come a chi controlla ogni elemento di quel gruppo o ogni elemento di quella riga. Quindi, nel nostro esempio, il ciclo esterno crea quattro righe, ed il ciclo interno mette cinque piante, cinque elementi in ogni gruppo.

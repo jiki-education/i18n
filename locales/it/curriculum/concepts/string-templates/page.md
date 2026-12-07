@@ -1,6 +1,6 @@
 ---
 title: "Stringhe interpolate"
-description: "Usare i backtick e i segnaposto `${...}` per inserire direttamente i valori in una stringa invece di unire pezzi con `+`."
+description: "Usare i backtick ed i segnaposto `${...}` per inserire direttamente i valori in una stringa invece di unire pezzi con `+`."
 en_md5: 7fd0e09ac3b32db5f159f8e772872104
 ---
 

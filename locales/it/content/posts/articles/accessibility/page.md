@@ -8,7 +8,7 @@ seo:
 en_md5: 56823a714c97bb135f4fec57386344c6
 ---
 
-La missione di Jiki è aiutare il maggior numero possibile di persone a imparare a programmare. Vogliamo che tutti possano utilizzare i nostri servizi e ci impegniamo a garantire che i nostri contenuti rispettino gli standard di accessibilità.
+La missione di Jiki è aiutare il maggior numero possibile di persone ad imparare a programmare. Vogliamo che tutti possano utilizzare i nostri servizi e ci impegniamo a garantire che i nostri contenuti rispettino gli standard di accessibilità.
 
 Abbiamo creato il nostro sito web con i seguenti obiettivi:
 

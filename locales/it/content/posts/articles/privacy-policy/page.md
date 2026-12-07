@@ -12,13 +12,13 @@ Ultima revisione: gennaio 2026
 
 ## Panoramica
 
-Jiki è una piattaforma online progettata per aiutarti a imparare a programmare con esercizi interattivi e tutorial.
+Jiki è una piattaforma online progettata per aiutarti ad imparare a programmare con esercizi interattivi e tutorial.
 
-La nostra piattaforma comprende un sito web all'indirizzo https://jiki.io (e i relativi sottodomini).
+La nostra piattaforma comprende un sito web all'indirizzo https://jiki.io (ed i relativi sottodomini).
 
-Siamo profondamente impegnati a offrirti una piattaforma online sicura e protetta per sviluppare le tue competenze di programmazione.
+Siamo profondamente impegnati ad offrirti una piattaforma online sicura e protetta per sviluppare le tue competenze di programmazione.
 
-Jiki è gestito da Jiki Ltd ("noi"), una società registrata nel Regno Unito. Potresti voler leggere anche:
+Jiki è gestito da Jiki Ltd («noi»), una società registrata nel Regno Unito. Potresti voler leggere anche:
 
 - I nostri [Termini di servizio](/articles/terms-of-service)
 - La nostra [Dichiarazione di accessibilità](/articles/accessibility)
@@ -35,15 +35,15 @@ Il nostro approccio alla tua privacy è molto semplice da comprendere.
 
 ### Informazioni raccolte durante la registrazione dell'account
 
-Durante la registrazione raccogliamo alcune informazioni su di te, come il tuo nome e il tuo indirizzo email. Se scegli di registrarti tramite un servizio di terze parti (ad esempio GitHub OAuth), raccoglieremo il tuo nome e il tuo indirizzo email da tale servizio.
+Durante la registrazione raccogliamo alcune informazioni su di te, come il tuo nome ed il tuo indirizzo email. Se scegli di registrarti tramite un servizio di terze parti (ad esempio GitHub OAuth), raccoglieremo il tuo nome ed il tuo indirizzo email da tale servizio.
 
 Durante la registrazione ti verrà anche chiesto di creare un **handle**, che fungerà da nome utente per tutti i contenuti che condividi sul sito. Non è obbligatorio che il tuo handle sia personalmente identificabile.
 
-Utilizziamo il tuo nome e la tua email per inviarti notifiche e aggiornamenti (se scegli di riceverli) ed eventuali avvisi importanti della piattaforma.
+Utilizziamo il tuo nome e la tua email per inviarti notifiche ed aggiornamenti (se scegli di riceverli) ed eventuali avvisi importanti della piattaforma.
 
 ### Informazioni che raccogliamo durante l'utilizzo dei nostri Servizi online
 
-Potremmo raccogliere informazioni sull'utilizzo del nostro Servizio, come il numero di esercizi che hai tentato, i tuoi progressi nel percorso di apprendimento e il tempo trascorso sui problemi. Questo ci consente di personalizzare meglio le esperienze educative più adatte a te.
+Potremmo raccogliere informazioni sull'utilizzo del nostro Servizio, come il numero di esercizi che hai tentato, i tuoi progressi nel percorso di apprendimento ed il tempo trascorso sui problemi. Questo ci consente di personalizzare meglio le esperienze educative più adatte a te.
 
 Queste informazioni possono includere:
 
@@ -65,7 +65,7 @@ Utilizziamo i cookie per fornire funzionalità essenziali sulla nostra piattafor
 
 ## Come utilizziamo le informazioni raccolte
 
-Per comprendere, migliorare e sviluppare la nostra Piattaforma e i servizi associati. Il nostro obiettivo è creare una **comunità positiva e accogliente** per aiutare le persone a **migliorare le proprie capacità di programmazione**. A sostegno di questi obiettivi, potremmo utilizzare i dati raccolti per migliorare la qualità dell'esperienza di apprendimento dei nostri Utenti. Ciò potrebbe includere l'esecuzione di analisi dei dati su set di dati anonimizzati.
+Per comprendere, migliorare e sviluppare la nostra Piattaforma ed i servizi associati. Il nostro obiettivo è creare una **comunità positiva ed accogliente** per aiutare le persone a **migliorare le proprie capacità di programmazione**. A sostegno di questi obiettivi, potremmo utilizzare i dati raccolti per migliorare la qualità dell'esperienza di apprendimento dei nostri Utenti. Ciò potrebbe includere l'esecuzione di analisi dei dati su set di dati anonimizzati.
 
 ## Condivisione e trasferimento dei dati
 

@@ -1,6 +1,6 @@
 ---
 title: Dizionari
-description: Una pagina di un blocco note a spirale in cui ogni voce ha una chiave a sinistra e il suo valore a destra, per avere dati etichettati invece di una lista.
+description: Una pagina di un blocco note a spirale in cui ogni voce ha una chiave a sinistra ed il suo valore a destra, per avere dati etichettati invece di una lista.
 en_md5: b8a26ad63301df1d00ce08e1e429cf05
 ---
 
@@ -12,23 +12,23 @@ Immagina di voler salvare alcune informazioni su di me: il mio nome, la mia età
 
 L'Inghilterra è dove sono nato o dove vivo? 42 è la mia età o qualcos'altro?
 
-E se voglio usare questi dati, devo ricordarmi che la prima posizione è per il nome, la seconda per l'età, la terza per il luogo di nascita. È tutto un po' confuso, ed è confuso perché questa non è davvero una lista di cose. È qualcosa di più complesso. Ed è qui che entrano in gioco i dizionari. Un dizionario è un nuovo tipo di struttura dati. È la quinta che incontri: hai le stringhe, i numeri, i booleani, gli array e adesso i dizionari.
+E se voglio usare questi dati, devo ricordarmi che la prima posizione è per il nome, la seconda per l'età, la terza per il luogo di nascita. È tutto un po' confuso, ed è confuso perché questa non è davvero una lista di cose. È qualcosa di più complesso. Ed è qui che entrano in gioco i dizionari. Un dizionario è un nuovo tipo di struttura dati. È la quinta che incontri: hai le stringhe, i numeri, i booleani, gli array ed adesso i dizionari.
 
-E voglio che tu pensi a un dizionario come al foglio di un blocco note a spirale.
+E voglio che tu pensi ad un dizionario come al foglio di un blocco note a spirale.
 
 Sul lato sinistro ci sono le intestazioni, le parole `"name"`, `"age"`, `"birthplace"`, e le chiamiamo chiavi (_keys_ in inglese).
 
-E sul lato destro, accanto a ogni intestazione, ci sono i dati veri e propri, `"Jeremy"`, `42`, `"England"`, e li chiamiamo valori.
+E sul lato destro, accanto ad ogni intestazione, ci sono i dati veri e propri, `"Jeremy"`, `42`, `"England"`, e li chiamiamo valori.
 
-Proprio come gli array, un dizionario è una cosa sola. È una pagina di un blocco note. E proprio come gli array, Jiki può metterlo in una variabile, in una scatola, o usarlo come input per una funzione, oppure può tirare fuori un dizionario dallo scivolo. Ecco quindi come appare un dizionario nel codice. Usiamo le parentesi graffe (`{}`) per segnare l'inizio e la fine, e all'interno ci sono le coppie: una chiave a sinistra, i due punti e poi il valore a destra. E tra una coppia e l'altra mettiamo una virgola. Jiki vede tutto questo e tira fuori il suo blocco note a spirale. Scrive `name`, `"Jeremy"`, `age`, `42`, e così via per ogni coppia.
+Proprio come gli array, un dizionario è una cosa sola. È una pagina di un blocco note. E proprio come gli array, Jiki può metterlo in una variabile, in una scatola, o usarlo come input per una funzione, oppure può tirare fuori un dizionario dallo scivolo. Ecco quindi come appare un dizionario nel codice. Usiamo le parentesi graffe (`{}`) per segnare l'inizio e la fine, ed all'interno ci sono le coppie: una chiave a sinistra, i due punti e poi il valore a destra. E tra una coppia e l'altra mettiamo una virgola. Jiki vede tutto questo e tira fuori il suo blocco note a spirale. Scrive `name`, `"Jeremy"`, `age`, `42`, e così via per ogni coppia.
 
 E quando ha finito, strappa il foglio e lo mette in una scatola etichettata person.
 
-Ci sono alcune regole da conoscere. Le chiavi sono sempre stringhe. Devono avere le virgolette intorno, e ogni chiave deve essere unica. Non puoi avere due chiavi chiamate `name` nello stesso dizionario.
+Ci sono alcune regole da conoscere. Le chiavi sono sempre stringhe. Devono avere le virgolette intorno, ed ogni chiave deve essere unica. Non puoi avere due chiavi chiamate `name` nello stesso dizionario.
 
 I valori possono anche essere uguali, se vuoi, ma le chiavi devono essere diverse.
 
-E i valori possono essere qualsiasi cosa: stringhe, numeri, booleani, array o perfino altri dizionari.
+Ed i valori possono essere qualsiasi cosa: stringhe, numeri, booleani, array o perfino altri dizionari.
 
 Puoi anche avere un dizionario vuoto, proprio come avevamo un array vuoto, e partire da quello per costruirci sopra in seguito.
 

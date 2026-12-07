@@ -31,7 +31,7 @@ I servizi che offri sono:
 
 Questo è il primo esercizio in cui hai a che fare con un array che contiene altri array come elementi. Li chiamiamo «array annidati». Gli array annidati sono uguali a qualsiasi altro array: invece di contenere stringhe o numeri, contengono altri array.
 
-Dai un'occhiata all'array `cuts` (tagli). Contiene altri array, uno per ogni taglio, e ognuno di questi array ha due elementi: un nome e una durata.
+Dai un'occhiata all'array `cuts` (tagli). Contiene altri array, uno per ogni taglio, ed ognuno di questi array ha due elementi: un nome ed una durata.
 
 Qui è più semplice pensare prima agli array interni, cioè alle coppie di nome e durata, e poi immaginarli tutti raggruppati insieme in un altro array.
 

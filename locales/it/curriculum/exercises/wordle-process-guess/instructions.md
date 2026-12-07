@@ -33,7 +33,7 @@ Inoltre, se sei un appassionato di Wordle, potresti notare che le regole qui sop
 
 ### Metodi
 
-Come negli ultimi due esercizi, puoi costruire l'array di stati usando il metodo `push`, che aggiunge un elemento in fondo a un array. Per esempio, `states.push("correct")` aggiunge `"correct"` alla fine dell'array `states`.
+Come negli ultimi due esercizi, puoi costruire l'array di stati usando il metodo `push`, che aggiunge un elemento in fondo ad un array. Per esempio, `states.push("correct")` aggiunge `"correct"` alla fine dell'array `states`.
 
 Hai anche a disposizione il metodo `includes` se vuoi controllare se una stringa contiene un'altra stringa.
 

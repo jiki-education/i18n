@@ -1,9 +1,9 @@
 ---
 title: "Le basi di HTML"
-excerpt: "Cos'è davvero una pagina web, come è costruita e i tag che userai per strutturare tutto ciò che creerai sul web."
+excerpt: "Cos'è davvero una pagina web, come è costruita ed i tag che userai per strutturare tutto ciò che creerai sul web."
 tags: ["front-end-basics"]
 seo:
-  description: "Una guida per principianti all'HTML. Scopri cos'è l'HTML, come è strutturata una pagina web con head e body, e i tag più importanti da conoscere."
+  description: "Una guida per principianti all'HTML. Scopri cos'è l'HTML, come è strutturata una pagina web con head e body, ed i tag più importanti da conoscere."
   keywords: ["html", "basi html", "imparare html", "tag html", "struttura pagina web", "principianti"]
 en_md5: a3a8af4d009d64ef8339dc7e2661ef82
 ---
@@ -18,11 +18,11 @@ Una pagina web è semplicemente un file di testo. Quando visiti un sito web, al 
 
 Puoi verificarlo tu stesso in questo momento. Vai su un sito qualsiasi, fai clic con il tasto destro in un punto qualsiasi della pagina e scegli **Visualizza sorgente pagina**. Quello è l'HTML. Su un sito grande sembrerà travolgente, un mare di roba, ma è tutto fatto con lo stesso piccolo insieme di mattoni che vedremo qui sotto.
 
-HTML sta per **HyperText Markup Language**. "Markup" significa semplicemente che prendiamo del testo e lo contrassegniamo con informazioni extra su cosa sia ogni parte. Il browser, che sia Chrome o qualunque altro, legge quei contrassegni e li usa per decidere come disporre tutto sullo schermo.
+HTML sta per **HyperText Markup Language**. «Markup» significa semplicemente che prendiamo del testo e lo contrassegniamo con informazioni extra su cosa sia ogni parte. Il browser, che sia Chrome o qualunque altro, legge quei contrassegni e li usa per decidere come disporre tutto sullo schermo.
 
 ## I tag
 
-L'HTML è famoso per avere dei **tag**, che iniziano con un `<` e finiscono con un `>`. Tra queste parentesi angolari mettiamo la cosa di cui parla il tag. Poi abbiamo del contenuto e infine un tag di chiusura, identico a quello di apertura ma con una barra in avanti.
+L'HTML è famoso per avere dei **tag**, che iniziano con un `<` e finiscono con un `>`. Tra queste parentesi angolari mettiamo la cosa di cui parla il tag. Poi abbiamo del contenuto ed infine un tag di chiusura, identico a quello di apertura ma con una barra in avanti.
 
 Vediamo un esempio:
 
@@ -30,7 +30,7 @@ Vediamo un esempio:
 <p>Hello there.</p>
 ```
 
-La `p` sta per paragrafo. Scrivendo questo, stiamo dicendo al browser che vogliamo che visualizzi un paragrafo sullo schermo, e che il testo in quel paragrafo è "Hello there."
+La `p` sta per paragrafo. Scrivendo questo, stiamo dicendo al browser che vogliamo che visualizzi un paragrafo sullo schermo, e che il testo in quel paragrafo è «Hello there.»
 
 I tag possono anche portare informazioni aggiuntive chiamate **attributi**, che si trovano all'interno del tag di apertura. Un link è un buon esempio:
 
@@ -38,7 +38,7 @@ I tag possono anche portare informazioni aggiuntive chiamate **attributi**, che 
 <a href="https://jiki.io">Visita Jiki</a>
 ```
 
-Per creare un link usiamo il tag `a` (che sta per anchor, per [motivi storici leggermente bizzarri](https://thehistoryoftheweb.com/brief-history-hypertext/)). Un link di solito ha un attributo `href`, che indica la destinazione, e il testo tra i tag è quello su cui si fa clic.
+Per creare un link usiamo il tag `a` (che sta per anchor, per [motivi storici leggermente bizzarri](https://thehistoryoftheweb.com/brief-history-hypertext/)). Un link di solito ha un attributo `href`, che indica la destinazione, ed il testo tra i tag è quello su cui si fa clic.
 
 Alcuni tag non racchiudono contenuto, quindi non hanno un tag di chiusura. Un'immagine è l'esempio classico:
 
@@ -72,7 +72,7 @@ La riga `<!doctype html>` dice al browser che questo è un documento HTML modern
 
 Il tag `html` è l'elemento radice che racchiude l'intero documento. L'attributo `lang="en"` indica a browser e motori di ricerca che la pagina è scritta in inglese.
 
-Al suo interno abbiamo due parti: l'**head** e il **body**.
+Al suo interno abbiamo due parti: l'**head** ed il **body**.
 
 ### L'head
 
@@ -87,7 +87,7 @@ Spesso vedrai un'altra riga nell'head, che vale la pena riconoscere:
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 ```
 
-Questo dice ai telefoni di mostrare la pagina a una dimensione sensata anziché rimpicciolirla completamente. Per ora non dobbiamo preoccuparcene oltre. Includila e vai avanti.
+Questo dice ai telefoni di mostrare la pagina ad una dimensione sensata anziché rimpicciolirla completamente. Per ora non dobbiamo preoccuparcene oltre. Includila e vai avanti.
 
 ### Il body
 
@@ -111,7 +111,7 @@ I titoli sono a sei livelli, da `h1` a `h6`:
 <h3>My photography</h3>
 ```
 
-L'`h1` è il titolo principale della pagina e di norma dovrebbe essercene solo uno. Usa `h2` per i titoli di sezione, `h3` per le sottosezioni all'interno di queste e così via. Poiché un `h1` è un titolo di primo livello, il browser sa di doverlo rendere un po' più grande e un po' più grassetto.
+L'`h1` è il titolo principale della pagina e di norma dovrebbe essercene solo uno. Usa `h2` per i titoli di sezione, `h3` per le sottosezioni all'interno di queste e così via. Poiché un `h1` è un titolo di primo livello, il browser sa di doverlo rendere un po' più grande ed un po' più grassetto.
 
 Scegli i livelli di titolo per significato, non per dimensione. Danno alla tua pagina una struttura, un po' come i capitoli e le sezioni di un libro.
 
@@ -124,11 +124,11 @@ Il tag `p` contrassegna un paragrafo di testo, e quasi tutte le parole di una pa
 <p>These days I spend most of my time working on Jiki.</p>
 ```
 
-Ogni paragrafo ha il suo tag e il browser aggiunge automaticamente spazio tra di essi.
+Ogni paragrafo ha il suo tag ed il browser aggiunge automaticamente spazio tra di essi.
 
 ### Liste
 
-Ci sono due tipi di liste. Una **lista non ordinata** (`ul`) dà punto elenco, e una **lista ordinata** (`ol`) dà numeri. All'interno di entrambe, ogni voce è un **elemento di lista** (`li`):
+Ci sono due tipi di liste. Una **lista non ordinata** (`ul`) dà punto elenco, ed una **lista ordinata** (`ol`) dà numeri. All'interno di entrambe, ogni voce è un **elemento di lista** (`li`):
 
 ```html
 <ul>
@@ -138,7 +138,7 @@ Ci sono due tipi di liste. Una **lista non ordinata** (`ul`) dà punto elenco, e
 </ul>
 ```
 
-Sostituisci `ul` con `ol` e i punti diventano 1, 2, 3.
+Sostituisci `ul` con `ol` ed i punti diventano 1, 2, 3.
 
 ### Link
 
@@ -162,7 +162,7 @@ L'attributo `src` può essere un file del tuo sito o un indirizzo web completo. 
 
 ### Enfasi
 
-Due piccoli tag ti permettono di enfatizzare parole all'interno del tuo testo. `strong` indica qualcosa di importante, e i browser lo mostrano in grassetto. `em` indica enfasi, e i browser lo mostrano in corsivo:
+Due piccoli tag ti permettono di enfatizzare parole all'interno del tuo testo. `strong` indica qualcosa di importante, ed i browser lo mostrano in grassetto. `em` indica enfasi, ed i browser lo mostrano in corsivo:
 
 ```html
 <p>The struggle is where the <strong>learning</strong> happens, so <em>write your own solutions</em>.</p>
@@ -172,7 +172,7 @@ Due piccoli tag ti permettono di enfatizzare parole all'interno del tuo testo. `
 
 I tag che abbiamo visto finora descrivono singoli pezzi di contenuto. C'è una seconda famiglia di tag che descrivono le regioni di una pagina. Questi sono spesso chiamati **tag semantici**, perché danno significato a ciascuna area piuttosto che cambiarne l'aspetto:
 
-- `header` racchiude la zona superiore della pagina, di solito il nome del sito e il logo.
+- `header` racchiude la zona superiore della pagina, di solito il nome del sito ed il logo.
 - `nav` racchiude la navigazione, l'insieme di link alle altre pagine del tuo sito.
 - `main` racchiude il contenuto principale della pagina. Dovrebbe essercene solo uno.
 - `section` raggruppa un blocco distinto di contenuto, di solito con un proprio titolo.
@@ -219,7 +219,7 @@ Non devi memorizzarli, ma li incontrerai guardando le pagine di altre persone, q
 - `code` per un frammento di codice all'interno del testo, e `pre` per un blocco di testo preformattato.
 - `table`, con `tr` per ogni riga e `td` per ogni cella, per dati realmente tabellari.
 - `form`, `input`, `label` e `button` per raccogliere input dai visitatori.
-- `video` e `audio` per incorporare contenuti multimediali.
+- `video` ed `audio` per incorporare contenuti multimediali.
 - `br` per un'interruzione di riga all'interno del testo. Usalo raramente. Se vuoi un nuovo paragrafo, usa un nuovo `p`.
 
 Ci sono più di cento tag in totale, ma quelli di questa guida coprono la stragrande maggioranza di ciò che vedrai e scriverai. Quando ne incontri uno che non conosci, cerca su [MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element), che è il riferimento usato dai professionisti.
@@ -230,4 +230,4 @@ Il modo migliore per fissare tutto questo è costruire qualcosa. Crea un `index.
 
 Quando ti senti a tuo agio, prendi l'abitudine di visualizzare il sorgente dei siti web che visiti. Inizierai a riconoscere i tag ovunque e vedrai che anche i siti più sofisticati sono costruiti con gli stessi identici pezzi che hai appena imparato.
 
-La tua pagina per ora sembrerà molto spoglia, e va bene così. L'HTML dà struttura a una pagina. Renderla bella è compito dei CSS, ed è lì che ci dirigeremo dopo.
+La tua pagina per ora sembrerà molto spoglia, e va bene così. L'HTML dà struttura ad una pagina. Renderla bella è compito dei CSS, ed è lì che ci dirigeremo dopo.

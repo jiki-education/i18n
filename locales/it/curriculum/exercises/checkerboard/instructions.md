@@ -6,7 +6,7 @@ en_md5: 1669c45c882ce94e16651bfc2d77a172
 
 In questo progetto disegnerai una scacchiera e posizionerai i pezzi, pronti per una partita a dama (conosciuta anche come checkers).
 
-Il tuo codice deve funzionare per **qualsiasi dimensione della scacchiera**. Ti abbiamo fornito tre scacchiere di esempio da provare. Un puzzle usa la classica 8x8, un altro una 6x6 più piccola, un altro ancora una 10x10 più grande. Puoi usare `getBoardSize()` (ottieni la dimensione della scacchiera) per sapere di quanti quadrati è larga ed alta la scacchiera questa volta (le scacchiere sono sempre quadrate).
+Il codice deve funzionare per **qualsiasi dimensione della scacchiera**. Ti abbiamo fornito tre scacchiere di esempio da provare. Un puzzle usa la classica 8x8, un altro una 6x6 più piccola, un altro ancora una 10x10 più grande. Puoi usare `getBoardSize()` (ottieni la dimensione della scacchiera) per sapere di quanti quadrati è larga ed alta la scacchiera questa volta (le scacchiere sono sempre quadrate).
 
 <div style="display: flex; gap: 8px; margin: 12px 0;">
   <img src="/static/images/exercise-assets/checkerboard/board-6.svg" alt="Scacchiera 6x6" style="width: 33.333%; border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 5px; box-shadow: 0 0 3px rgba(0, 0, 0, 0.1);" />

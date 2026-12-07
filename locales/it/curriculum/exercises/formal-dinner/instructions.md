@@ -8,9 +8,9 @@ Sei tornato al tuo lavoro occasionale come buttafuori. È la sera dopo l'After P
 
 Questo non è decisamente il posto per usare **solo** il tuo nome. Anzi, non è proprio il posto per usare il tuo nome. Qui, tutti vengono chiamati con un titolo (_honorific_ in inglese) (Miss, Mr, Dr, ecc.) ed il cognome.
 
-Gli organizzatori ti hanno consegnato lo schema dei posti a tavola sotto forma di due array separati. Un array contiene i nomi completi degli invitati. L'altro array contiene il nome del tavolo dove ogni invitato è seduto (ogni tavolo ha il nome di alberi e fiori). Come per "Dopo la festa", i due array corrispondono: l'invitato numero 3 del primo array siede al tavolo numero 3 del secondo.
+Gli organizzatori ti hanno consegnato lo schema dei posti a tavola sotto forma di due array separati. Un array contiene i nomi completi degli invitati. L'altro array contiene il nome del tavolo dove ogni invitato è seduto (ogni tavolo ha il nome di alberi e fiori). Come per «Dopo la festa», i due array corrispondono: l'invitato numero 3 del primo array siede al tavolo numero 3 del secondo.
 
-Quando il signor Pitt arriva, devi riconoscere che è il "Brad Pitt" presente nella tua lista e indicargli il tavolo assegnato.
+Quando il signor Pitt arriva, devi riconoscere che è il "Brad Pitt" presente nella tua lista ed indicargli il tavolo assegnato.
 
 Scrivi una funzione chiamata `tableFor` (cerca il tavolo a cui un ospite è seduto). La funzione ha tre input:
 

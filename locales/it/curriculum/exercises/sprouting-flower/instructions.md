@@ -20,14 +20,14 @@ La chiave di questo esercizio sta nel costruire relazioni tra i vari elementi. S
 
 ## Come risolverlo
 
-L'elemento chiave di tutto questo è il centro del fiore. Tutto il resto può essere calcolato a partire da quel punto centrale. A ogni iterazione del ciclo, il punto centrale deve salire di `1` (prima di disegnare).
+L'elemento chiave di tutto questo è il centro del fiore. Tutto il resto può essere calcolato a partire da quel punto centrale. Ad ogni iterazione del ciclo, il punto centrale deve salire di `1` (prima di disegnare).
 
 Ecco altre cose che devi sapere:
 
 - L'angolo in alto a sinistra dell'area di disegno è `0,0`. L'angolo in basso a destra è `100,100`.
-- Il raggio del fiore parte da `0`. Deve aumentare di `0.4` a ogni iterazione (prima di disegnare).
-- Il raggio del pistillo (la parte gialla centrale del fiore) parte da `0`. Deve aumentare di `0.1` a ogni iterazione (prima di disegnare).
-- Il gambo deve partire dal centro del fiore e arrivare fino al terreno.
+- Il raggio del fiore parte da `0`. Deve aumentare di `0.4` ad ogni iterazione (prima di disegnare).
+- Il raggio del pistillo (la parte gialla centrale del fiore) parte da `0`. Deve aumentare di `0.1` ad ogni iterazione (prima di disegnare).
+- Il gambo deve partire dal centro del fiore ed arrivare fino al terreno.
 - La larghezza del gambo è il 10% dell'altezza del gambo (quindi `stemHeight / 10` (altezza del gambo diviso 10)).
 - Tutto è centrato sull'asse orizzontale.
 - Le foglie aderiscono al gambo su entrambi i lati.

@@ -24,11 +24,11 @@ Puoi dedicare tutto il tempo che vuoi, o anche poco. La maggior parte delle pers
 
 Il corso è progettato per essere accessibile a chiunque, indipendentemente dal tuo background. Non crediamo che tu debba essere «intelligente» per imparare a programmare. Ma devi impegnarti ed essere disposto ad affrontare le sfide.
 
-Se ti impegni, chiedi aiuto quando ti blocchi e accogli la sfida, resterai stupito di quanto potrai andare lontano in poco tempo.
+Se ti impegni, chiedi aiuto quando ti blocchi ed accogli la sfida, resterai stupito di quanto potrai andare lontano in poco tempo.
 
 ### Jiki è già disponibile?
 
-Sì, puoi iscriverti e iniziare oggi stesso il percorso gratuito Learn to Code.
+Sì, puoi iscriverti ed iniziare oggi stesso il percorso gratuito Learn to Code.
 
 ### Mi sono già iscritto al Bootcamp: è diverso?
 
@@ -40,7 +40,7 @@ Come membro del Bootcamp, riceverai automaticamente Jiki Premium a vita. Questo 
 
 ### Posso provare Jiki gratuitamente?
 
-Sì! Puoi iscriverti gratuitamente e usare il piano Basic per tutto il tempo che vuoi. Passa a Premium in qualsiasi momento quando hai bisogno dell'accesso completo: non c'è alcun obbligo.
+Sì! Puoi iscriverti gratuitamente ed usare il piano Basic per tutto il tempo che vuoi. Passa a Premium in qualsiasi momento quando hai bisogno dell'accesso completo: non c'è alcun obbligo.
 
 ### Premium è un abbonamento?
 

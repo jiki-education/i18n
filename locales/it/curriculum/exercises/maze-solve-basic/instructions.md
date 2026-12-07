@@ -18,4 +18,4 @@ Come vedi, le prime tre istruzioni sono già scritte sulla sinistra. Comincia cl
 
 Prendere l'abitudine di eseguire il codice spesso è un'ottima idea!
 
-Una volta risolto il labirinto, puoi tornare alla Dashboard e iniziare la lezione successiva.
+Una volta risolto il labirinto, puoi tornare alla Dashboard ed iniziare la lezione successiva.

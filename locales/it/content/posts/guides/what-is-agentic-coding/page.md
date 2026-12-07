@@ -10,9 +10,9 @@ en_md5: 96a2eaf8d00c3250901e06440a16253b
 
 ## Introduzione
 
-Da quando ho iniziato a programmare, trent'anni fa, gli strumenti sono cambiati molte volte, ma niente li ha trasformati così rapidamente e profondamente come l'IA. Il modo in cui si crea software nel 2026 è molto diverso da come appariva anche solo tre anni fa, e il cambiamento più grande è qualcosa che chiamiamo **agentic coding**.
+Da quando ho iniziato a programmare, trent'anni fa, gli strumenti sono cambiati molte volte, ma niente li ha trasformati così rapidamente e profondamente come l'IA. Il modo in cui si crea software nel 2026 è molto diverso da come appariva anche solo tre anni fa, ed il cambiamento più grande è qualcosa che chiamiamo **agentic coding**.
 
-Se stai imparando a programmare proprio ora, questa è una notizia davvero entusiasmante. Hai l'opportunità di imparare i fondamenti della programmazione _e_ gli strumenti attorno a cui i professionisti stanno ricostruendo interi flussi di lavoro, tutto nello stesso momento. Questa guida spiega cos'è l'agentic coding e ti indica le altre guide della serie, così puoi configurarti e iniziare a sperimentare.
+Se stai imparando a programmare proprio ora, questa è una notizia davvero entusiasmante. Hai l'opportunità di imparare i fondamenti della programmazione _e_ gli strumenti attorno a cui i professionisti stanno ricostruendo interi flussi di lavoro, tutto nello stesso momento. Questa guida spiega cos'è l'agentic coding e ti indica le altre guide della serie, così puoi configurarti ed iniziare a sperimentare.
 
 ## Cos'è l'agentic coding?
 
@@ -25,13 +25,13 @@ Uno **strumento di agentic coding** prende lo stesso tipo di IA (chiamato modell
 - **Eseguire comandi** per verificare se quelle modifiche funzionano davvero.
 - **Continuare** in un ciclo: provare qualcosa, controllare il risultato e correggersi finché il lavoro non è terminato.
 
-È questo ciclo a renderlo "agentic". Invece di limitarsi a suggerire codice da copiare e incollare, l'IA agisce come un agente che lavora per tuo conto. Tu descrivi ciò che vuoi e lui va a fare il lavoro, mostrandoti tutto lungo il percorso.
+È questo ciclo a renderlo «agentic». Invece di limitarsi a suggerire codice da copiare ed incollare, l'IA agisce come un agente che lavora per tuo conto. Tu descrivi ciò che vuoi e lui va a fare il lavoro, mostrandoti tutto lungo il percorso.
 
 ## Un principiante dovrebbe usarne uno?
 
-Sì, ma con consapevolezza. C'è una trappola: se chiedi a un agente di fare i tuoi esercizi di apprendimento al posto tuo, lo farà volentieri e tu non imparerai nulla. Sarebbe come iscriversi in palestra e pagare qualcuno per sollevare i pesi al posto tuo.
+Sì, ma con consapevolezza. C'è una trappola: se chiedi ad un agente di fare i tuoi esercizi di apprendimento al posto tuo, lo farà volentieri e tu non imparerai nulla. Sarebbe come iscriversi in palestra e pagare qualcuno per sollevare i pesi al posto tuo.
 
-Usato bene, invece, un agente è uno dei migliori strumenti di apprendimento mai esistiti. È un esperto paziente e sempre disponibile, in grado di spiegare qualsiasi riga di codice, rispondere a ogni «ma perché?» e mostrarti come un professionista affronterebbe un problema. Il nostro consiglio:
+Usato bene, invece, un agente è uno dei migliori strumenti di apprendimento mai esistiti. È un esperto paziente e sempre disponibile, in grado di spiegare qualsiasi riga di codice, rispondere ad ogni «ma perché?» e mostrarti come un professionista affronterebbe un problema. Il nostro consiglio:
 
 - **Scrivi le tue soluzioni** per gli esercizi. La fatica è il luogo in cui avviene l'apprendimento.
 - **Chiedi all'agente di spiegare**, non di risolvere. «Perché non funziona?» ti insegna più di «sistema questo».
@@ -48,4 +48,4 @@ Avrai anche bisogno di un editor di codice installato per leggere e modificare i
 
 ## Due parole sulla velocità del cambiamento
 
-In questo settore tutto si muove velocemente. Gli strumenti cambiano nome, i piani gratuiti compaiono e scompaiono, e il modello "migliore" cambia ogni pochi mesi. Manteniamo queste guide aggiornate (controlla la data "Ultimo aggiornamento" in alto), ma non stupirti se uno screenshot appare leggermente diverso quando lo segui. I fondamenti, su cui queste guide si concentrano, cambiano molto più lentamente dei loghi.
+In questo settore tutto si muove velocemente. Gli strumenti cambiano nome, i piani gratuiti compaiono e scompaiono, ed il modello "migliore" cambia ogni pochi mesi. Manteniamo queste guide aggiornate (controlla la data "Ultimo aggiornamento" in alto), ma non stupirti se uno screenshot appare leggermente diverso quando lo segui. I fondamenti, su cui queste guide si concentrano, cambiano molto più lentamente dei loghi.

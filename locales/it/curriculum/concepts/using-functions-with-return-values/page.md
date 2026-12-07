@@ -1,6 +1,6 @@
 ---
 title: Funzioni che restituiscono qualcosa
-description: Prendere un valore che esce dallo scivolo di output di una funzione e usarlo nel tuo codice.
+description: Prendere un valore che esce dallo scivolo di output di una funzione ed usarlo nel codice.
 en_md5: 830f19fb6aaf184c1f32ade792b60a12
 ---
 
@@ -8,16 +8,16 @@ Finora abbiamo visto funzioni che svolgono un'azione visibile nel mondo.
 La funzione `circle` disegna un cerchio, `move` sposta il tuo personaggio.
 
 Ma alcune funzioni si comportano in modo diverso.
-Invece di compiere un'azione esterna, restituiscono un valore che puoi usare nel tuo codice.
+Invece di compiere un'azione esterna, restituiscono un valore che puoi usare nel codice.
 
 Quando una funzione fornisce a Jiki un valore da utilizzare nel programma, diciamo che la funzione restituisce (_return_) quel valore.
 
-Puoi immaginare queste macchine come dispositivi che, dopo aver ricevuto i loro input, producono un output. La macchina elabora ciò che le hai dato e ti consegna un risultato: può essere un numero, una stringa, un valore che Jiki può prendere e usare nel codice.
+Puoi immaginare queste macchine come dispositivi che, dopo aver ricevuto i loro input, producono un output. La macchina elabora ciò che le hai dato e ti consegna un risultato: può essere un numero, una stringa, un valore che Jiki può prendere ed usare nel codice.
 
 <img
   class="concept-image"
   src="/static/images/concept-assets/using-functions-with-return-values/machine-with-return-chute.webp"
-  alt="Una macchina con uno scivolo di output sul fianco, pronta a inviare un valore indietro a Jiki"
+  alt="Una macchina con uno scivolo di output sul fianco, pronta ad inviare un valore indietro a Jiki"
   width="500"
   height="317"
 />
@@ -30,7 +30,7 @@ Vediamo quest'ultimo caso.
 Supponiamo di avere una funzione chiamata `getCurrentTime` (ottieni l'ora corrente).
 Ogni volta che Jiki attiva la macchina, dalla sua uscita spunta un foglietto di carta: sopra c'è scritto l'ora, ad esempio `14:35`.
 
-La macchina prende gli input, li elabora e ti restituisce un risultato: un valore che Jiki può afferrare e usare nel codice.
+La macchina prende gli input, li elabora e ti restituisce un risultato: un valore che Jiki può afferrare ed usare nel codice.
 
 <img
   class="concept-image"
@@ -57,7 +57,7 @@ Jiki attiverà la macchina, prenderà l'ora corrente dalla bocca della macchina 
 />
 
 Ora, è importante capire che il foglio di carta che Jiki inserisce nella scatola rimane quello, in quel momento.
-Anche se l'orario reale cambia mentre il tuo programma è in esecuzione, la scatola contiene ancora quel foglio con scritto `14:35`.
+Anche se l'orario reale cambia mentre il programma è in esecuzione, la scatola contiene ancora quel foglio con scritto `14:35`.
 
 Una volta che l'oggetto è nella scatola, resta com'è. Non cambia magicamente.
 

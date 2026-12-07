@@ -6,7 +6,7 @@ en_md5: 716484ce59befe362bbc13b364265362
 
 Il tuo compito è completare il semaforo disegnando le tre luci colorate usando le variabili fornite.
 
-Abbiamo già calcolato le posizioni per te. Dovrai solo disegnare i cerchi usando le variabili e i colori giusti.
+Abbiamo già calcolato le posizioni per te. Dovrai solo disegnare i cerchi usando le variabili ed i colori giusti.
 
 Le variabili che abbiamo create sono:
 

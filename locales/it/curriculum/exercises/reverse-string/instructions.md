@@ -26,4 +26,4 @@ L'emoji famiglia (👩‍👩‍👧‍👦) è composto da due donne e due bamb
 
 L'altro è un arcobaleno ed una bandiera (🌈‍️🏳). Quando inverti l'ordine per ottenere prima la bandiera e poi l'arcobaleno, diventa una bandiera arcobaleno (🏳️‍🌈️)!
 
-Se costruisci il tuo risultato un carattere alla volta, questi dovrebbero funzionare senza problemi. Se invece cerchi un trucco più astuto, potresti scoprire che gli emoji si spezzano.
+Se costruisci il risultato un carattere alla volta, questi dovrebbero funzionare senza problemi. Se invece cerchi un trucco più astuto, potresti scoprire che gli emoji si spezzano.

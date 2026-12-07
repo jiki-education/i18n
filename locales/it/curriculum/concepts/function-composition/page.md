@@ -8,7 +8,7 @@ Finora, quando hai scritto delle funzioni, ognuna se l'è cavata da sola e conte
 
 Adesso vedremo come suddividere le funzioni in pezzi più piccoli che lavorano insieme, invece di avere funzioni lunghe che fanno troppe cose insieme.
 
-Come regola generale in programmazione, vuoi che ogni funzione faccia il minimo indispensabile. Diciamo che una funzione ha una singola responsabilità (_single responsibility_ in inglese). Ogni funzione dovrebbe fare solo una cosa e usare altre funzioni per le diverse sotto-parti che la compongono.
+Come regola generale in programmazione, vuoi che ogni funzione faccia il minimo indispensabile. Diciamo che una funzione ha una singola responsabilità (_single responsibility_ in inglese). Ogni funzione dovrebbe fare solo una cosa ed usare altre funzioni per le diverse sotto-parti che la compongono.
 
 Vediamo un esempio.
 
@@ -26,9 +26,9 @@ function describeName(name) {
 }
 ```
 
-Funziona bene, ma sta facendo due cose. Fa una cosa abbastanza generica, contare, e un'altra cosa molto specifica, costruire questa stringa in un formato particolare.
+Funziona bene, ma sta facendo due cose. Fa una cosa abbastanza generica, contare, ed un'altra cosa molto specifica, costruire questa stringa in un formato particolare.
 
-Sarebbe molto meglio suddividerla in due funzioni: una responsabile del conteggio e una responsabile di descrivere un nome in questo formato specifico.
+Sarebbe molto meglio suddividerla in due funzioni: una responsabile del conteggio ed una responsabile di descrivere un nome in questo formato specifico.
 
 ```javascript
 // Just counts letters
@@ -51,7 +51,7 @@ E poi possiamo riutilizzare quella funzione di conteggio generica in questa form
 
 Puoi leggere entrambe le funzioni isolatamente e capire subito cosa fanno.
 
-Man mano che le tue funzioni diventano più complesse e aumentano, questa pratica fa la differenza tra avere codice pulito e leggibile e ritrovarsi nella confusione totale e nel disordine.
+Man mano che le tue funzioni diventano più complesse ed aumentano, questa pratica fa la differenza tra avere codice pulito e leggibile e ritrovarsi nella confusione totale e nel disordine.
 
 Vale la pena ricordarlo di nuovo: tutto ciò che crei all'interno di una funzione non può essere usato da altre funzioni a meno che tu non lo restituisca esplicitamente.
 
@@ -67,4 +67,4 @@ Quindi se provi a fare riferimento alla variabile `count` (contatore) dall'inter
 
 In JavaScript possiamo creare variabili nella parte superiore del file, sopra tutto il resto, condivise tra le funzioni, ma ti consiglio di non farlo a meno che non ci sia una buona ragione.
 
-Più mantieni ogni funzione indipendente - si chiamano funzioni pure - più il tuo codice sarà pulito e meno bug avrai.
+Più mantieni ogni funzione indipendente - si chiamano funzioni pure - più il codice sarà pulito e meno bug avrai.

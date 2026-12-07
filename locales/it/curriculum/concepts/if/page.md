@@ -43,11 +43,11 @@ Per scrivere questi confronti usiamo dei simboli. Probabilmente li conosci già 
   height="400"
 />
 
-Questo ci evita confusione tra l'assegnazione e il confronto: per assegnare un valore usiamo un solo segno uguale, mentre per confrontare due valori usiamo tre segni uguale.
+Questo ci evita confusione tra l'assegnazione ed il confronto: per assegnare un valore usiamo un solo segno uguale, mentre per confrontare due valori usiamo tre segni uguale.
 
 Puoi confrontare anche le stringhe. Quindi `"hello"` uguale a `"hello"`: vero, le due stringhe sono identiche. Ma qui fai attenzione, perché Jiki confronta ogni singolo carattere delle due stringhe. Quindi `"Hello"` con la H maiuscola non è uguale a `"hello"` con la h minuscola: sono stringhe diverse.
 
-Comunque, vero e falso si chiamano booleani. È il termine formale per indicare un valore logico. Quindi, se incontri la parola "booleani", sappi che si riferisce semplicemente a valori di questo tipo. Vediamolo in azione. Immaginiamo di costruire un buttafuori robot per un locale, e decidiamo che deve aprire la porta solo se la persona ha 21 anni o più. Abbiamo una funzione `askAge` (chiedi l'età) che possiamo usare per ottenere l'età di qualcuno. Dopo salviamo il risultato in una variabile chiamata `age` (età). Possiamo dire: se `age` è maggiore di 20, apriamo la porta. Per esempio, se `askAge` restituisce `30` la porta si apre; se restituisce `12`, rimane chiusa.
+Comunque, vero e falso si chiamano booleani. È il termine formale per indicare un valore logico. Quindi, se incontri la parola «booleani», sappi che si riferisce semplicemente a valori di questo tipo. Vediamolo in azione. Immaginiamo di costruire un buttafuori robot per un locale, e decidiamo che deve aprire la porta solo se la persona ha 21 anni o più. Abbiamo una funzione `askAge` (chiedi l'età) che possiamo usare per ottenere l'età di qualcuno. Dopo salviamo il risultato in una variabile chiamata `age` (età). Possiamo dire: se `age` è maggiore di 20, apriamo la porta. Per esempio, se `askAge` restituisce `30` la porta si apre; se restituisce `12`, rimane chiusa.
 
 ```javascript
 let age = askAge()
@@ -59,7 +59,7 @@ if (age >= 21) {
 <img
   class="concept-image"
   src="/static/images/concept-assets/if/bouncer-open-close.webp"
-  alt="Jiki che apre la porta a una persona abbastanza grande e rifiuta l'ingresso a una troppo giovane"
+  alt="Jiki che apre la porta ad una persona abbastanza grande e rifiuta l'ingresso ad una troppo giovane"
   width="410"
   height="400"
 />

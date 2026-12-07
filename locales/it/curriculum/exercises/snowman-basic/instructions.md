@@ -24,7 +24,7 @@ Il tuo compito è disegnare tre cerchi bianchi per costruire un pupazzo di neve.
 
 Tutti e tre i cerchi devono essere centrati orizzontalmente sull'area di disegno. Usa l'immagine di riferimento come guida.
 
-Come in precedenza, stai disegnando su un'area di disegno larga 100 e alta 100. Quindi l'angolo in alto a sinistra dell'area di disegno è `0,0`, l'angolo in basso a destra è `100,100`.
+Come in precedenza, stai disegnando su un'area di disegno larga 100 ed alta 100. Quindi l'angolo in alto a sinistra dell'area di disegno è `0,0`, l'angolo in basso a destra è `100,100`.
 
 ### Calcolare le coordinate corrette
 

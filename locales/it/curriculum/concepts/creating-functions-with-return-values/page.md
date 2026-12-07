@@ -30,7 +30,7 @@ La parola chiave `return` dice a Mini Jiki di spingere qualcosa fuori dallo sciv
   height="335"
 />
 
-Allora, creiamo una funzione e diamole il nome `meaningOfLife` (senso della vita), e il suo compito è sempre e solo restituire il numero `42`. Non riceve input. La scriviamo in questo modo:
+Allora, creiamo una funzione e diamole il nome `meaningOfLife` (senso della vita), ed il suo compito è sempre e solo restituire il numero `42`. Non riceve input. La scriviamo in questo modo:
 
 ```javascript
 function meaningOfLife() {
@@ -46,7 +46,7 @@ function meaningOfLife() {
   height="323"
 />
 
-Ora, ovunque usiamo `meaningOfLife()` nel nostro codice, otteniamo il numero `42` da usare proprio come qualsiasi altro valore. Possiamo metterlo in una scatola con `let`, passarlo come input a un'altra funzione, o usarlo in un'istruzione `if`.
+Ora, ovunque usiamo `meaningOfLife()` nel nostro codice, otteniamo il numero `42` da usare proprio come qualsiasi altro valore. Possiamo metterlo in una scatola con `let`, passarlo come input ad un'altra funzione, o usarlo in un'istruzione `if`.
 
 Le funzioni che restituiscono valori possono anche ricevere input. Potresti scrivere una funzione `ageBracket(age)` (fascia d'età) che restituisce `"Sorry, too young"` quando `age` è inferiore a 18, e `"Welcome"` altrimenti. Chi la chiama riceve la stringa che la funzione ha restituito.
 

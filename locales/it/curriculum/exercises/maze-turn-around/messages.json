@@ -6,14 +6,14 @@
   },
   "checks": {
     "notReachedEnd": "Non hai raggiunto la fine del labirinto.",
-    "turnAroundNotDefined": "Devi definire una funzione <code>turnAround</code> all'inizio del tuo codice.",
+    "turnAroundNotDefined": "Devi definire una funzione <code>turnAround</code> all'inizio del codice.",
     "turnAroundNotCalled": "Hai definito <code>turnAround</code>, ma devi anche chiamarla nel tuo blocco <code>else</code> finale.",
-    "maxLines": "Il tuo programma non dovrebbe superare le 17 righe di codice."
+    "maxLines": "Il programma non dovrebbe superare le 17 righe di codice."
   },
   "tasks": {
     "turnAround": {
       "name": "Girati nei vicoli ciechi",
-      "description": "Definisci all'inizio del tuo codice una funzione turnAround() che chiama turnLeft() due volte, poi usala nel blocco else finale. Il tuo risolutore deve uscire dai vicoli ciechi in tutti e tre i labirinti."
+      "description": "Definisci all'inizio del codice una funzione turnAround() che chiama turnLeft() due volte, poi usala nel blocco else finale. Il tuo risolutore deve uscire dai vicoli ciechi in tutti e tre i labirinti."
     },
     "bonusShortSolution": {
       "name": "Bonus: tienilo corto",
@@ -26,12 +26,12 @@
       "description": "Un corridoio dritto con una diramazione a vicolo cieco che obbliga a girarsi"
     },
     "maze2": {
-      "name": "Un vicolo cieco e una svolta",
+      "name": "Un vicolo cieco ed una svolta",
       "description": "Un percorso tortuoso con una diramazione a vicolo cieco prima della svolta verso l'uscita"
     },
     "maze3": {
       "name": "Tienilo corto",
-      "description": "Cerca di fare in modo che il tuo programma finale sia di 17 righe di codice in tutto."
+      "description": "Cerca di fare in modo che il programma finale sia di 17 righe di codice in tutto."
     }
   },
   "hints": {
@@ -41,7 +41,7 @@
     },
     "placement": {
       "question": "Dove devo mettere la definizione della funzione?",
-      "answer": "Mettila all'inizio del tuo codice, prima del ciclo. Le funzioni devono essere definite prima di essere chiamate."
+      "answer": "Mettila all'inizio del codice, prima del ciclo. Le funzioni devono essere definite prima di essere chiamate."
     },
     "turnAroundBody": {
       "question": "Che cosa deve esserci dentro `turnAround()`?",
@@ -49,7 +49,7 @@
     },
     "useInSolver": {
       "question": "Come uso la mia nuova funzione nel risolutore del labirinto?",
-      "answer": "Trova il blocco `else` della tua soluzione precedente in cui chiamavi `turnLeft()` due volte e sostituisci quelle due chiamate con un'unica chiamata a `turnAround()`."
+      "answer": "Trova il blocco `else` della soluzione precedente in cui chiamavi `turnLeft()` due volte e sostituisci quelle due chiamate con un'unica chiamata a `turnAround()`."
     }
   },
   "functions": {

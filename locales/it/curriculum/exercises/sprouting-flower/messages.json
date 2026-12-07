@@ -29,7 +29,7 @@
       "answer": "Scegli un punto centrale. Il centro del fiore è un buon punto di riferimento. Il gambo, il pistillo e le foglie possono essere calcolati a partire da esso. Così l'intero fiore rimane connesso durante l'animazione."
     },
     "growEachIteration": {
-      "question": "Come faccio a far salire e crescere il fiore a ogni iterazione?",
+      "question": "Come faccio a far salire e crescere il fiore ad ogni iterazione?",
       "answer": "All'inizio del corpo del ciclo, prima di qualsiasi disegno, aggiorna `flowerCenterY` e `flowerRadius` con i nuovi valori per questo riquadro. Le istruzioni specificano gli incrementi. L'importante è aggiornarli *prima* delle chiamate di disegno, non dopo."
     },
     "stemAttached": {
@@ -38,11 +38,11 @@
     },
     "leafSizing": {
       "question": "Come faccio a dimensionare le foglie in modo che crescano insieme al fiore?",
-      "answer": "I `radiusX` e `radiusY` delle foglie sono frazioni di `flowerRadius`. In questo modo si ridimensionano insieme. Ancora la loro posizione verticale al gambo, non a una Y fissa dell'area di disegno, in modo che salgano insieme al fiore."
+      "answer": "I `radiusX` e `radiusY` delle foglie sono frazioni di `flowerRadius`. In questo modo si ridimensionano insieme. Ancora la loro posizione verticale al gambo, non ad una Y fissa dell'area di disegno, in modo che salgano insieme al fiore."
     },
     "flowerNeverChanges": {
       "question": "Il mio fiore viene disegnato una volta e non cambia mai. Cosa c'è che non va?",
-      "answer": "Probabilmente imposti i valori iniziali una volta prima del ciclo ma non li aggiorni *all'interno* del ciclo. Il corpo del ciclo deve modificare le variabili a ogni iterazione, prima delle chiamate di disegno."
+      "answer": "Probabilmente imposti i valori iniziali una volta prima del ciclo ma non li aggiorni *all'interno* del ciclo. Il corpo del ciclo deve modificare le variabili ad ogni iterazione, prima delle chiamate di disegno."
     },
     "firstFlowerCoords": {
       "question": "Puoi darmi le coordinate del primo fiore per verificare?",
@@ -55,11 +55,11 @@
   },
   "functions": {
     "rectangle": {
-      "description": "Disegna un **rettangolo** alla posizione (left, top) con la larghezza, l'altezza e il colore specificati. La posizione rappresenta l'angolo in alto a sinistra del rettangolo.",
+      "description": "Disegna un **rettangolo** alla posizione (left, top) con la larghezza, l'altezza ed il colore specificati. La posizione rappresenta l'angolo in alto a sinistra del rettangolo.",
       "category": "Disegno di forme geometriche"
     },
     "circle": {
-      "description": "Disegna un **cerchio** alla posizione centrale (centerX, centerY) con il raggio e il colore specificati.",
+      "description": "Disegna un **cerchio** alla posizione centrale (centerX, centerY) con il raggio ed il colore specificati.",
       "category": "Disegno di forme geometriche"
     },
     "ellipse": {

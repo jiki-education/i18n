@@ -4,7 +4,7 @@ description: "Mescolare luce rossa, verde e blu con valori da 0 a 255 per creare
 en_md5: 8ed038f6d17072b6fb6eaae6bef15c2c
 ---
 
-RGB ci permette di pensare ai colori come a una combinazione di rosso, verde e blu. Ecco cosa significa RGB: rosso (_red (R)_ in inglese), verde (_green (G)_ in inglese), blu (_blue (B)_ in inglese). Se ricordi di aver mescolato i colori a scuola, l'idea è simile, solo che invece della tempera mescoliamo luce.
+RGB ci permette di pensare ai colori come ad una combinazione di rosso, verde e blu. Ecco cosa significa RGB: rosso (_red (R)_ in inglese), verde (_green (G)_ in inglese), blu (_blue (B)_ in inglese). Se ricordi di aver mescolato i colori a scuola, l'idea è simile, solo che invece della tempera mescoliamo luce.
 
 <img
   class="concept-image"
@@ -49,7 +49,7 @@ rgb(230, 50, 170) // rosa
 <img
   class="concept-image"
   src="/static/images/concept-assets/rgb/rgb-pink.webp"
-  alt="Un cerchio rosa prodotto da rgb(230, 50, 170), tanto rosso, un po' di verde e un po' di blu"
+  alt="Un cerchio rosa prodotto da rgb(230, 50, 170), tanto rosso, un po' di verde ed un po' di blu"
   width="436"
   height="400"
 />

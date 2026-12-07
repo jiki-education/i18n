@@ -4,9 +4,9 @@ description: 'Condividi la torta: "One for you, one for me."'
 en_md5: fc7535ad0c12800ef580a7989f98150d
 ---
 
-Adesso partiamo da quel semplice esercizio "Hello" e aggiungiamo qualche regola in più.
+Adesso partiamo da quel semplice esercizio «Hello» ed aggiungiamo qualche regola in più.
 
-In alcuni accenti inglesi, quando dici "two for" velocemente, suona come "two fer". "Two-for-one" è un modo per dire che, se prendi due, paghi uno.
+In alcuni accenti inglesi, quando dici «two for» velocemente, suona come «two fer». «Two-for-one» è un modo per dire che, se prendi due, paghi uno.
 
 Immagina una pasticceria che ha un'offerta speciale per le feste: puoi comprare due biscotti al prezzo di uno. Approfitti dell'offerta e decidi di regalare il biscotto in più a qualcuno.
 
