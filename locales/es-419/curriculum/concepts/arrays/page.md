@@ -18,7 +18,7 @@ Así que un array contiene muchas cosas, pero es un solo elemento (_element_ en 
 
 Jiki puede tomar ese array, esa cadena, y ponerlo en una caja, igual que puede poner un string en una caja o un número en una caja.
 
-Puede ponerlo en una ranura de entrada de una máquina. Puede sacarlo de una rampa de salida. Este array es una sola cosa, y Jiki trabaja con él exactamente de la misma forma en que trabaja con strings, números y todo lo demás que has visto hasta ahora.
+Puede ponerlo en una ranura de una máquina. Puede sacarlo de una rampa de salida. Este array es una sola cosa, y Jiki trabaja con él exactamente de la misma forma en que trabaja con strings, números y todo lo demás que has visto hasta ahora.
 
 Ahora, en el código, un array también se ve un poco como una cadena. Tiene un corchete en cada extremo y luego muchas cosas que están encadenadas, separadas por comas.
 

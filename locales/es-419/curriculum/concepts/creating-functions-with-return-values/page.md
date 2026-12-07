@@ -62,7 +62,7 @@ function ageBracket(age) {
 <img
   class="concept-image"
   src="/static/images/concept-assets/creating-functions-with-return-values/age-input.webp"
-  alt="Un valor de edad cayendo en la ranura de entrada de la máquina para que pueda decidir qué devolver"
+  alt="Un valor de edad cayendo en la ranura de la máquina para que pueda decidir qué devolver"
   width="487"
   height="400"
 />

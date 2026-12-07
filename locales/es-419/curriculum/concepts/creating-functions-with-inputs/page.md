@@ -1,6 +1,6 @@
 ---
-title: "Añadiendo ranuras de entrada a las funciones"
-description: "Añadir ranuras de entrada a tus propias funciones para que puedan hacer cosas diferentes según los valores que les pases."
+title: "Añadiendo campos de entrada a las funciones"
+description: "Añadir campos de entrada a tus propias funciones para que puedan hacer cosas diferentes según los valores que les pases."
 en_md5: f70d737888fcbda3306196ff069eb2f1
 ---
 
@@ -8,7 +8,7 @@ Las funciones que has creado hasta ahora siempre hacen exactamente lo mismo cada
 
 Pero piensa en las funciones que has estado usando durante todo el curso: cómo hacen cosas diferentes según los argumentos. Rectangle toma left, top, width y height como argumentos, y luego dibuja un rectángulo diferente según lo que le indiques.
 
-Ahora también añadiremos ranuras de entrada a tus propias funciones.
+Ahora también añadiremos campos de entrada a tus propias funciones.
 
 Necesitas saber dos cosas para hacerlo. La primera es cómo se ve esto en la práctica, lo que tienes que escribir, y la segunda es lo que realmente está sucediendo.
 
@@ -43,7 +43,7 @@ Ahora, este es el punto clave. Cuando el código se ejecuta, lo que pongas en es
 
 Lo diré otra vez.
 
-Cuando escribimos `shootMany(5)` para usar la función, Jiki, desde afuera, va y obtiene un `5` y lo coloca en la ranura de entrada de `shootMany`. Dentro de la máquina, mini-Jiki toma ese `5` y lo guarda en una caja llamada `numShots`, porque ese es el nombre que le diste a esa ranura de entrada, y luego coloca esa caja en los estantes dentro de la función, dentro de la máquina.
+Cuando escribimos `shootMany(5)` para usar la función, Jiki, desde afuera, va y obtiene un `5` y lo coloca en la ranura de `shootMany`. Dentro de la máquina, mini-Jiki toma ese `5` y lo guarda en una caja llamada `numShots`, porque ese es el nombre que le diste a esa ranura, y luego coloca esa caja en los estantes dentro de la función, dentro de la máquina.
 
 <img
   class="concept-image"
@@ -66,7 +66,7 @@ function drawStar(left, top) {
 <img
   class="concept-image"
   src="/static/images/concept-assets/creating-functions-with-inputs/draw-star-two-slots.webp"
-  alt="La máquina drawStar con dos ranuras de entrada, tomando dos valores separados"
+  alt="La máquina drawStar con dos ranuras, tomando dos valores separados"
   width="453"
   height="400"
 />
