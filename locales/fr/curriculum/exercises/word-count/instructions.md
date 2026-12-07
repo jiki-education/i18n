@@ -1,5 +1,5 @@
 ---
-title: "Compter les mots"
+title: "Décompte des mots"
 description: "Compte combien de fois chaque mot apparaît dans une phrase."
 en_md5: f9b46f800337d7fff2aab88b6e368e3d
 ---
