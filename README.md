@@ -46,9 +46,10 @@ runs the passes; this repo says what is out of date, checks the result, and ship
 ## How work arrives
 
 Translation does not run in CI. A front-end PR marked ready for review opens an **issue here**
-carrying the front-end SHA; the orchestrator in the `translator` repo picks it up, runs the passes
-locally with whatever engine each language uses, pushes a branch whose commit carries an
-`English-Ref: <repo>@<sha>` trailer, and closes the issue. Issues are the queue.
+carrying the front-end SHA. The orchestrator picks it up and runs the passes from the `translator`
+repo, with whatever engine each language uses, against the English at that SHA. It commits the
+result straight to `main` here, pushes, and then closes the issue. The open issues list what is
+still waiting for translation.
 
 `validate` and `publish` stay in CI, because they gate what reaches R2 and must not depend on
 anyone's laptop.

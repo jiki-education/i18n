@@ -82,9 +82,11 @@ write video subtitles and project episodes.
 
 So the integration is one API call. **A front-end PR marked ready for review
 opens an issue in this repo**, carrying the front-end SHA, a link to the PR, and
-which packages changed. The orchestrator in the `translator` repo picks the issue
-up, checks the front-end out at that SHA, runs the passes, validates, pushes a
-branch with the `English-Ref:` trailer, and closes the issue.
+which packages changed. The orchestrator picks the issue up, checks the front-end
+out at that SHA, runs the passes from the `translator` repo, validates, commits
+the result straight to `main` here and pushes, and then closes the issue. If the
+work goes through a branch and a PR instead, its commit carries the
+`English-Ref:` trailer.
 
 **Issues are the queue.** What is outstanding, who has it, and when it was
 finished are all questions GitHub already answers, so nothing in this repo

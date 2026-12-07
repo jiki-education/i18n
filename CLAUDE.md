@@ -20,8 +20,8 @@ This repo holds **Jiki's translated output**, and the scripts that produce and p
   review workflow all live in the `translator` repo. Two copies of a glossary is two glossaries.
 - **Not the publisher of English.** The front-end publishes its own English catalogs, atomically
   with its worker deploy. A script-level guard here makes that structural, not a convention.
-- **Not the human review layer.** Native-speaker review and glossary governance are a second
-  phase, and live in the `translator` repo when they land.
+- **Not the human review layer.** Native-speaker review and glossary governance live in the
+  `translator` repo.
 
 ## The three-repo split
 
@@ -172,8 +172,7 @@ There are two, and they mean different things. Both are defined once in
 - **The filler is never the English string.** English-as-filler is indistinguishable from a
   translation that legitimately matches English, and once that ambiguity is in a file it cannot be
   undone.
-- **It renders as a visible replacement glyph**, which is the intent on the review site and is
-  exactly why a locale is not production-ready until its count is zero. `publish` publishes the
+- **It renders as a visible replacement glyph**, which is exactly why a locale is not production-ready until its count is zero. `publish` publishes the
   catalog and records the count; `validate --shippable` is the gate; `coverage` is the running
   count.
 - Prose has no sentinel state, but it has **three untranslated conventions**, none of which is a
