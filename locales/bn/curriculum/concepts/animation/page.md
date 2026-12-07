@@ -29,7 +29,7 @@ repeat(100) {
 <img
   class="concept-image"
   src="/static/images/concept-assets/animation/circles-trail.webp"
-  alt="স্ক্রিন জুড়ে বাঁ থেকে ডানে আঁকা ১০০টি নীল বৃত্তের একটি সারি"
+  alt="স্ক্রিন জুড়ে বাম থেকে ডানে আঁকা ১০০টি নীল বৃত্তের একটি সারি"
   width="500"
   height="197"
 />
