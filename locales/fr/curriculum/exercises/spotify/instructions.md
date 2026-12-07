@@ -20,4 +20,4 @@ Crée une fonction appelée `favoriteArtists` (artistes préférés) qui prend u
 
 En cas d'erreur de l'API, renvoie l'erreur précédée de `"Error: "`.
 
-La fonction `fetch(url, params)` (récupérer des données) t'est fournie. Pour cet exercice, params doit toujours être un dictionnaire vide `{}`.
+La fonction `fetch(url, params)` (récupérer des données) t'est fournie. Pour cet exercice, `params` doit toujours être un dictionnaire vide `{}`.

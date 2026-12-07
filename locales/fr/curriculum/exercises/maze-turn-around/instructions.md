@@ -1,5 +1,5 @@
 ---
-title: "Faire demi-tour"
+title: "Fais demi-tour"
 description: "Crée une fonction pour faire demi-tour dans le labyrinthe."
 en_md5: bbb03498f3b5ec9956af463e85fde414
 ---

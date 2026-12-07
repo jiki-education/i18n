@@ -6,9 +6,9 @@ en_md5: ace60854184185ffc1ec1e82e45af4bf
 
 Cet exercice te présente la fonction `triangle`. Tu l'utilises avec 7 entrées. Les 6 premières entrées sont des paires de coordonnées pour les trois coins. La dernière entrée est la `color` :
 
-- `x1` (coordonnée x du premier coin), `y1` (coordonnée y du premier coin) : le premier point de coin
-- `x2` (coordonnée x du deuxième coin), `y2` (coordonnée y du deuxième coin) : le deuxième point de coin
-- `x3` (coordonnée x du troisième coin), `y3` (coordonnée y du troisième coin) : le troisième point de coin
+- `x1` (coordonnée X du premier coin), `y1` (coordonnée Y du premier coin) : le premier point de coin
+- `x2` (coordonnée X du deuxième coin), `y2` (coordonnée Y du deuxième coin) : le deuxième point de coin
+- `x3` (coordonnée X du troisième coin), `y3` (coordonnée Y du troisième coin) : le troisième point de coin
 - `color` (couleur) : la couleur du triangle (par exemple `"orange"`)
 
 <img src="/static/images/exercise-assets/foxy-face/intro-triangle.webp" alt="Schéma de la fonction triangle" style="width: 100%; max-width: 300px; border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 5px; box-shadow: 0 0 3px rgba(0, 0, 0, 0.1); margin-bottom: 8px;" />

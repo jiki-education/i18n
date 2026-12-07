@@ -34,7 +34,7 @@ Les numéros sont donnés sous forme de _strings_ et peuvent contenir des espace
 Quelques remarques importantes :
 
 - L'entrée peut contenir des espaces : tu dois les ignorer.
-- Si l'entrée contient n'importe quel autre caractère, tu dois renvoyer false.
+- Si l'entrée contient n'importe quel autre caractère, tu dois renvoyer `false`.
 - Les _strings_ de longueur 1 ou moins (une fois les espaces retirés) ne sont **pas** valides.
 
 ### Mets en pratique ce que tu as appris
